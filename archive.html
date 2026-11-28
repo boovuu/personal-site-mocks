@@ -5,26 +5,20 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Design archive · Behind the site · Bogdan Vučković</title>
 <meta name="description" content="Earlier design directions and identity studies for this website, with when each one was decided or set aside and what was kept from it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-system.css?v=1">
 <style>
-  :root{--paper:#f3efe5;--paper2:#e9e3d5;--ink:#172c2b;--muted:#576459;--line:#c9c4b7;--teal:#244443;--gold:#b18b51;--rust:#9c4a2e}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--paper);color:var(--ink);font:17px/1.7 Georgia,'Times New Roman',serif}
-  a{color:inherit;text-underline-offset:5px}a:hover{color:var(--rust)}
-  .wrap{max-width:900px;margin:0 auto;padding:60px 28px 90px}
-  nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:50px}
-  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
-  h1{font-size:clamp(34px,5vw,56px);font-weight:400;letter-spacing:-.03em;margin:16px 0 14px}
-  .sub{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:55px}
-  .grid{display:grid;gap:0;border-top:1px solid var(--line)}
-  a.dir{display:block;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);padding:30px 6px}
-  a.dir:hover{background:var(--paper2)}
-  .dir .no{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .dir h2{font-size:24px;font-weight:400;margin:8px 0 6px}
-  .dir p{color:var(--muted);font-size:16px;max-width:680px}
-  .swatches{display:flex;gap:8px;margin-top:14px}
-  .sw{width:26px;height:26px;border:1px solid var(--line)}
-  .note{margin-top:48px;padding:20px 24px;border-left:2px solid var(--gold);color:var(--muted);font-size:15px}
-  .note a{color:var(--muted)}
+  a.dir{color:var(--ink);text-decoration:none;transition:background .25s,padding .25s}
+  a.dir:hover{background:var(--sky);padding-inline:16px}
+  .dir .no{grid-column:1/4;font:500 12px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bit-text)}
+  .dir .txt{grid-column:4/11}
+  .dir h2{font-size:32px;line-height:1.1;margin:0 0 10px}
+  .dir p{color:var(--muted);font-size:16px;max-width:44em}
+  .swatches{grid-column:11/13;justify-self:end;display:flex;gap:6px}
+  .sw{width:22px;height:22px;box-shadow:inset 0 0 0 1px var(--line)}
+  @media(max-width:720px){.swatches{justify-self:start;margin-top:8px}}
 </style>
 <script src="/assets/trackers.js" defer></script>
 <link rel="stylesheet" href="/assets/site-header.css">
@@ -134,62 +128,59 @@
 </header>
 <!-- end shared navigation -->
 
-<div class="wrap">
-  <div class="kicker">Behind the site</div>
+<main class="page">
+  <div class="kicker"><a href="workbench.html" style="color:inherit">Behind the site</a></div>
   <h1>Design archive</h1>
-  <p class="sub">Earlier directions and identity studies. The homepage is the current front; these pages record the decisions behind it.</p>
-  <div class="grid">
-    <a class="dir" href="v10-night-canon.html">
-      <div class="no">Current draft · decided 6 November 2026</div>
-      <h2>The night canon (v10)</h2>
-      <p>The dark cinematic skin becomes the canon: one navigation world of ship, star, constellation, and brass instrument; the sea photograph stays a hero-only layer; the contact band returns to flat night; the variant toggle dissolves. Built with Bogdan, page by page. Index promotion waits for his go.</p>
+  <p class="lede">Earlier directions and identity studies. The homepage is the current front; these pages record what was tried, what was set aside, and what was kept.</p>
+  <div class="rows" style="margin-top:72px">
+    <a class="dir row-item" href="/">
+      <div class="no">Current · live since 9 November 2026</div>
+      <div class="txt"><h2>Editorial, bitmap (the homepage)</h2><p>White paper, navy ink and a bitmap blue; Newsreader light italic over Instrument Sans; dithered skies, stepped edges and one engraved story at the end. Its system now carries every professional page; the Digital Atlas keeps cream paper and engraved motifs as its own section.</p></div>
+      <div class="swatches"><span class="sw" style="background:#FFFFFF"></span><span class="sw" style="background:#101A3A"></span><span class="sw" style="background:#153486"></span><span class="sw" style="background:#3F66D1"></span><span class="sw" style="background:#D7E4F7"></span></div>
+    </a>
+    <a class="dir row-item" href="v10-night-canon.html">
+      <div class="no">Set aside · November 2026</div>
+      <div class="txt"><h2>The night canon (v10)</h2><p>The dark cinematic skin: one navigation world of ship, star, constellation and brass instrument, with the sea photograph as a hero layer. Decided on 6 November, then replaced by the editorial bitmap homepage before it was promoted. Kept: the compass favicon and the D.I.C.E. anatomy.</p></div>
       <div class="swatches"><span class="sw" style="background:#142827"></span><span class="sw" style="background:#1F3A3D"></span><span class="sw" style="background:#F3E8D0"></span><span class="sw" style="background:#C0A16A"></span><span class="sw" style="background:#A75336"></span></div>
     </a>
-    <a class="dir" href="v9-carries-the-work.html">
-      <div class="no">Superseded 6 November 2026 · on the index until promotion</div>
-      <h2>Websites that carry the work (v9)</h2>
-      <p>The annotated companion to the outgoing light homepage. Anonymized cases with reasoning chains and a wide capability card, evidence-first copy, reason toggle. The light paper skin retires to this archive under the night-canon decision; the workshop pages (workbench, essays) keep paper.</p>
+    <a class="dir row-item" href="v9-carries-the-work.html">
+      <div class="no">Superseded 9 November 2026</div>
+      <div class="txt"><h2>Websites that carry the work (v9)</h2><p>The light paper homepage with its annotated companion: anonymized cases with reasoning chains, evidence-first copy and a reason toggle. Kept: the anonymized case structure and the writing laws.</p></div>
       <div class="swatches"><span class="sw" style="background:#f3efe5"></span><span class="sw" style="background:#172c2b"></span><span class="sw" style="background:#244443"></span><span class="sw" style="background:#9c4a2e"></span><span class="sw" style="background:#b18b51"></span></div>
     </a>
-    <a class="dir" href="identity-studies/reckoning-coin-cassiopeia.html">
-      <div class="no">Identity study · GPT + Claude, filed</div>
-      <h2>The Reckoning Coin (Cassiopeia)</h2>
-      <p>Coin = chance as a starting condition, compass = chosen bearing, Cassiopeia = orientation. Adopted into v10: the night palette, the coin header and five stars, the DICE anatomy (Seed → Reading → Result). Not adopted: the two-door contact, which conflicts with the single problem-led door the site's outcome law requires.</p>
+    <a class="dir row-item" href="identity-studies/reckoning-coin-cassiopeia.html">
+      <div class="no">Identity study · filed</div>
+      <div class="txt"><h2>The Reckoning Coin (Cassiopeia)</h2><p>Coin as chance, compass as chosen bearing, Cassiopeia as orientation. Kept: the D.I.C.E. anatomy (Seed, Reading, Result). Not kept: the two-door contact, which conflicts with the single problem-led door.</p></div>
       <div class="swatches"><span class="sw" style="background:#F3E8D0"></span><span class="sw" style="background:#142827"></span><span class="sw" style="background:#1F3A3D"></span><span class="sw" style="background:#C0A16A"></span><span class="sw" style="background:#A75336"></span></div>
     </a>
-    <a class="dir" href="v8-gpt-concept.html">
-      <div class="no">v8 · GPT concept, the starting point</div>
-      <h2>Websites that carry the work</h2>
-      <p>Bogdan's pick from GPT: cream paper, deep teal, Georgia serif with mono labels, a circular seal mark, a route-map SVG card, numbered sections, hairline-divided project grid. Editorial craft, zero SaaS.</p>
+    <a class="dir row-item" href="v8-gpt-concept.html">
+      <div class="no">v8 · the starting point</div>
+      <div class="txt"><h2>Websites that carry the work</h2><p>The GPT concept: cream paper, deep teal, Georgia serif with mono labels, a circular seal mark, a route-map card, numbered sections.</p></div>
       <div class="swatches"><span class="sw" style="background:#f3efe5"></span><span class="sw" style="background:#172c2b"></span><span class="sw" style="background:#244443"></span><span class="sw" style="background:#a85234"></span><span class="sw" style="background:#b18b51"></span></div>
     </a>
-    <a class="dir" href="v7-the-chart.html">
-      <div class="no">v7 · archived direction</div>
-      <h2>The Chart</h2>
-      <p>Editorial craft identity: Source Serif 4 as the voice, warm paper cream, deep teal + rust, tiny brass touches. Margin notes with figures, an astrolabe mark, degree-tick rules. Proof over decoration.</p>
+    <a class="dir row-item" href="v7-the-chart.html">
+      <div class="no">v7 · archived</div>
+      <div class="txt"><h2>The Chart</h2><p>Source Serif 4, warm paper cream, deep teal and rust, small brass touches. Margin notes with figures, an astrolabe mark, degree-tick rules.</p></div>
       <div class="swatches"><span class="sw" style="background:#f6f1e6"></span><span class="sw" style="background:#23211b"></span><span class="sw" style="background:#1f4e48"></span><span class="sw" style="background:#a5492a"></span><span class="sw" style="background:#96793f"></span></div>
     </a>
-    <a class="dir" href="v4-warm-minimal.html">
-      <div class="no">v4</div>
-      <h2>Warm Minimal</h2>
-      <p>Cream paper, serif headlines (Fraunces), terracotta accent. Editorial calm, huge air, one rounded CTA.</p>
+    <a class="dir row-item" href="v4-warm-minimal.html">
+      <div class="no">v4 · archived</div>
+      <div class="txt"><h2>Warm Minimal</h2><p>Cream paper, Fraunces headlines, terracotta accent. Editorial calm, a lot of air, one rounded call to action.</p></div>
       <div class="swatches"><span class="sw" style="background:#faf7f0"></span><span class="sw" style="background:#33302a"></span><span class="sw" style="background:#b4552d"></span><span class="sw" style="background:#f3eee2"></span></div>
     </a>
-    <a class="dir" href="v5-gallery.html">
-      <div class="no">v5</div>
-      <h2>Gallery</h2>
-      <p>Near-white catalogue, refined serif plates (Cormorant), deep green accent. Museum energy: numbered plates, underlined links, maximum restraint.</p>
+    <a class="dir row-item" href="v5-gallery.html">
+      <div class="no">v5 · archived</div>
+      <div class="txt"><h2>Gallery</h2><p>Near-white catalogue, Cormorant plates, deep green accent. Numbered plates, underlined links, maximum restraint.</p></div>
       <div class="swatches"><span class="sw" style="background:#fcfcfa"></span><span class="sw" style="background:#26241f"></span><span class="sw" style="background:#2d4a32"></span><span class="sw" style="background:#e8e5dc"></span></div>
     </a>
-    <a class="dir" href="v6-editorial-sunlight.html">
-      <div class="no">v6</div>
-      <h2>Editorial Sunlight</h2>
-      <p>Warm soft panels, big display serif (Instrument Serif), amber accent. Magazine spread feel with a 3-number proof strip in the hero.</p>
+    <a class="dir row-item" href="v6-editorial-sunlight.html">
+      <div class="no">v6 · archived</div>
+      <div class="txt"><h2>Editorial Sunlight</h2><p>Warm soft panels, Instrument Serif display, amber accent. A magazine spread with a three-number proof strip in the hero.</p></div>
       <div class="swatches"><span class="sw" style="background:#fdfcf8"></span><span class="sw" style="background:#211f1a"></span><span class="sw" style="background:#d97b29"></span><span class="sw" style="background:#f6f3ea"></span></div>
     </a>
   </div>
-  <p style="margin-top:26px"><a href="workbench.html" style="font-weight:700">The Workbench →</a> <span style="color:var(--muted)">the back study: identity, brand, CMS, laws, and live system state, all connected.</span></p>
-  <div class="note">Round 1 (v1 dark precision, v2 terminal, v3 dark ledger) is retired but still online: <a href="v1-vercel-precision.html">v1</a> · <a href="v2-terminal-ember.html">v2</a> · <a href="v3-privateer-registry.html">v3</a>, kept only for reference.</div>
-</div>
+  <p class="note-box">Round 1 (v1 dark precision, v2 terminal, v3 dark ledger) is retired but still online for reference: <a href="v1-vercel-precision.html">v1</a> · <a href="v2-terminal-ember.html">v2</a> · <a href="v3-privateer-registry.html">v3</a>.</p>
+  <footer class="page-foot"><a href="workbench.html">Behind the site</a>: the editorial direction, the stack, the design system and the open decisions.</footer>
+</main>
 </body>
 </html>
