@@ -1,7 +1,7 @@
 # Personal site
 
 - `index.html`: the current homepage, a self-contained editorial page using Petar’s bitmap design. Its copy lives in this file.
-- `work/wos.html`: the detailed WOS case, linked from the broader enterprise website example.
+- `work/website-workspace.html`: the detailed website workspace case (`work/wos.html` redirects here), linked from the broader enterprise website example.
 - `work/hybrid-publishing.html`: the anonymised Sanity + Webflow hybrid publishing case.
 - `assets/work-case.css`: the shared case-page layout and typography.
 - `workbench.html`: Behind the site, the hub for explanations, design rules, and open decisions.
