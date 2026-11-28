@@ -97,9 +97,12 @@ def main():
         title = head.title
         display = title.removesuffix(' · ' + NAME)
         if file == 'index.html':
-            display, subtitle = NAME, 'Webflow Developer'
+            display, subtitle = NAME, 'Website operations & marketing'
         else:
-            subtitle = 'Notes' if route.startswith('/notes/') else 'Digital Atlas' if route.startswith('/atlas/') else NAME
+            subtitle = 'Notes' if route.startswith('/notes/') else 'Digital Atlas' if route.startswith('/atlas/') else 'Work' if route.startswith('/work/') else NAME
+            display = display.removesuffix(' · ' + subtitle).removesuffix(' · Digital Atlas')
+            if subtitle == NAME and ' · ' in display:
+                display, subtitle = display.rsplit(' · ', 1)
         image = Image.new('RGB', (1200, 630), '#FFFFFF')
         draw = ImageDraw.Draw(image)
         draw.text((72, 65), NAME, fill=INK, font=small)
@@ -127,7 +130,7 @@ def main():
             'og:site_name': NAME,
             'og:title': title,
             'og:description': description,
-            'og:type': 'article' if route.startswith('/notes/') and file != 'notes/index.html' else 'website',
+            'og:type': 'article' if (route.startswith('/notes/') and file != 'notes/index.html') or route.startswith('/work/') else 'website',
             'og:url': url,
             'og:image': image_url,
             'og:image:type': 'image/png',
