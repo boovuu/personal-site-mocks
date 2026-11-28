@@ -35,7 +35,7 @@
       return (!subject.value || subject.value === idea.subject) && normalized(text).includes(query);
     });
     results.replaceChildren();
-    count.textContent = matches.length ? matches.length + (matches.length === 1 ? ' idea' : ' ideas') : 'No ideas match this search.';
+    count.textContent = matches.length ? matches.length + (matches.length === 1 ? ' idea' : ' ideas') : 'No ideas match this search. Try another word or topic, or show all ideas.';
     if (!matches.length) {
       const clear = element('button', 'Show all ideas');
       clear.id = 'clear-search';
@@ -483,7 +483,7 @@
     if (idea.id === 'healthcare') reader.append(document.querySelector('#growth-drawings').content.cloneNode(true));
     if (idea.id === 'kata-vera') reader.append(storyArt());
     reader.append(element('p', idea.detail, 'body-copy'));
-    if (idea.id === 'dice') reader.append(link('Follow the wolf experiment →','#idea/dice-wolf?map=dice','route-next'));
+    if (idea.id === 'dice') reader.append(link('Follow the wolf test →','#idea/dice-wolf?map=dice','route-next'));
     if (idea.id === 'dice-wolf') reader.append(link('Continue to the homepage, game and orchid trials →','#idea/dice-trials?map=dice','route-next'));
     if (idea.id === 'dice-trials') reader.append(link('How the five words became a coin →','#idea/dice-coin?map=dice','route-next'));
     if (idea.id === 'dice-coin') reader.append(link('Turn the coin toward the personal website →','#map/dice?at=dice-coin&stage=coin','source'));

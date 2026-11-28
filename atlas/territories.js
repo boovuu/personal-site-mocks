@@ -18,7 +18,7 @@ function createCoinLandmark() {
     const bearing = stage === 'bearing';
     const finished = bearing || stage === 'coin';
     turn.querySelector('.turning-coin').style.transform = bearing ? 'rotateY(180deg)' : '';
-    turn.setAttribute('aria-label', bearing ? 'Explore the personal website island' : 'Turn the Reckoning Coin over');
+    turn.setAttribute('aria-label', bearing ? 'Explore the personal website territory' : 'Turn the Reckoning Coin over');
     turn.querySelector('.turn-caption').textContent = bearing ? 'Follow the compass →' : 'Turn over ↻';
     siteLink.hidden = !bearing;
     turn.hidden = !finished;
@@ -371,9 +371,9 @@ function createTerritoryMap(ideas, definitions) {
       const course = svgNode('g',{id:'bearing-course','pointer-events':'none'},svg);
       svgNode('path',{d:'M'+x1+' '+y1+' C'+x1+' '+(y1*.6+y2*.4)+' '+x2+' '+(y2*.6+y1*.4)+' '+x2+' '+y2,class:'bearing-line'},course);
       mapLink('D.I.C.E. · The coin','#idea/dice-coin?map=dice',x1,y1,'stop-label','Read the origin of the coin');
-      mapLink('The personal site →','#map/personal-site?via=bearing',x2,y2,'stop-label','Explore the personal website island');
+      mapLink('The personal site →','#map/personal-site?via=bearing',x2,y2,'stop-label','Explore the personal website territory');
       heading.textContent = 'Where D.I.C.E. meets the personal site';
-      caption.textContent = 'The same coin belongs to both projects. Follow the copper line to explore the homepage versions on the personal website island.';
+      caption.textContent = 'The same coin belongs to both projects. Follow the copper line to the homepage drafts in the personal website territory.';
       return;
     }
     for (const group of world.children) group.classList.toggle('distant', !!t && group.dataset.territory !== selected);
@@ -399,7 +399,7 @@ function createTerritoryMap(ideas, definitions) {
       farther.disabled = surveyLevel === 0;
       closer.disabled = surveyLevel === surveyScales.length-1;
       if (surveyReadout) surveyReadout.textContent = Math.round(scale*100) + '%';
-      caption.textContent = 'Each dot is an idea. As connected notes are added, their territory grows. Choose a territory to follow a path.';
+      caption.textContent = 'Choose a territory to follow its path. Each dot is an idea, and a territory grows as connected notes are added.';
       const land = [...geometry.values()].map(({extent}) => ({
         left:extent.x*scale+dx, right:(extent.x+extent.width)*scale+dx,
         top:extent.y*scale+dy, bottom:(extent.y+extent.height)*scale+dy

@@ -20,7 +20,7 @@
     if (!Object.hasOwn(stops, lastStop)) return;
     const [number, label] = stops[lastStop];
     resume.href = `guided-story.html#${lastStop}`;
-    resume.querySelector('[data-resume-label]').textContent = `Continue the story · ${number} / ${label}`;
+    resume.querySelector('[data-resume-label]').textContent = `Continue the guided story · ${number} / ${label}`;
   }
   restoreStoryLink();
   window.addEventListener('pageshow', restoreStoryLink);

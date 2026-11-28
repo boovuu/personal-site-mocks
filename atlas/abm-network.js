@@ -55,7 +55,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -101,7 +101,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -147,7 +147,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -193,7 +193,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ],
       [
@@ -247,7 +247,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -323,10 +323,10 @@ atlasIdeas.push(...[
     "detail": "November 15 extension: after opening the pilot plan, use “See what sales sees” to review the actual demo history and compare three follow-up offers. The next map stop examines published evidence.",
     "sources": [
       [
-        "Bogdan’s request for a returning-account demonstration · this conversation, November 14, 2026",
+        "Bogdan’s request for a returning-account demonstration · working conversation, November 14, 2026",
         null
       ],
-      ["Bogdan’s request for the sales history and next offer · this conversation, November 15, 2026", null]
+      ["Bogdan’s request for the sales history and next offer · working conversation, November 15, 2026", null]
     ],
     "related": [
       [
@@ -344,7 +344,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · this conversation, November 14, 2026",
+        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -368,7 +368,7 @@ atlasIdeas.push(...[
       0.74,
       0.98
     ],
-    "title": "What other teams tested — and what we should test here",
+    "title": "What other teams tested, and what we should test here",
     "summary": "Published examples support parts of this idea. They do not prove the whole network, company identification and slide-in sequence as one system. Each result below belongs to its own experiment.",
     "sections": [
       [

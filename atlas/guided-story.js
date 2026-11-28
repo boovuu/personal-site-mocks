@@ -39,9 +39,9 @@
 
   const periods = {
     '2023': ['An observation', 'It got some features wrong, too.', 'My July note is the record I have. I’d need the original exchange to check those details again.'],
-    '2024': ['More questions', 'What did the answer use?', 'I started following citations back to their sources. When two articles give me the same number, I want to see where the first one got it.'],
+    '2024': ['More questions', 'What did the answer use?', 'My January notes leaned on a 93.8% statistic from outside research. My article draft repeated it from the same source without rechecking it.'],
     '2025': ['The playbook', 'What should we actually measure?', 'I proposed tracking where a business shows up, how the answers describe it and who gets cited. The targets in the playbook still need testing.'],
-    '2026': ['A field study', 'What did Google actually fetch?', 'The session notes describe requests from Google’s testing tools. I’d check them against the original request logs first. Routine crawling, indexing and AI citations would each need their own test.']
+    '2026': ['A field study', 'What did Google actually fetch?', 'The session notes describe requests from Google’s testing tools. I’d check them against the original request logs first. I left the logger running. On three later dates, requests that identified as Googlebot came back. Only the 22 November visit was verified by DNS. Indexing and AI citations would each need their own test.']
   };
   for (const button of document.querySelectorAll('[data-year]')) {
     button.addEventListener('click', () => {
