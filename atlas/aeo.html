@@ -3,7 +3,7 @@
 <head>
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light"><title>The Digital Atlas — AEO Thought Trail</title>
+<meta name="color-scheme" content="light"><title>AEO Thought Trail · Digital Atlas · Bogdan Vučković</title>
 <meta name="description" content="Follow AI search research from 2023 to 2026, including a field study that traces three Googlebot visits from the first HTML request to the JavaScript pixel.">
 <link rel="canonical" href="https://bogdanvuckovic.com/atlas/aeo.html">
 <link rel="stylesheet" href="aeo-field-study.css">
@@ -227,11 +227,21 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3,.serif{font-family:Newsreader,Georgia,serif;fon
  .topbar .brand{gap:7px;font-size:18px}
  .topbar .brand .atlas-mark{width:18px;height:18px;min-width:18px;min-height:18px;flex-basis:18px}
 }
+
+/* Atlas system: cream paper, the Atlas bar sits under the global header in cream like guided-story. Blue stays for the engraved hero and chart bands. */
+:root{--paper:#f7f4ed;--ink:#101a3a;--line:#c3c7cb;--muted:#576482}
+.topbar{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
+.topbar .meta{color:var(--muted)}
+.topbar .brand,.topbar .brand .atlas-mark{color:var(--blue);opacity:1}
+.topbar nav a:focus-visible,.topbar nav a:hover{color:var(--blue);background:transparent;text-decoration:underline;text-underline-offset:5px}
+.nav-toggle{color:var(--ink);border-color:var(--line);background:transparent}
+.nav-toggle[aria-expanded="true"]{background:var(--blue);color:var(--cream);border-color:var(--blue)}
+.connections{background:#efe9dc}
 </style>
-<link rel="stylesheet" href="/assets/site-header.css"><script defer src="/assets/site-header.js"></script>
+<link rel="stylesheet" href="/assets/site-header.css?v=2"><script defer src="/assets/site-header.js"></script>
 <!-- social sharing -->
 <meta property="og:site_name" content="Bogdan Vučković">
-<meta property="og:title" content="The Digital Atlas — AEO Thought Trail">
+<meta property="og:title" content="AEO Thought Trail · Digital Atlas · Bogdan Vučković">
 <meta property="og:description" content="Follow AI search research from 2023 to 2026, including a field study that traces three Googlebot visits from the first HTML request to the JavaScript pixel.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bogdanvuckovic.com/atlas/aeo.html">
@@ -239,12 +249,12 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3,.serif{font-family:Newsreader,Georgia,serif;fon
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Digital Atlas — AEO Thought Trail. Blue compass with a red tip on a white background.">
+<meta property="og:image:alt" content="AEO Thought Trail · Digital Atlas · Bogdan Vučković. Blue compass with a red tip on a white background.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Digital Atlas — AEO Thought Trail">
+<meta name="twitter:title" content="AEO Thought Trail · Digital Atlas · Bogdan Vučković">
 <meta name="twitter:description" content="Follow AI search research from 2023 to 2026, including a field study that traces three Googlebot visits from the first HTML request to the JavaScript pixel.">
 <meta name="twitter:image" content="https://bogdanvuckovic.com/assets/og/atlas-aeo.png">
-<meta name="twitter:image:alt" content="The Digital Atlas — AEO Thought Trail. Blue compass with a red tip on a white background.">
+<meta name="twitter:image:alt" content="AEO Thought Trail · Digital Atlas · Bogdan Vučković. Blue compass with a red tip on a white background.">
 <!-- end social sharing -->
 <script type="application/ld+json">
 [
@@ -369,7 +379,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3,.serif{font-family:Newsreader,Georgia,serif;fon
   <figure class="engraving-art">
     <div class="engraving-top micro"><span>Study no. AEO / 001</span><span>Sources added by year</span></div>
     <svg id="record-engraving" class="engraving-master" viewBox="0 0 780 420" role="img" aria-labelledby="engraving-art-title engraving-art-desc" xmlns="http://www.w3.org/2000/svg">
-      <title id="engraving-art-title">The Answer Instrument — source-derived engraving</title>
+      <title id="engraving-art-title">The Answer Instrument, a source-derived engraving</title>
       <desc id="engraving-art-desc">One line for each located source record in the selected years. Unconfirmed links between records appear only when switched on.</desc>
       <defs><pattern id="fine-etch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" fill="none" stroke="#153486" stroke-width=".4" opacity=".18"/></pattern></defs>
       <g class="eng-layout-desktop" data-engraving-layout="hero-standard">

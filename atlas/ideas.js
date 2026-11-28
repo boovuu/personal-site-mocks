@@ -509,7 +509,7 @@ const atlasIdeas = [
     0.17
   ],
   "title": "The technical part looked possible. The playbook was missing.",
-  "summary": "“Tehnički deo je manje upitan” (the technical part is less in doubt). Bogdan thought the existing WOS website system could support much of the proposed experience. His concern was the substance of the process: what should the team do, for whom, and under which conditions?",
+  "summary": "“Tehnički deo je manje upitan” (the technical part is less in doubt). Bogdan thought the existing website workspace could support much of the proposed experience. His concern was the substance of the process: what should the team do, for whom, and under which conditions?",
   "sections": [
     [
       "The change in the question",
@@ -607,7 +607,7 @@ const atlasIdeas = [
     ],
     [
       "Where should the information live?",
-      "Bogdan floated sending the information into Webflow CMS, then explicitly left the implementation open. The later written response proposed keeping customer records in the CRM, using WOS to coordinate decisions and using Webflow to present the selected content. That was an architectural proposal made in response to his question."
+      "Bogdan floated sending the information into Webflow CMS, then explicitly left the implementation open. The later written response proposed keeping customer records in the CRM, using the website workspace to coordinate decisions and using Webflow to present the selected content. That was an architectural proposal made in response to his question."
     ],
     [
       "The useful handoff",
