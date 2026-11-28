@@ -6,69 +6,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Behind the site · Bogdan Vučković</title>
 <meta name="description" content="Notes on the design, structure and decisions behind this website: who the homepage is for, the editorial choices, and the system that carries the copy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-system.css?v=1">
 <style>
-  :root{
-    --paper:#f3efe5; --paper2:#e9e3d5; --ink:#172c2b; --muted:#576459;
-    --teal:#244443; --rust:#9c4a2e; --gold:#b18b51; --gold-on-teal:#D2A969;
-    --line:rgba(23,44,43,.14);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--paper);color:var(--ink);font:16px/1.65 Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1060px;margin:0 auto;padding:64px 28px 100px}
-  .kicker{font:600 11px/1 ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--rust)}
-  h1{font-size:clamp(34px,5vw,54px);font-weight:400;letter-spacing:-.02em;margin:14px 0 10px}
-  .sub{color:var(--muted);max-width:640px;margin-bottom:44px}
-  .sub b{color:var(--ink);font-weight:400}
-  h2{font-size:24px;font-weight:400;margin:52px 0 6px;letter-spacing:-.01em}
-  .h-sub{color:var(--muted);font-size:14.5px;margin-bottom:18px}
-  .site-nav,.section-nav{display:flex;flex-wrap:wrap;gap:20px;font:13px/1.5 ui-monospace,monospace;margin-bottom:32px}
-  .section-nav{border-block:1px solid var(--line);padding:16px 0}
-  .entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-  .entry-grid a{padding:20px;border:1px solid var(--line);text-decoration:none;background:var(--paper2)}
-  .entry-grid strong{display:block;font-weight:400;font-size:19px}
-  .entry-grid span{display:block;font-size:14px;color:var(--muted);margin-top:10px}
-  h2{scroll-margin-top:24px} a:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
-  @media(max-width:700px){.entry-grid{grid-template-columns:1fr}.layer{grid-template-columns:1fr}.layer .what{border-right:0}.row{grid-template-columns:18px 1fr}.row .note,.row .gate{grid-column:2}.laws{grid-template-columns:1fr}table{display:block;overflow-x:auto}}
   /* layer map */
-  .map{border:1px solid var(--line);background:var(--paper2)}
-  .layer{display:grid;grid-template-columns:210px 1fr;gap:0;border-bottom:1px solid var(--line)}
-  .layer:last-child{border-bottom:0}
-  .layer .what{padding:16px 18px;border-right:1px solid var(--line)}
-  .layer .what .n{font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-  .layer .what .t{font-size:17px;margin-top:5px}
-  .layer .detail{padding:16px 18px;font-size:14.5px;color:var(--ink)}
-  .layer .detail .file{font:12.5px/1.5 ui-monospace,Menlo,monospace;color:var(--teal)}
-  .layer .detail .whyline{color:var(--muted);margin-top:4px}
-  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
-  .flow .step{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font:12.5px/1 ui-monospace,Menlo,monospace}
-  .flow .arr{color:var(--rust);font-size:14px}
-  /* token table */
-  table{width:100%;border-collapse:collapse;border:1px solid var(--line);background:var(--paper2)}
-  th{font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
-  td{padding:9px 14px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
-  tr:last-child td{border-bottom:0}
-  td.mono{font:12.5px/1.5 ui-monospace,Menlo,monospace;white-space:nowrap}
-  .chip{display:inline-block;width:15px;height:15px;border:1px solid rgba(0,0,0,.15);vertical-align:-3px;margin-right:7px}
-  .whycell{color:var(--muted);font-size:13px}
+  .layer{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .layer .what{grid-column:1/4}
+  .layer .detail{grid-column:4/13}
+  .layer .n{font:500 12px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bit-text)}
+  .layer .t{font:300 28px/1.1 var(--serif);font-style:italic;margin-top:8px}
+  .layer .file{font:500 13px/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+  .layer .whyline{color:var(--muted);margin-top:8px;font-size:16px;max-width:44em}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .flow .step{background:var(--sky);padding:10px 14px;clip-path:var(--notch);font:500 13px/1 ui-monospace,Menlo,monospace}
+  .flow .arr{color:var(--bit)}
   /* laws */
-  .laws{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-  .law{border:1px solid var(--line);background:var(--paper2);padding:16px 18px}
-  .law .no{font:600 10.5px/1 ui-monospace,Menlo,monospace;color:var(--rust);letter-spacing:.18em}
-  .law .t{font-size:16px;margin:6px 0 4px}
-  .law p{font-size:13.5px;color:var(--muted)}
-  /* status rows */
-  .status{border:1px solid var(--line)}
-  .row{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:baseline;padding:11px 16px;border-bottom:1px solid var(--line);background:var(--paper2)}
-  .row:last-child{border-bottom:0}
-  .dot{width:9px;height:9px;border-radius:50%;display:inline-block;transform:translateY(-1px)}
-  .ok{background:#4a7a5a}.warn{background:var(--rust)}.hold{background:var(--gold)}
-  .row .what{font-size:14.5px}
-  .row .note{color:var(--muted);font-size:12.5px}
-  .row .gate{font:600 10px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
-  .gate.open{color:var(--rust)}.gate.done{color:#4a7a5a}
-  footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
-  footer .mono{font:12px/1.6 ui-monospace,Menlo,monospace}
-  a{color:var(--teal)}
+  .law .no{font:500 12px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bit-text)}
+  .law .t{font:300 26px/1.12 var(--serif);font-style:italic;margin:10px 0 8px}
+  .law p{font-size:16px;color:var(--muted)}
+  .laws{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px var(--grid-gutter);border-top:1px solid var(--line);padding-top:32px}
+  /* status */
+  .status .row-item{align-items:baseline}
+  .status .what{grid-column:1/7}
+  .status .note{grid-column:7/11;color:var(--muted);font-size:15px}
+  .status .gate{grid-column:11/13;justify-self:end;font:500 12px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bit-text)}
+  .status .gate.open{color:var(--deep);background:var(--sky);padding:6px 8px;clip-path:var(--notch)}
+  @media(max-width:720px){.status .gate{justify-self:start}}
 </style>
 <script src="/assets/trackers.js" defer></script>
 <link rel="stylesheet" href="/assets/site-header.css">
@@ -178,34 +143,37 @@
 </header>
 <!-- end shared navigation -->
 
-<div class="wrap">
-  <div class="kicker">The Workbench · supporting the homepage</div>
+<main class="page">
+  <div class="kicker">The workbench</div>
   <h1>Behind the site</h1>
-  <p class="sub">I keep the reasoning behind the homepage here: its audience, the editorial choices, the research behind the essays, and the system that carries them.</p>
-<nav class="section-nav" aria-label="On this page"><a href="#start">Start here</a><a href="#structure">Structure</a><a href="#tokens">Design system</a><a href="#laws">Writing rules</a><a href="#status">Open decisions</a></nav>
-<section id="start"><h2>Start here</h2><div class="entry-grid"><a href="v9-carries-the-work.html"><strong>Why the homepage looks this way ↗</strong><span>Open the annotated page and switch on its reasons.</span></a><a href="identity-studies/reckoning-coin-cassiopeia.html"><strong>Identity study ↗</strong><span>The coin, compass, and Cassiopeia. Candidate ideas, awaiting a decision.</span></a><a href="archive.html"><strong>Earlier directions ↗</strong><span>Versions 1–8 and the development history of the current page.</span></a></div></section>
+  <p class="lede">I keep the reasoning behind the homepage here: its audience, the editorial choices, the research behind the essays, and the system that carries them.</p>
+  <nav class="section-nav" aria-label="On this page"><a href="#start">Start here</a><a href="#structure">Structure</a><a href="#tokens">Design system</a><a href="#laws">Writing rules</a><a href="#status">Open decisions</a></nav>
 
-  <section id="editorial"><h2>The editorial direction</h2><p class="h-sub">The homepage addresses VP Marketing, CMO, and CEO readers. It begins with commercial direction and judgement. Experience provides context; the essays demonstrate the reasoning. Technical detail remains available in the supporting layers.</p><p class="h-sub">The offer is carried by the substance of the work, without urgency or a list of services. The quartermaster is an organisational analogy developed in a researched essay. It is not a claimed job title or proof of marketing performance.</p><div class="entry-grid"><a href="notes/quartermaster.html"><strong>The quartermaster’s place ↗</strong><span>Leeson’s historical research; the modern application is the author’s analogy.</span></a><a href="notes/brand-and-website.html"><strong>Brand and website ↗</strong><span>IPA, NN/g, and Edelman–LinkedIn. Sources and research limits appear beside the argument.</span></a><a href="notes/website-purpose.html"><strong>The website purpose guide ↗</strong><span>A working synthesis of experience and research, with a reusable decision brief.</span></a><a href="notes/sell-by-camouflage.html"><strong>Sell by camouflaging intent ↗</strong><span>Selling doctrine from cited sales literature; the six copy rules it produces, with fair chase as the boundary.</span></a></div><p class="h-sub" style="margin-top:20px"><a href="notes/">All notes, the garden index ↗</a> · <a href="dice.html">D.I.C.E. · the deterministic draw ↗</a> · <a href="strategy-history.json">Previous strategy notes, historical ↗</a></p></section><h2 id="structure">The stack, back to front</h2>
+  <section id="start"><h2>Start here</h2><div class="card-grid"><a class="card" href="/"><strong>The homepage</strong><span>The current front: editorial layout, bitmap imagery, one engraved story at the end.</span></a><a class="card" href="identity-studies/reckoning-coin-cassiopeia.html"><strong>Identity study</strong><span>The coin, compass, and Cassiopeia. Candidate ideas, filed.</span></a><a class="card" href="archive.html"><strong>Earlier directions</strong><span>Versions 1 to 10 and why each was kept or set aside.</span></a></div></section>
+
+  <section id="editorial"><h2>The editorial direction</h2><p class="h-sub">The homepage addresses VP Marketing, CMO, and CEO readers. It begins with commercial direction and judgement. Experience provides context; the essays demonstrate the reasoning. Technical detail remains available in the supporting layers.</p><p class="h-sub">The offer is carried by the substance of the work, without urgency or a list of services. The quartermaster is an organisational analogy developed in a researched essay. It is not a claimed job title or proof of marketing performance.</p><div class="card-grid"><a class="card" href="notes/quartermaster.html"><strong>The quartermaster’s place</strong><span>Leeson’s historical research; the modern application is the author’s analogy.</span></a><a class="card" href="notes/brand-and-website.html"><strong>Brand and website</strong><span>IPA, NN/g, and Edelman–LinkedIn. Sources and research limits appear beside the argument.</span></a><a class="card" href="notes/website-purpose.html"><strong>The website purpose guide</strong><span>A working synthesis of experience and research, with a reusable decision brief.</span></a><a class="card" href="notes/sell-by-camouflage.html"><strong>Sell by camouflaging intent</strong><span>Selling doctrine from cited sales literature; the six copy rules it produces, with fair chase as the boundary.</span></a></div><p class="h-sub" style="margin-top:28px"><a href="notes/">All notes</a> · <a href="dice.html">D.I.C.E., the deterministic draw</a> · <a href="strategy-history.json">Previous strategy notes, historical</a></p></section>
+
+  <h2 id="structure">The stack, back to front</h2>
   <p class="h-sub">Six layers. Each one can only be changed at its own level; everything downstream inherits.</p>
-  <div class="map">
-    <div class="layer"><div class="what"><div class="n">Layer 1 · canon</div><div class="t">Identity &amp; voice law</div></div>
+  <div class="rows">
+    <div class="row-item layer"><div class="what"><div class="n">Layer 1 · canon</div><div class="t">Identity and voice law</div></div>
       <div class="detail"><div class="file"><a href="site-soul.md">site-soul.md</a> · <a href="sell-by-camouflage.md">sell-by-camouflage.md</a></div>
       <div class="whyline">How every sentence is written and what selling is allowed to look like: voice mix, spine story, banned list; and the seven sourced rules for hiding intent (Cialdini, Sandler, Greene, Klaff, Enns, Bettger, fair chase).</div></div></div>
-    <div class="layer"><div class="what"><div class="n">Layer 2 · truth</div><div class="t">Content database</div></div>
+    <div class="row-item layer"><div class="what"><div class="n">Layer 2 · truth</div><div class="t">Content database</div></div>
       <div class="detail"><div class="file">content.duckdb · render-json.sql · build-from-duckdb.js</div>
       <div class="whyline">Cases, principles, exhibits as rows with disclosure and attribution. The drift check fails the build when the site and the database disagree; cases without a disclosure level cannot publish.</div></div></div>
-    <div class="layer"><div class="what"><div class="n">Layer 3 · system</div><div class="t">Design tokens</div></div>
-      <div class="detail"><div class="file"><a href="tokens.json">tokens.json</a> · <a href="token-exceptions.json">token-exceptions.json</a> · <a href="scripts/check-tokens.js">scripts/check-tokens.js</a></div>
-      <div class="whyline">Seventeen tokens, each carrying a why. Exceptions exist only with a filed reason and review date. The lint runs in CI on every push.</div></div></div>
-    <div class="layer"><div class="what"><div class="n">Layer 4 · copy</div><div class="t">Single source of text</div></div>
+    <div class="row-item layer"><div class="what"><div class="n">Layer 3 · system</div><div class="t">Design system</div></div>
+      <div class="detail"><div class="file"><a href="assets/site-system.css">assets/site-system.css</a> · <a href="assets/atlas-foundation.css">assets/atlas-foundation.css</a></div>
+      <div class="whyline">One system, taken from the homepage, for the professional pages: white paper, navy ink, blue accents, Newsreader and Instrument Sans, bitmap imagery. The Digital Atlas is the one separate section: cream paper and engraved motifs. tokens.json and its lint still guard the archived v9 and v10 drafts.</div></div></div>
+    <div class="row-item layer"><div class="what"><div class="n">Layer 4 · copy</div><div class="t">Single source of text</div></div>
       <div class="detail"><div class="file"><a href="site-content.js">site-content.js</a></div>
       <div class="whyline">Shared homepage copy: hero, approach, work, principles, contact, footer, and exhibits. Supporting pages carry their own explanatory text.</div></div></div>
-    <div class="layer"><div class="what"><div class="n">Layer 5 · surface</div><div class="t">The page itself</div></div>
-      <div class="detail"><div class="file"><a href="v10-night-canon.html">Homepage · v10 night canon (draft)</a> · <a href="notes/">Notes index</a></div>
-      <div class="whyline">The homepage presents the work. Its annotated companion explains the choices. Earlier studies live in the archive.</div></div></div>
-    <div class="layer"><div class="what"><div class="n">Layer 6 · proof</div><div class="t">Identity explorations</div></div>
+    <div class="row-item layer"><div class="what"><div class="n">Layer 5 · surface</div><div class="t">The page itself</div></div>
+      <div class="detail"><div class="file"><a href="/">Homepage</a> · <a href="notes/">Notes index</a> · <a href="atlas/">Digital Atlas</a></div>
+      <div class="whyline">The homepage presents the work. The notes and the Atlas carry the reasoning. Earlier studies live in the archive.</div></div></div>
+    <div class="row-item layer"><div class="what"><div class="n">Layer 6 · proof</div><div class="t">Identity explorations</div></div>
       <div class="detail"><div class="file">identity-studies/reckoning-coin-cassiopeia.html</div>
-      <div class="whyline">GPT + Claude study: coin, compass, Cassiopeia; DICE anatomy Seed → Reading → Result. Filed as candidate material for v10, adopted only through the gates below.</div></div></div>
+      <div class="whyline">GPT + Claude study: coin, compass, Cassiopeia; DICE anatomy Seed → Reading → Result. Filed as candidate material; the D.I.C.E. anatomy is the part that shipped.</div></div></div>
   </div>
 
   <h2 id="changes">How a change travels</h2>
@@ -215,59 +183,52 @@
     <span class="step">content.duckdb</span><span class="arr">→</span>
     <span class="step">build-from-duckdb.js</span><span class="arr">→</span>
     <span class="step"><a href="site-content.js">site-content.js</a></span><span class="arr">→</span>
-    <span class="step">tokens + lint</span><span class="arr">→</span>
-    <span class="step">homepage + annotated page</span><span class="arr">→</span>
+    <span class="step">site system</span><span class="arr">→</span>
+    <span class="step">pages</span><span class="arr">→</span>
     <span class="step">live verify</span>
   </div>
 
-  <h2 id="tokens">Token register</h2>
-  <p class="h-sub">The values the site is allowed to use, with the reason each exists. Full machine copy: <a href="tokens.json">tokens.json</a>.</p>
-  <table id="tok-table">
-    <thead><tr><th>Token</th><th>CSS</th><th>Value</th><th>Why</th></tr></thead>
-    <tbody></tbody>
-  </table>
+  <h2 id="tokens">Design system</h2>
+  <p class="h-sub">The values the professional pages use, with the reason each exists. Source: <a href="assets/site-system.css">site-system.css</a>, taken from the homepage.</p>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Token</th><th>Value</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">--paper</td><td class="mono"><span class="chip" style="background:#FFFFFF"></span>#FFFFFF</td><td>Page background. White keeps the bitmaps and the blue the loudest things on the page.</td></tr>
+      <tr><td class="mono">--ink</td><td class="mono"><span class="chip" style="background:#101A3A"></span>#101A3A</td><td>Headlines and body text. Navy, not black, so it sits with the blues.</td></tr>
+      <tr><td class="mono">--muted</td><td class="mono"><span class="chip" style="background:#565E76"></span>#565E76</td><td>Secondary text and captions; AA contrast on white and on sky.</td></tr>
+      <tr><td class="mono">--deep</td><td class="mono"><span class="chip" style="background:#153486"></span>#153486</td><td>Primary buttons, the contact band, the D.I.C.E. instrument.</td></tr>
+      <tr><td class="mono">--bit</td><td class="mono"><span class="chip" style="background:#3F66D1"></span>#3F66D1</td><td>Bitmap blue: dithered skies, hover states, active marks.</td></tr>
+      <tr><td class="mono">--bit-text</td><td class="mono"><span class="chip" style="background:#2D4FB8"></span>#2D4FB8</td><td>The same blue darkened for text: links and labels pass AA.</td></tr>
+      <tr><td class="mono">--sky</td><td class="mono"><span class="chip" style="background:#D7E4F7"></span>#D7E4F7</td><td>Quiet fields: cards, the principles band, secondary buttons.</td></tr>
+      <tr><td class="mono">--cream</td><td class="mono"><span class="chip" style="background:#F3E9D2"></span>#F3E9D2</td><td>Text on deep blue and the engraved story. On the Atlas, cream becomes the paper.</td></tr>
+      <tr><td class="mono">Newsreader 300 italic</td><td class="mono">80 / 56 / 28</td><td>Display: H1, H2, H3.</td></tr>
+      <tr><td class="mono">Instrument Sans</td><td class="mono">18 / 14 caps</td><td>Body text and labels.</td></tr>
+      <tr><td class="mono">Grid</td><td class="mono">12 / 72 / 24</td><td>Columns, margin, gutter. Four columns, 20 margin, 12 gutter on phones.</td></tr>
+      <tr><td class="mono">--notch</td><td class="mono">4 px steps</td><td>Stepped corners on buttons and cards, the pixel edge of the bitmap world.</td></tr>
+    </tbody>
+  </table></div>
 
   <h2 id="laws">The laws</h2>
   <p class="h-sub">Short list. The full text lives in the canon files; these are the ones that decide arguments.</p>
   <div class="laws">
-    <div class="law"><div class="no">LAW 1</div><div class="t">Check first, define the change, verify it</div><p>Nothing ships on a claim. Bindings resolve, lint passes, live URL greps clean. Done means walked.</p></div>
-    <div class="law"><div class="no">LAW 2</div><div class="t">Copy documents, never argues</div><p>Camouflage: if deleting a line changes trust, it stays; if it changes the offer, it goes. Self-awards die on sight.</p></div>
-    <div class="law"><div class="no">LAW 3</div><div class="t">Every token carries a why</div><p>No color, spacing, or weight exists without a stated reason. Exceptions need a filed justification and a review date.</p></div>
-    <div class="law"><div class="no">LAW 4</div><div class="t">Anonymize by rule, disclose by field</div><p>Client identities are masked at the database layer; every case carries disclosure and attribution metadata. What stays quiet stays quiet by design.</p></div>
-    <div class="law"><div class="no">LAW 5</div><div class="t">Engine room is visible only on purpose</div><p>Build logs, drift checks, proofs: documented here, not on the public site. The site shows craft, not plumbing.</p></div>
-    <div class="law"><div class="no">LAW 6</div><div class="t">One idea per surface</div><p>The homepage sells one thesis. Studies and explorations live beside it, clearly labeled, never blended in.</p></div>
+    <div class="law"><div class="no">Law 1</div><div class="t">Check first, define the change, verify it</div><p>Nothing ships on a claim. Bindings resolve, lint passes, live URL greps clean. Done means walked.</p></div>
+    <div class="law"><div class="no">Law 2</div><div class="t">Copy documents, never argues</div><p>Camouflage: if deleting a line changes trust, it stays; if it changes the offer, it goes. Self-awards die on sight.</p></div>
+    <div class="law"><div class="no">Law 3</div><div class="t">Every token carries a why</div><p>No color, spacing, or weight exists without a stated reason. Exceptions need a filed justification and a review date.</p></div>
+    <div class="law"><div class="no">Law 4</div><div class="t">Anonymize by rule, disclose by field</div><p>Client identities are masked at the database layer; every case carries disclosure and attribution metadata. What stays quiet stays quiet by design.</p></div>
+    <div class="law"><div class="no">Law 5</div><div class="t">Engine room is visible only on purpose</div><p>Build logs, drift checks, proofs: documented here, not on the public site. The site shows craft, not plumbing.</p></div>
+    <div class="law"><div class="no">Law 6</div><div class="t">One idea per surface</div><p>The homepage sells one thesis. Studies and explorations live beside it, clearly labeled, never blended in.</p></div>
   </div>
 
   <h2 id="status">State of the system</h2>
-  <p class="h-sub">Recorded draft status. These notes are maintained by hand; they are not a live build monitor.</p>
-  <div class="status">
-    <div class="row"><span class="dot ok"></span><span class="what">Editorial revision, content, and CMS checked</span><span class="note">Draft checks passed 11 October 2026</span><span class="gate done">draft checked</span></div>
-    <div class="row"><span class="dot warn"></span><span class="what">Contact email still placeholder</span><span class="note">hello@example.com blocks ship</span><span class="gate open">ship gate</span></div>
-    <div class="row"><span class="dot ok"></span><span class="what">D.I.C.E. engine ported to the page</span><span class="note">Verified against engine.py v0.3, 7 of 7 seeds identical · 15 Oct 2026</span><span class="gate done">verified</span></div>
-    <div class="row"><span class="dot hold"></span><span class="what">Consult rate anchor undecided</span><span class="note">Whether pricing belongs on the public site remains a decision</span><span class="gate open">decision</span></div>
-    <div class="row"><span class="dot ok"></span><span class="what">v10 direction decided: the night canon</span><span class="note">Dark stage, paper workshop; decided with Bogdan 6 November 2026, wiring in build</span><span class="gate done">decided</span></div>
+  <p class="h-sub">Recorded status. These notes are maintained by hand; they are not a live build monitor.</p>
+  <div class="rows status">
+    <div class="row-item"><span class="what">Homepage: editorial layout with bitmap imagery</span><span class="note">Replaced the v9 light index on 9 November 2026; the v10 night canon was set aside</span><span class="gate">live</span></div>
+    <div class="row-item"><span class="what">One design system across the professional pages</span><span class="note">Home, work, behind the site and D.I.C.E. share site-system.css · 28 November 2026</span><span class="gate">live</span></div>
+    <div class="row-item"><span class="what">D.I.C.E. engine ported to the page</span><span class="note">Verified against engine.py v0.3, 7 of 7 seeds identical · 15 October 2026</span><span class="gate">verified</span></div>
+    <div class="row-item"><span class="what">Consult rate anchor undecided</span><span class="note">Whether pricing belongs on the public site remains a decision</span><span class="gate open">decision</span></div>
   </div>
 
-  <footer>
-    <div>The Workbench · part of the personal-site system · <span class="mono">github.com/boovuu/personal-site-mocks</span></div>
-    <div style="margin-top:4px">This page reads <a href="tokens.json">tokens.json</a> at build time. If a value here and the file disagree, the file wins and this page is stale.</div>
-  </footer>
-</div>
-<script src="tokens-data.js"></script>
-<script>
-(function(){
-  var tb = document.querySelector('#tok-table tbody');
-  try{
-    (window.TOKENS.groups||[]).forEach(function(g){ (g.tokens||[]).forEach(function(t){
-      var tr = document.createElement('tr');
-      tr.innerHTML = '<td class="mono">' + t.id + '</td>'
-        + '<td class="mono">' + (t.css||'') + '</td>'
-        + '<td class="mono"><span class="chip" style="background:' + t.value + '"></span>' + t.value + '</td>'
-        + '<td class="whycell">' + (t.why||'') + '</td>';
-      tb.appendChild(tr);
-    });});
-  }catch(e){ tb.innerHTML = '<tr><td colspan="4" class="whycell">Live read failed; the source of truth is <a href="tokens.json">tokens.json</a> in the repo.</td></tr>'; }
-})();
-</script>
+  <footer class="page-foot">Behind the site · part of the personal-site system · <span class="mono">github.com/boovuu/personal-site-mocks</span></footer>
+</main>
 </body>
 </html>
