@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 AUDITED_REVISION = "9439d1208b693d1f8001e428350b1f5396474484"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 TIMEZONE = ZoneInfo("Europe/Belgrade")
-UTILITY_SCRIPTS = {"/assets/trackers.js", "/assets/favicon-theme.js", "/assets/site-header.js"}
+UTILITY_SCRIPTS = {"/assets/trackers.js", "/assets/site-header.js"}
 HEADINGS = {"title", "h1", "h2", "h3", "h4", "h5", "h6"}
 # These routes are downloadable assets, design alternatives, or a deliberately unlisted study.
 UNLISTED_PREFIXES = ("assets/", "scripts/", "skills/", "identity-studies/", "atlas/site-editions/")
