@@ -1,0 +1,122 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
+const { join } = require('node:path');
+const vm = require('node:vm');
+
+const source = readFileSync(join(__dirname, '../assets/trackers.js'), 'utf8');
+const origin = 'https://bogdanvuckovic.com';
+const casePath = '/work/website-workspace.html';
+const eventName = 'case_contact_click';
+const tagEvent = ['event', eventName, { send_to: 'G-WGJ3XD54PL' }];
+
+function target() {
+  const listeners = {};
+  return {
+    addEventListener(type, fn) { (listeners[type] ??= []).push(fn); },
+    fire(type = 'click', options = {}) {
+      for (const fn of listeners[type] ?? []) fn({ type, button: 0, isTrusted: true, ...options });
+    },
+  };
+}
+
+function visit({ pathname = casePath, host = origin, iframe = false, gpc = false, consent = false } = {}) {
+  const window = { ...target(), location: { origin: host, pathname } };
+  window.top = iframe ? {} : window;
+  const attrs = new Set();
+  const link = {
+    ...target(), href: host + '/#contact',
+    hasAttribute: key => attrs.has(key), setAttribute: key => attrs.add(key),
+  };
+  const linkedin = target();
+  const checkbox = target();
+  const scripts = [];
+  const storage = new Map(consent ? [['atlas.clarity-consent.v1', 'granted']] : []);
+  const document = {
+    head: { appendChild: script => scripts.push(script.src) },
+    body: { appendChild(panel) { this.panel = panel; } },
+    getElementById: id => document.body.panel?.id === id ? document.body.panel : null,
+    getElementsByTagName: () => [{ parentNode: { insertBefore() {} } }],
+    createElement: () => ({ style: {}, querySelector: selector => selector === 'input' ? checkbox : {} }),
+    querySelectorAll: () => [],
+    querySelector: selector => ({
+      'footer a[data-atlas-cta="case-contact"]': link,
+      '#contact a[data-atlas-cta="linkedin"]': linkedin,
+    })[selector],
+  };
+  function load() {
+    vm.runInNewContext(source, {
+      window, document, navigator: { globalPrivacyControl: gpc },
+      localStorage: { getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value) },
+    });
+  }
+  load();
+  return {
+    link, linkedin, checkbox, scripts, load,
+    commands: () => Array.from(window.dataLayer).filter(item => item.event !== 'gtm.js').map(item => structuredClone([...item])),
+    clarity: () => Array.from(window.clarity?.q ?? [], args => structuredClone([...args])),
+  };
+}
+
+test('the case footer alone marks the public contact link and loads tracking once', () => {
+  const html = readFileSync(join(__dirname, '..', casePath), 'utf8');
+  assert.equal(html.match(/data-atlas-cta="case-contact"/g)?.length, 1);
+  const footer = html.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1];
+  assert.match(footer, /<a\b(?=[^>]*href="\/#contact")(?=[^>]*data-atlas-cta="case-contact")[^>]*>Start a conversation →<\/a>/);
+  const tags = html.match(/<script\b[^>]*src="\/assets\/trackers\.js[^"]*"[^>]*>/g);
+  assert.equal(tags?.length, 1);
+  assert.match(tags[0], /\bdefer\b/);
+  assert.doesNotMatch(tags[0], /data-clarity-only/);
+});
+
+test('each primary or middle activation queues one GA4 event through the existing GTM container', () => {
+  const page = visit();
+  assert.deepEqual(page.commands(), []);
+  assert.deepEqual(page.scripts, ['https://www.googletagmanager.com/gtm.js?id=GTM-MBGWTGHQ']);
+  page.link.fire();
+  assert.deepEqual(page.commands(), [tagEvent]);
+  assert.deepEqual(page.clarity(), []);
+  page.load();
+  page.link.fire('auxclick', { button: 1 });
+  assert.deepEqual(page.commands(), [tagEvent, tagEvent]);
+});
+
+test('scripted, canceled, right-click and retargeted actions are ignored by both trackers', () => {
+  const page = visit({ consent: true });
+  const initial = page.clarity();
+  page.link.fire('click', { isTrusted: false });
+  page.link.fire('click', { defaultPrevented: true });
+  page.link.fire('auxclick', { button: 2 });
+  page.link.href = origin + '/#work';
+  page.link.fire();
+  assert.deepEqual(page.commands(), []);
+  assert.deepEqual(page.clarity(), initial);
+});
+
+test('case events require the exact public page, a top-level window and no GPC signal', () => {
+  for (const options of [{ pathname: '/' }, { host: 'https://www.bogdanvuckovic.com' }, { iframe: true }, { gpc: true }]) {
+    const page = visit({ ...options, consent: true });
+    const initial = page.clarity();
+    page.link.fire();
+    assert.deepEqual(page.commands(), [], JSON.stringify(options));
+    assert.deepEqual(page.clarity(), initial);
+    if (options.gpc) assert.deepEqual(initial, []);
+  }
+});
+
+test('opting in starts Clarity and marks the case event while preserving LinkedIn tracking', () => {
+  const page = visit();
+  page.checkbox.checked = true;
+  page.checkbox.fire('change');
+  assert.ok(page.scripts.includes('https://www.clarity.ms/tag/zjxc30ib05'));
+  page.link.fire();
+  assert.deepEqual(page.commands(), [tagEvent]);
+  assert.deepEqual(page.clarity(), [
+    ['consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }],
+    ['upgrade', eventName], ['event', eventName],
+  ]);
+  const home = visit({ pathname: '/', consent: true });
+  home.linkedin.fire();
+  assert.deepEqual(home.commands(), []);
+  assert.deepEqual(home.clarity().slice(1), [['upgrade', 'linkedin_cta_click'], ['event', 'linkedin_cta_click']]);
+});
