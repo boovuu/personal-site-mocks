@@ -18,6 +18,27 @@ for (const directory of ['notes', 'work']) {
     if (file.endsWith('.html')) pages[directory + '/' + file] = directory === 'work' ? ['/#work', 'location'] : [];
   }
 }
+
+// Legacy entry points have no header. Validate their routes before handing
+// navigation checks to the real page. A missing header elsewhere still fails.
+const redirects = { 'work/wos.html': 'work/website-workspace.html' };
+for (const [file, target] of Object.entries(redirects)) {
+  const source = fs.readFileSync(path.join(root, file), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+  const required = [
+    ['canonical', `<link rel="canonical" href="https://bogdanvuckovic.com/${target}">`],
+    ['meta refresh', `<meta http-equiv="refresh" content="0; url=/${target}">`],
+    ['JavaScript redirect', `location.replace('/${target}'+location.search+location.hash)`],
+    ['fallback link', `<a href="/${target}">`],
+  ];
+  for (const [label, markup] of required) {
+    if (!source.includes(markup)) throw new Error(`Invalid ${label} in ${file}, expected /${target}`);
+  }
+  if (!Object.hasOwn(pages, target) || Object.hasOwn(redirects, target)) {
+    throw new Error(`Unchecked navigation destination /${target} in ${file}`);
+  }
+  delete pages[file];
+}
+
 for (const [file, [active, current]] of Object.entries(pages)) {
   const dest = path.join(root, file);
   const source = fs.readFileSync(dest, 'utf8');
