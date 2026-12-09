@@ -10,6 +10,8 @@
        are then managed from the GTM web UI with no repo edits.
        Source: tagmanager.google.com, container ID in the page header. */
     gtm: "GTM-MBGWTGHQ",
+    // Existing GA4 destination inside the container. Route events only, never configure it twice.
+    gtmDestination: "G-WGJ3XD54PL",
 
     /* Google Analytics 4 measurement ID for direct gtag.js, e.g. "G-ABCDEF1234".
        Fill EITHER gtm OR ga4, never both (double counting).
@@ -37,6 +39,15 @@
     document.head.appendChild(s);
   }
 
+  function onActivation(link, record) {
+    function handle(event) {
+      var button = event.type === "auxclick" ? 1 : 0;
+      if (event.isTrusted && !event.defaultPrevented && event.button === button) record();
+    }
+    link.addEventListener("click", handle);
+    link.addEventListener("auxclick", handle);
+  }
+
   function installClarity(projectId) {
     if (!/^[a-z0-9]+$/i.test(projectId) || !projectId || window.location.origin !== "https://bogdanvuckovic.com" ||
         window.top !== window || document.getElementById("atlas-recording-settings")) return;
@@ -61,17 +72,13 @@
       try { return localStorage.getItem(key) === "granted"; } catch (_) { return false; }
     }
 
-    var linkedinCta = document.querySelector('#contact a[data-atlas-cta="linkedin"]');
-    if (linkedinCta) {
-      function recordLinkedInClick(event) {
-        var activationButton = event.type === "auxclick" ? 1 : 0;
-        if (event.button !== activationButton || !event.isTrusted || event.defaultPrevented || !started || !allowed()) return;
-        window.clarity("upgrade", "linkedin_cta_click");
-        window.clarity("event", "linkedin_cta_click");
-      }
-      linkedinCta.addEventListener("click", recordLinkedInClick);
-      linkedinCta.addEventListener("auxclick", recordLinkedInClick);
+    function recordClick(name) {
+      if (!started || !allowed()) return;
+      window.clarity("upgrade", name);
+      window.clarity("event", name);
     }
+    var linkedinCta = document.querySelector('#contact a[data-atlas-cta="linkedin"]');
+    if (linkedinCta) onActivation(linkedinCta, function () { recordClick("linkedin_cta_click"); });
 
     function applyChoice() {
       var granted = allowed();
@@ -113,9 +120,10 @@
     });
     window.addEventListener("pageshow", applyChoice);
     applyChoice();
+    return recordClick;
   }
 
-  installClarity(CONFIG.clarity);
+  var recordClarityClick = installClarity(CONFIG.clarity);
   // These pages previously had no GTM or RB2B tags. They opt in only to the recording settings.
   if (document.currentScript && document.currentScript.hasAttribute("data-clarity-only")) return;
 
@@ -136,6 +144,23 @@
     window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
     inject("https://www.googletagmanager.com/gtm.js?id=" + CONFIG.gtm);
   }
+
+  function installCaseContact() {
+    if (window.location.origin !== "https://bogdanvuckovic.com" || window.top !== window ||
+        window.location.pathname !== "/work/website-workspace.html") return;
+    var link = document.querySelector('footer a[data-atlas-cta="case-contact"]');
+    if (!link || link.hasAttribute("data-atlas-tracked")) return;
+    link.setAttribute("data-atlas-tracked", "");
+    // GTM processes Google tag commands on its existing queue, even without a global gtag.
+    function sendTag() { window.dataLayer.push(arguments); }
+    onActivation(link, function () {
+      if (navigator.globalPrivacyControl === true || link.href !== window.location.origin + "/#contact") return;
+      var destination = CONFIG.ga4 || (CONFIG.gtm && CONFIG.gtmDestination);
+      if (destination) sendTag("event", "case_contact_click", { send_to: destination });
+      if (recordClarityClick) recordClarityClick("case_contact_click");
+    });
+  }
+  installCaseContact();
 
   /* RB2B pixel: their official inline loader, wired verbatim from the
      dashboard. Identifies US-traffic visitors; alerts deliver via Slack. */
