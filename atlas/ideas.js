@@ -8,7 +8,7 @@ const atlasSubjects = {
 
 
 const nightSailboatStudy = ['November 6 · A star above the boat','Look to the right of “Marketing growth. Website systems.” The sailboat sits low on the water. A bright star breaks through the clouds above it. At the foot of the full scene, a line from John Masefield’s Sea-Fever puts the two together: “and a star to steer her by”.',{src:'site-editions/v10-night-canon.jpg',alt:'Cream lettering at the left of a dark sea. On the right, a small sailboat sits below a bright star in the storm clouds.',caption:'Explore the November 6 night draft',href:'site-editions/v10-night-canon.html'}];
-const hermesPortraitStudy = ['A face drawn in small marks','Bogdan remembers the visual reference coming from Hermes Agent. These two examples show the style he remembers. The exact image Petar saw is still unknown. The first is the portrait on the “Persistent Memory” card. Look at the cheek beneath the eye: short pale marks pick out the light, while the shadow beside the nose falls almost completely black.',{src:'site-editions/hermes-persistent-memory.webp',alt:'A monochrome sculpted face on black. Rows of small pale marks pick out the curls, eyes and cheek.',caption:'“Persistent Memory” artwork · Nous Research, Hermes Agent website',href:'https://hermes-agent.nousresearch.com/'}];
+const hermesPortraitStudy = ['A face drawn in small marks','I remember the visual reference coming from Hermes Agent. These two examples show the style I remember. The exact image Petar saw is still unknown. The first is the portrait on the “Persistent Memory” card. Look at the cheek beneath the eye: short pale marks pick out the light, while the shadow beside the nose falls almost completely black.',{src:'site-editions/hermes-persistent-memory.webp',alt:'A monochrome sculpted face on black. Rows of small pale marks pick out the curls, eyes and cheek.',caption:'“Persistent Memory” artwork · Nous Research, Hermes Agent website',href:'https://hermes-agent.nousresearch.com/'}];
 const hermesBackdropStudy = ['A second reference in blue','Hermes Desktop uses this illustration as a faint backdrop. Shown here at its original contrast, a small figure climbs a flight of steps. The lit edges of the steps are bare cream. Broken blue marks give the stone its shadows. You can already see how much shape two colours can carry.',{src:'site-editions/hermes-desktop-backdrop.webp',alt:'A small figure on pale steps beside a much larger sculpted figure. Textured blue ink describes the stone and the shadows.',caption:'View the original backdrop in the Hermes Desktop archive',href:'https://github.com/NousResearch/hermes-agent/blob/51c68d4ab1a9e3c62fb1048fccb84144c409f0e7/apps/desktop/public/ds-assets/filler-bg0.jpg'}];
 const dottedSailboatStudy = ['Petar applies the marks to the same sailboat','Find the sail on the right, then follow the bright strip of water beneath it. Both appear in the original night scene. Petar’s saved page contains a smaller copy of that very image. In the Perspective section he renders its dark areas with heavier blue marks and lets white show through the light. You can still locate the boat by the shape of its sail.',{src:'site-editions/petar-dotted-sailboat.png',alt:'The original seascape rendered in small blue marks, with storm clouds on the left and the triangular sail on the right.',caption:'See the dotted sailboat in the working Perspective section',href:'../index.html#approach'}];
 const petarSkyStudy = ['November 9 · The dots become the opening sky','Now look at the clouds above the headline. Petar uses the same dots and crosses here, with room for the words in the middle. The browser draws this sky separately. The sailboat image itself appears one section below. Masefield’s line, once at the foot of the night scene, now sits just above the title.',{src:'personal-home-hero.jpg',alt:'Blue marks form a cloud bank around the centered headline “The work behind the website.” The Masefield quotation sits above the title.',caption:'Explore the finished homepage',href:'../index.html#top'}];
@@ -17,71 +17,71 @@ const atlasIdeas = [
   {
     id:'website-purpose', mapPoint:[0.58,0.47], mapLabel:'Writing a website brief', trailFrom:'quartermaster', subject:'websites', kind:'Guide',
     title:'What do you want your website to do?',
-    summary:'A website brief starts with a person and a decision. Who is visiting, and what should they be able to decide after reading?',
-    detail:'One example from the guide is an operations leader deciding whether to request a demonstration. That gives the writer something to work with. The page can show which problems the product solves, who already uses it, and what a demonstration covers.',
+    summary:'Try briefing me on your homepage without naming a single section. Who’s coming? What do you want them to be able to decide by the time they leave?',
+    detail:'Say it’s an operations lead deciding whether a demo is worth an hour. Now I can make a page. Show me the job they’re trying to do, which part the product handles and what they’ll still have to do themselves.',
     sources:[['Read the website briefing guide','../notes/website-purpose.html']],
     related:[['abm','Follow the ABM story: what changes when this brief concerns a specific company and the next step in its visit?'],['camouflage','Once you know what the buyer needs to decide, consider how much of the argument the homepage should make for them.'],['brand','A buyer who already knows the brand brings something different to that same page.']]
   },
   {
     id:'camouflage', mapPoint:[0.26,0.25], mapLabel:'Selling through evidence', trailFrom:'website-purpose', subject:'websites', kind:'Essay',
     title:'What happens when a homepage stops trying so hard to sell?',
-    summary:'“Sell by camouflaging intent” began with an observation from sales. A buyer can sense when the seller needs a yes.',
-    detail:'The essay follows that observation into website copy. If a company shows its work, a prospective buyer can inspect the reasoning and reach a conclusion. The essay draws on sales and negotiation writing to ask when explicit persuasion gets in the way.',
+    summary:'You know that moment in a sales conversation when you realise the other guy needs a yes? I can feel it on a homepage too.',
+    detail:'That’s where “Sell by camouflaging intent” came from. I’d love to win the work. So here, have a look at a decision I made and the other two things I could have done. Would you have picked the same one?',
     sources:[['Read “Sell by camouflaging intent”','../notes/sell-by-camouflage.html']],
     related:[['website-purpose','The companion guide turns the essay’s question into a brief. It asks which decision belongs to the visitor.']]
   },
   {
     id:'brand', mapPoint:[0.78,0.23], mapLabel:'The buyer who knows you', trailFrom:'website-purpose', subject:'websites', kind:'Essay',
     title:'When does the brand sell? When does the website?',
-    summary:'Two buyers can visit the same page with very different starting points. One already trusts the company. The other has just heard its name.',
-    detail:'The essay asks what each buyer needs and which investment could help. Recognition may begin long before a visit. Once someone arrives, the site can give them evidence, explain the offer and make the next step clear.',
+    summary:'You’ve heard a friend swear by a product for six months. I found it ten seconds ago. We’re looking at the same page. Which of us is the headline written for?',
+    detail:'I want to know what the buyer brought with them before we give the website all the credit. Then I want to see what happens when somebody arrives with none of that goodwill.',
     sources:[['Read the brand and website essay','../notes/brand-and-website.html']],
     related:[['website-purpose','Use the distinction to decide what a specific page should help a buyer do.']]
   },
   {
     id:'quartermaster', mapPoint:[0.34,0.74], mapLabel:'Who decides?', subject:'websites', kind:'Essay',
     title:'What can a pirate quartermaster teach a marketing team?',
-    summary:'On the ships in this essay, the captain commanded in battle. The quartermaster handled provisions, distribution and disputes.',
-    detail:'The division of responsibility gives the essay its modern question. After a team agrees on a marketing objective, who can allocate resources, resolve a disagreement and answer to the people doing the work?',
+    summary:'Everyone wants to be the captain. I keep coming back to the guy who had to divide the provisions and settle an argument with half the ship listening.',
+    detail:'Picture a marketing team the night before launch. Sales wants a demo form. Product wants an open tour. The designer has already built both. Who gets to make the call, and who comes back on Monday to find out if it worked? That’s why I went looking into pirate quartermasters.',
     sources:[['Read “The quartermaster’s place”','../notes/quartermaster.html']],
     related:[['abm-playbook','The ABM playbook turns this ownership question into a proposed process: who reviews a signal, chooses a response and checks the result?'],['website-purpose','A website brief eventually reaches the same practical question. Who owns the decision and the outcome?']]
   },
   {
     id:'healthcare', mapPoint:[0.43,0.52], mapLabel:'Comparing 60 companies', trailFrom:'market-shift', subject:'research', kind:'Research in progress',
     title:'Which healthtech companies might need help with their websites?',
-    summary:'A market selloff prompted a question about website work. To investigate, Bogdan compared 30 selected healthtech companies with 30 cybersecurity companies, with help from the AI agents he works with.',
-    detail:'Five healthtech companies and four cybersecurity companies showed signs of website or conversion work. Two questions are still open: which of these companies use Webflow, and whether any of them has a budget for outside help.',
+    summary:'I picked 30 healthtech companies and 30 in cybersecurity. With help from my AI agents I went looking for signs that somebody was doing serious work on their site.',
+    detail:'Five on one side, four on the other. That’s close enough to make me suspicious of my own theory. I still need to find out who’s using Webflow and who actually has money for outside help.',
     sources:[['The comparison of 60 companies', null],['The separate list of nine pharma leads', null]],
     related:[['market-shift','Go back to the observation that prompted the comparison.'],['vertical-method','See how the comparison led to a proposed test for other industries.'],['pharma','See why the nine pharmaceutical leads were counted separately.']]
   },
   {
     id:'market-shift', mapPoint:[0.7,0.26], mapLabel:'Market selloff',subject:'research',kind:'Starting question',
     title:'What could a market selloff tell us about future website work?',
-    summary:'The initial thought was about share prices. The more useful question was whether a change in the market would show up in the work companies needed.',
-    detail:'The research draft reconstructs this starting point. It turns the observation into things someone could look for, including hiring for a website team, asking for an outside partner, or setting money aside for a project. The original market dates and indices still need checking.',
+    summary:'I was looking at a market selloff and somehow ended up wondering who was going to need a website.',
+    detail:'It’s a big jump. I’d need to check the dates and indices first. Then I’d look for the moment somebody opens a role, puts money aside or starts looking for an outside team. Can you spot that before the brief goes out?',
     sources:[['How the question was reconstructed', null]],
-    related:[['healthcare','Follow the first comparison, where Bogdan and his AI agents looked for those signs at individual companies.']]
+    related:[['healthcare','Follow the first comparison, where my AI agents and I looked for those signs at individual companies.']]
   },
   {
     id:'vertical-method', mapPoint:[0.23,0.21], mapLabel:'Testing buyer demand', trailFrom:'healthcare',subject:'research',kind:'Proposed method',
     title:'How could you tell whether an industry will buy website services?',
-    summary:'The proposed Vertical Momentum Lab starts with a company event and asks what evidence would connect it to an actual purchase.',
-    detail:'A job listing can tell you which tools a company uses. A request for an outside partner tells you something different. The draft sets out what to check at each step and proposes testing the method in conversations with buyers.',
+    summary:'If a company hires a Webflow developer, do I put them on my list or take them off it?',
+    detail:'They’ve given me two clues. There’s work to do. And they might be planning to do it all themselves. I’d take a few of those job posts into a conversation with the people hiring and see which way I got it wrong.',
     sources:[['The proposed research method', null]],
     related:[['healthcare','The healthtech comparison exposed the gap between seeing website activity and finding a buyer.']]
   },
   {
     id:'pharma', mapPoint:[0.62,0.78], mapLabel:'Nine pharma leads', trailFrom:'healthcare',subject:'research',kind:'Research note',
     title:'Where did pharmaceutical website leads turn up?',
-    summary:'A separate search found nine leads around pharmaceuticals. Some Webflow projects appeared among companies serving the industry.',
-    detail:'The list was assembled to find leads. It used a different selection process from the healthtech and cybersecurity comparison. A project at a service provider also leaves open whether a drug manufacturer would buy the same service.',
+    summary:'Nine leads turned up around pharma. The interesting part was where the Webflow work was hiding.',
+    detail:'Some of it was at companies serving the industry. Does the manufacturer buy the same way? I can’t tell from this list. I kept the nine separate because I’d found them differently from the sixty in the first comparison.',
     sources:[['The nine-lead discovery note', null]],
-    related:[['healthcare','Return to the two groups that Bogdan and his AI agents screened in the original comparison.']]
+    related:[['healthcare','Return to the two groups that my AI agents and I screened in the original comparison.']]
   },
   {
     id:'dice', mapPoint:[0.16, 0.15], mobilePoint:[0.23, 0.06], mapLabel:'1 · The first question',subject:'making',kind:'Working creative tool',
     title:'How do you get AI to go beyond the words you give it?',
-    summary:'“Do you know some creative processes for AI to commit creative output. Basic ai is not creative enough.” Bogdan wanted to change how an AI arrived at an idea. Gemini’s first reply proposed five ways to work on a brief (conversation, pp. 1–2).',
+    summary:'“Basic ai is not creative enough.” That was my opening complaint to Gemini. It came back with five perfectly sensible ways to get unstuck. I kept thinking about what happens when you cut a deck of cards.',
     sections:[
       ['Oblique Strategies: introduce a constraint','Brian Eno and Peter Schmidt published their Oblique Strategies deck in 1975. Each card offered a short instruction or dilemma for a creative block. Gemini adapted the principle to a prompt by ruling out the most familiar solution, borrowing a tone from elsewhere and solving the problem through an unfamiliar mechanism. A constraint has a practical purpose here. If the obvious answer breaks a rule, the model has a reason to try another. The person writing the brief still chooses what to rule out.'],
       ['Multi-perspective critique: let the objections differ','Gemini called this the “Pixar Braintrust Model”. It suggested giving one draft to a pragmatist, an experimental artist and a devil’s advocate, then rewriting it in light of their disagreement. The pragmatist might ask whether an idea can be made. The artist might ask whether it is worth making. These are roles played by one model, so the useful evidence is what changes in the draft after each objection.'],
@@ -89,28 +89,28 @@ const atlasIdeas = [
       ['Recursive looping: revise the rule behind a draft','Generate five concepts, pick the strangest, and ask what assumption it still shares with the obvious ones. Then write it again with that assumption broken. Each round supplies material for the next. This distinction would matter in the wolf test, where a more elaborate picture still preserved the original composition.'],
       ['Semantic deconstruction: describe the effect','Gemini took the vague request for an “engaging” pitch introduction and made it concrete. Start halfway through a mistake. Use short sentences. Let the listener sense that something has been left unsaid. The writer can inspect the result and judge whether it creates tension. Later, Gemini tried the same move on the word “wolf”, with quite different consequences.']
     ],
-    detail:'Bogdan’s next question introduced a different source of variation. Could a three-card draw or a Celtic Cross quietly structure the answer? Could the person asking the question do something equivalent to cutting the deck? Gemini suggested a phrase or the first five words someone saw in the room (pp. 2–3). The words now had a job in the experiment. The image test would reveal what else Gemini was doing with them.',
-    sources:[['Read the opening exchange (transcript excerpts)','dice-origin.txt'],['Open the D.I.C.E. coin and copy the command','../dice.html'],['Read the later rules for the draw','https://gist.githubusercontent.com/boovuu/42303606f20a52a02cd5ff5b69520ffe/raw/RITUAL.md']],
+    detail:'What if I asked a question and let a tarot reading happen backstage? I wanted my hand in the shuffle. Gemini suggested giving it the first five words I saw around me. Fine. Let’s see what you do with them.',
+    sources:[['Read the opening exchange (transcript excerpts)','dice-origin.txt'],['Try D.I.C.E. in an AI chat','../dice.html'],['Read the later rules for the draw','https://gist.githubusercontent.com/boovuu/42303606f20a52a02cd5ff5b69520ffe/raw/RITUAL.md']],
     related:[['dice-wolf','Follow the image test: same request, same five words, different picture.'],['four-brothers','A proposed next experiment would have four reviewers examine what someone made with the cards.'],['trust','Read the later essay that compares a card draw with a recorded Banana Wars match.']]
   },
   {
     id:'dice-wolf', mapPoint:[0.47, 0.1], mobilePoint:[0.74, 0.13], mapLabel:'2 · The wolf test', trailFrom:'dice',subject:'making',kind:'Gemini experiment',
-    title:'Could the same five words lead to a different picture?',
-    summary:'Bogdan asked Gemini to write a prompt he could paste into a fresh chat. His brief was “i want to create an image, visually striking, out of this world, never seen before, introducing new color, just beautiful”. He left the subject open. To see what the hidden card draw would suggest, he gave it five words to shuffle with.',
-    detail:'What made the second prompt feel different was where the scene came from. In Gemini’s account of the draw, the Nine of Pentacles suggested an immaculate, secluded space. The Three of Swords gave that space a fracture. The High Priestess drew the camera close to a strange liquid catching the light inside it. Bogdan had asked for beauty and an unfamiliar colour. White stone and liquid metal were Gemini’s way of answering that request. His next message began, “This sounds good”.',
+    title:'I gave it a wolf and a roof. Guess what I got.',
+    summary:'My prompt was vague on purpose. “i want to create an image, visually striking, out of this world, never seen before, introducing new color, just beautiful”. I was testing the randomness. The only other thing I gave Gemini was five words to shuffle the cards.',
+    detail:'I wrote “This sounds good”. A pretty calm way of putting it, considering how excited I was. Gemini attributed the sanctuary to the Nine of Pentacles, the fracture to the Three of Swords and the close-up to the High Priestess. I could see what had changed in the prompt. I still had to find out whether the trick would work twice.',
     sources:[['Read the corrections and compare the two prompts','dice-origin.txt'],['Read the instructions for a D.I.C.E. session','https://gist.githubusercontent.com/boovuu/42303606f20a52a02cd5ff5b69520ffe/raw/RITUAL.md']],
     related:[['dice-trials','Follow the five-word method into a homepage, a game and another image.'],['dice','Go back to the five creative processes in the opening exchange.']]
   },
   {
     id:'dice-trials', mapPoint:[0.79, 0.16], mobilePoint:[0.25, 0.24], mapLabel:'3 · Field tests', trailFrom:'dice-wolf',subject:'making',kind:'Gemini experiments',
     title:'Would the five-word method work on another brief?',
-    summary:'The wolf and the white stone came from the same five words. After that, Bogdan kept the five-word procedure and supplied fresh words for each task. Changing both the brief and the words made these trials a way to find weaknesses. They could not, on their own, measure an improvement in creativity.',
+    summary:'The white stone worked once. I had a lot more questions for Gemini. Could I take the same idea into a homepage, a career decision, a game?',
     sections:[
-      ['A satirical agency homepage','The very next brief asked for a polished agency website whose respectable exterior concealed a satire. The words were “pentagon, viscose, pellets, broom, saps”. In its explanation, Gemini associated viscose with slick language and a broom with sweeping data away. The result served the brief, but Bogdan could still trace its ideas back to the meanings of his words. He asked Gemini to explain the logic and whether it had actually done a tarot reading (pp. 14–16).'],
-      ['Trying the method on advice','With “despise, caravel, blending, sock, juice”, Bogdan switched from making an object to thinking through a career decision. Gemini used a three-card reading to frame a practical step: turn completed work into a case study. Here the reader could judge whether the suggestion was useful. The conversation records the suggestion, without a follow-up showing what happened when it was tried (pp. 16–17).'],
-      ['A game built on sand','Bogdan returned to game design with “sand, markpliers, forklift, zion, poof”. Gemini proposed Granular Apex. The player moved heavy cargo over sand that slipped away under the wheels. Here the evidence was visible in the rules of the game. One of the five words had become the ground the whole game depended on. Bogdan asked, “why did you use sand?” (pp. 16–19).'],
+      ['A satirical agency homepage','I wanted an agency site that looked impeccably respectable until you realised it was satire. The five words were “pentagon, viscose, pellets, broom, saps”. Gemini took slick language from viscose and swept data away with the broom. There it was again. Even when I liked the answer I could see the words in it.'],
+      ['Trying the method on advice','I tried a career question with “despise, caravel, blending, sock, juice”. The reading suggested turning finished work into a case study. Sensible enough. I can show you the suggestion. I can’t tell you what difference it made.'],
+      ['A game built on sand','Then I asked for a game. I gave it “sand, markpliers, forklift, zion, poof”. It came back with Granular Apex. You move heavy cargo across a bed of shifting sand. My next question took five words too. “why did you use sand?”'],
       ['An orchid field seen through glass','For Petar’s image, the brief already specified pastel orchids, one blue bloom in focus and a glass-like blur. The five words were “komp, ekran, telefon, mis, tastatura”. Gemini borrowed backlighting from a screen and repeated patterns from a keyboard. The flowers stayed central, yet the explanation still traced their treatment to the seed. The glass effect was already in the brief, so the finished description alone could not establish what the five words had contributed (pp. 21–22).'],
-      ['Putting the rule into writing','Bogdan asked for instructions he could paste into a document and later for a version he could try with another model (pp. 19–24). The exported prompt still invited the AI to extract sensory qualities from the words. The later D.I.C.E. specification gives them one precise job. Code converts the words into a number that determines the cards. Once dealt, the cards and the brief supply the material for the reading. Repeating the words lets someone check the draw.']
+      ['Putting the rule into writing','I asked for instructions I could paste into a document and later for a version I could try with another model (pp. 19–24). The exported prompt still invited the AI to extract sensory qualities from the words. The later D.I.C.E. specification gives them one precise job. Code converts the words into a number that determines the cards. Once dealt, the cards and the brief supply the material for the reading. Repeating the words lets someone check the draw.']
     ],
     detail:'The wolf trial supplied a striking example. The sand trial supplied a way to catch the old habit when it returned. That leaves a design question for the next stop. How do you show the difference between the starting point chance gives you and the direction you decide to take?',
     sources:[['Read the trial notes and page references','dice-origin.txt'],['Read the rules of the later draw','https://gist.githubusercontent.com/boovuu/42303606f20a52a02cd5ff5b69520ffe/raw/RITUAL.md']],
@@ -119,26 +119,26 @@ const atlasIdeas = [
   {
     id:'dice-coin', nextStop:'dice-seed', mapPoint:[0.88, 0.34], mobilePoint:[0.75, 0.3], mapLabel:'4 · The coin', trailFrom:'dice-trials',subject:'making',kind:'Illustrated object',
     title:'Who put Cassiopeia on the coin?',
-    summary:'On 11 October 2026, Bogdan asked Claude to design a two-sided coin for his personal website. He had already chosen what belonged on each face. A compass would stand for the courage to choose a direction. A small constellation would stand for the starting point chance could give him in D.I.C.E. The constellation still had to be drawn.',
+    summary:'I wanted a coin with two faces. On one side, the part of life that happens to you by chance. On the other, the direction you have the guts to pick for yourself. I took that idea to Claude on 11 October.',
     sections:[
-      ['A small detail in the first website brief','Two days earlier, after seeing three homepage proposals, Bogdan had sent an editorial brief that floated an astrolabe or a coin as a hidden detail. Both already belonged to the visual language of his crew, the AI agents he works with. Killick had a brass coin engraved with a giving hand, Metis a navigator’s astrolabe, and Bogdan five irregular dots called the Captain’s Seed. In the October 11 brief he asked Claude to preserve all three while drawing the new object.'],
+      ['A small detail in the first website brief','Two days earlier I’d suggested hiding a coin or an astrolabe somewhere on my homepage. My little crew of AI agents already had their marks. Killick had a brass coin with a giving hand. Metis had an astrolabe. I had five irregular dots. I asked Claude to keep all three marks intact.'],
       ['Claude named the object and set the course','Claude proposed “The Reckoning Coin”. The name came from dead reckoning, where a navigator estimates a position from a known starting point and a chosen heading. Claude called the faces Bearing and Seed and suggested putting Bearing first on the personal site and Seed first in D.I.C.E. The compass line points to 022.5°, north-northeast. The off-north heading is a choice someone has made. A later review explicitly asked to keep that angle.'],
-      ['Bogdan recognised a constellation','Looking at the proposal that afternoon, Bogdan asked, “oh my god can we use it? should we connect the 5 stars to cassiopeia ?” Claude redrew the stars from their sky positions, varied their sizes by brightness and added a dashed line towards Polaris. Cassiopeia gave the Seed face a practical role in the drawing. The stars help you find north. Turn the coin and the compass shows where you have chosen to go.'],
+      ['I recognised a constellation','Looking at the proposal that afternoon, I asked, “oh my god can we use it? should we connect the 5 stars to cassiopeia ?” Claude redrew the stars from their sky positions, varied their sizes by brightness and added a dashed line towards Polaris. Cassiopeia gave the Seed face a practical role in the drawing. The stars help you find north. Turn the coin and the compass shows where you have chosen to go.'],
       ['When the five stars became five words','The October 11 study kept the Captain’s five-dot mark as a separate emblem. On October 23 the D.I.C.E. story page gave readers a more specific way to read the stars on this coin: one for each word they bring to the draw. That line ties the finished object back to the creative experiment.']
     ],
     detail:'In the Atlas you can trace the finished drawing back to five marks and a constellation, then turn the coin. The earlier stages are reconstructed drawing studies.',
-    sources:[['Read the October 11 coin design study','../identity-studies/reckoning-coin-cassiopeia.html'],['See the October 23 five-word story page','../dice-story.html'],['Try the illustrated coin and its D.I.C.E. command','../dice.html']],
+    sources:[['Toss the coin and explore its design','../identity-studies/reckoning-coin-cassiopeia.html'],['See the October 23 five-word story page','../dice-story.html'],['Try D.I.C.E. in an AI chat','../dice.html']],
     related:[['personal-site','See the rejected homepages, the boat at sea and the sky above the eventual headline.'],['dice-trials','Return to the experiments that established what the five words should do.']]
   },
   {
     id:'personal-site', nextStop:'site-precision', mapPoint:[0.12,0.42], mobilePoint:[0.20,0.10], mapLabel:'The brief',subject:'websites',kind:'Design history',
-    title:'What did Bogdan want his own website to show?',
-    summary:'On 9 October 2026, Bogdan wanted a project on which he could try Source by Webflow. A personal site would let him use his skills together and give a potential client a reason to hire him. That afternoon he described what a visitor should see: “a prsentation of good work how everything is connected and built with reason.”',
+    title:'What did I want you to see in my work?',
+    summary:'This whole thing started because I wanted an excuse to try Source by Webflow. I could put everything I do in one place. Easy. Then I had to figure out how to explain what I actually do.',
     sections:[
-      ['October 9 · Three homepages and a new brief','Hermes, one of the AI agents Bogdan works with, built three versions. One used black and white with an indigo accent, one resembled a terminal, and one drew on the Privateer Registry. From his phone Bogdan replied, “I hate all three directions.” He wanted breathing room, a serif with character and a way to show the reasoning behind the work. In the brief he sent back, a coin or an astrolabe could appear as a small detail. A later editorial version gave him a line to build around: “A website should carry the work.”'],
-      ['October 11 · The detail becomes an object','Bogdan brought Claude a brief for a compass on one face and a constellation on the other. After Claude proposed the name Reckoning Coin, Bogdan suggested Cassiopeia. Hermes filed the identity study that afternoon. The design gave the personal site the Bearing face and D.I.C.E. the Seed face. The archive preserves the Claude exchange and the filed study. The intermediate GPT refinement is still missing.'],
-      ['October 11 to November 6 · A boat small enough for the sea','An evening commit added a cinematic preview with a lone sailboat, storm clouds and one bright star. The commissioning exchange is missing. Weeks later, in the November 6 walkthrough, Hermes recorded what Bogdan wanted the scene to convey: “sitni si u velikom strašnom moru ali hrabar jer imaš cilj” (you are small in a vast, frightening sea, but brave because you have a destination). The night design became a site draft.',{src:'../assets/cinematic-sea.png',alt:'A lone sailboat beneath storm clouds and a bright star.',caption:'The cinematic preview image, added to the site archive on October 11.'}],
-      ['November 9 · A sky made of dots and crosses','Petar, who designed the site with Bogdan, worked from the sailboat image. Inspired by the graphics of Hermes Agent, he gave the scene a dotted treatment. You can see the same sailboat in blue dots in the Perspective section. Above the title, the page draws a separate sky with the same marks. The ship and lighthouse appear in an engraving farther down the page.',{src:'personal-home-hero.jpg',alt:'The personal homepage with a dithered sky behind the headline The work behind the website.',caption:'The November editorial homepage, rendered from the recovered page. Its sky is drawn by the browser.'}]
+      ['October 9 · Three homepages and a new brief','On 9 October Hermes gave me three directions. I was on my phone when I wrote back, “I hate all three directions.” Harsh, I know. I wanted room to breathe. More importantly, I wanted you to see why I made a particular call. I’d written it down that afternoon, typos and all. “a prsentation of good work how everything is connected and built with reason.”'],
+      ['October 11 · The detail becomes an object','I thought a coin might be a nice little detail. Two days later I was talking to Claude about Cassiopeia, a compass bearing and which side you ought to see first. We ended up giving the website the compass and D.I.C.E. the stars.'],
+      ['October 11 to November 6 · A boat small enough for the sea','Look how small the boat is. That’s the whole thing for me. In the November walkthrough I put it in Serbian. “sitni si u velikom strašnom moru ali hrabar jer imaš cilj”. You’re tiny in this huge, frightening sea, but you’re brave because you know where you’re going.',{src:'../assets/cinematic-sea.png',alt:'A lone sailboat beneath storm clouds and a bright star.',caption:'The cinematic preview image, added to the site archive on October 11.'}],
+      ['November 9 · A sky made of dots and crosses','Petar, who designed the site with me, worked from the sailboat image. Inspired by the graphics of Hermes Agent, he gave the scene a dotted treatment. You can see the same sailboat in blue dots in the Perspective section. Above the title, the page draws a separate sky with the same marks. The ship and lighthouse appear in an engraving farther down the page.',{src:'personal-home-hero.jpg',alt:'The personal homepage with a dithered sky behind the headline The work behind the website.',caption:'The November editorial homepage, rendered from the recovered page. Its sky is drawn by the browser.'}]
     ],
     detail:'Open the homepage to see the sky at its original scale. The D.I.C.E. section farther down carries the line from the coin brief, “Chance opens. The bearing is yours.”',
     sources:[['Open the homepage','../index.html'],['See Petar’s ship-and-lighthouse engraving from the story section','personal-story-engraving.jpg'],['Read the dated archive references','dice-origin.txt'],['Open the first October 9 mockup','site-editions/v1-vercel-precision.html'],['Open the cinematic seascape','../assets/cinematic-sea.png'],['View the November 6 night draft','site-editions/v10-night-canon.html']],
@@ -148,30 +148,30 @@ const atlasIdeas = [
     id:'site-precision', nextStop:'site-terminal', trailFrom:'personal-site', mapPoint:[0.36,0.13], mobilePoint:[0.73,0.16], mapLabel:'V1 · Precision', subject:'websites',kind:'Homepage proposal · October 9',
     title:'Vercel precision', summary:'Hermes set “I make Webflow sites measurably grow” in white and grey on black. Indigo carried the visitor’s eye to the consultation button.',
     edition:['site-editions/v1-vercel-precision.jpg','The first proposal, with a black background, a large white headline and an indigo button.','site-editions/v1-vercel-precision.html'],
-    detail:'The reasons toggle opens the annotations attached to the headline, work samples and call to action. This was one of three alternatives Bogdan reviewed together that evening.',
-    sources:[['Open the October 9 design','site-editions/v1-vercel-precision.html']],related:[['site-terminal','See how the same headline changes in a terminal.'],['site-verdict','Read Bogdan’s response to the three proposals.']]
+    detail:'The reasons toggle opens the annotations attached to the headline, work samples and call to action. This was one of three alternatives I reviewed together that evening.',
+    sources:[['Open the October 9 design','site-editions/v1-vercel-precision.html']],related:[['site-terminal','See how the same headline changes in a terminal.'],['site-verdict','Read my response to the three proposals.']]
   },
   {
     id:'site-terminal', nextStop:'site-registry', trailFrom:'personal-site', mapPoint:[0.41,0.40], mobilePoint:[0.28,0.31], mapLabel:'V2 · Terminal',subject:'websites',kind:'Homepage proposal · October 9',
     title:'Terminal ember', summary:'The second proposal turned the same promise into a command line. A cursor followed the headline, work appeared as a commit log, and booking a consultation looked like running a command.',
     edition:['site-editions/v2-terminal-ember.jpg','The second proposal presents the homepage in monospaced terminal type.','site-editions/v2-terminal-ember.html'],
-    detail:'This is where the type Bogdan called “prgrammy” is easiest to see. His verdict came after reviewing all three designs.',
+    detail:'This is where the type I called “prgrammy” is easiest to see. My verdict came after reviewing all three designs.',
     sources:[['Open the October 9 design','site-editions/v2-terminal-ember.html']],related:[['site-registry','Open the third proposal from the same afternoon.'],['site-verdict','Read the review of all three.']]
   },
   {
     id:'site-registry', nextStop:'site-verdict', trailFrom:'personal-site', mapPoint:[0.24,0.74], mobilePoint:[0.75,0.38], mapLabel:'V3 · Registry',subject:'websites',kind:'Homepage proposal · October 9',
     title:'The Privateer Registry',summary:'Hermes used the crew’s maritime vocabulary throughout the third proposal. Projects became voyages in a ledger, and the visitor could seal a commission. The headline read “Growth, measured & built with reason”.',
     edition:['site-editions/v3-privateer-registry.jpg','The third proposal uses the look of a privateer’s ledger and a serif headline.','site-editions/v3-privateer-registry.html'],
-    detail:'In the brief that followed, Bogdan kept a place for a small navigation mark. He wanted visitors to pay attention to the work that surrounded it.',
-    sources:[['Open the October 9 design','site-editions/v3-privateer-registry.html']],related:[['site-verdict','Read the message Bogdan sent from his phone.']]
+    detail:'In the brief that followed, I kept a place for a small navigation mark. I wanted visitors to pay attention to the work that surrounded it.',
+    sources:[['Open the October 9 design','site-editions/v3-privateer-registry.html']],related:[['site-verdict','Read the message I sent from my phone.']]
   },
   {
     id:'site-verdict', nextStop:'site-sailboat',trailFrom:'site-terminal',alsoFrom:['site-precision','site-registry'],mapPoint:[0.57,0.55],mobilePoint:[0.28,0.53],mapLabel:'Why all three fell short',subject:'websites',kind:'Design review · October 9',
-    title:'Why did Bogdan reject all three?',summary:'“I hate all three directions. Dont like dark or at least on that setupx lacks breathing area. Hate prgrammy fonts”',
+    title:'Why did I reject all three?',summary:'“I hate all three directions. Dont like dark or at least on that setupx lacks breathing area. Hate prgrammy fonts”',
     sections:[
-      ['The next three tries gave the words more room','Bogdan sent that message from his phone. Hermes kept the opening promise about growth and tried three ways of setting it on a light page. Warm Minimal used the rounded letters of Fraunces. Gallery set the same words in a finer serif and called the projects “Selected work”. Editorial Sunlight tried a taller, narrower headline. You can open all three drafts below.'],
-      ['V7 gave the navigation motif a smaller role','In his next message Bogdan asked for warm paper, dark ink and a serif with character. A coin or an astrolabe could be a detail someone discovered along the way. Hermes built The Chart around that brief, with a small astrolabe mark, Source Serif 4 and notes in the margins explaining design choices.'],
-      ['V8 · The proposal Bogdan brought back from ChatGPT','Later that evening Bogdan sent a zip of a proposal he called a good starting point. Its opening line was “A website should carry the work.” Beside it, a deep teal diagram traced a route from content through platform and measurement to improvement. A visitor could see what Bogdan meant by running a website before reading a single case study.',{src:'site-editions/v8-gpt-concept.jpg',alt:'GPT’s cream homepage with the word carry in teal italics and a dark teal route diagram alongside the headline.',caption:'Open GPT’s original proposal (v8)',href:'site-editions/v8-gpt-concept.html'}],
+      ['The next three tries gave the words more room','I sent that message from my phone. Hermes kept the opening promise about growth and tried three ways of setting it on a light page. Warm Minimal used the rounded letters of Fraunces. Gallery set the same words in a finer serif and called the projects “Selected work”. Editorial Sunlight tried a taller, narrower headline. You can open all three drafts below.'],
+      ['V7 gave the navigation motif a smaller role','In my next message I asked for warm paper, dark ink and a serif with character. A coin or an astrolabe could be a detail someone discovered along the way. Hermes built The Chart around that brief, with a small astrolabe mark, Source Serif 4 and notes in the margins explaining design choices.'],
+      ['V8 · The proposal I brought back from ChatGPT','Later that evening I sent a zip of a proposal I called a good starting point. Its opening line was “A website should carry the work.” Beside it, a deep teal diagram traced a route from content through platform and measurement to improvement. A visitor could see what I meant by running a website before reading a single case study.',{src:'site-editions/v8-gpt-concept.jpg',alt:'GPT’s cream homepage with the word carry in teal italics and a dark teal route diagram alongside the headline.',caption:'Open GPT’s original proposal (v8)',href:'site-editions/v8-gpt-concept.html'}],
       ['V9 · What stayed when Hermes combined the two','Look at the opening again. The headline, the teal route diagram and the “See how I work” link all survived from GPT’s page. The letterforms came from The Chart. Scroll down and the difference gets easier to spot. Where GPT used client names, v9 describes the industry and the work. Turn on “Reasons” at the top to read why the author put each section there.',{src:'site-editions/v9-carries-the-work.jpg',alt:'The first v9 homepage retains the headline and route diagram and adds a Reasons control at the top.',caption:'Open the first v9 and try the Reasons button',href:'site-editions/v9-carries-the-work.html'}]
     ],
     detail:'The map beside the headline was still a diagram in v9. In the later night draft, a little boat under a star gave that idea of finding a direction a scene of its own.',
@@ -179,14 +179,14 @@ const atlasIdeas = [
   },
   {
     id:'site-sailboat',trailFrom:'site-verdict',nextStop:'site-hermes',mapPoint:[0.79,0.30],mobilePoint:[0.73,0.55],mapLabel:'The sailboat',subject:'websites',kind:'Night homepage draft · November 6',
-    title:'One boat under a much larger sky',summary:'The sea image entered the archive on October 11. In the November 6 night draft the headline shared the opening screen with the small sailboat, the storm and a single guiding star.',
+    title:'One boat under a much larger sky',summary:'I wanted the boat to feel almost absurdly small. If it filled the frame, what would be left of the sea? Here’s how it looked in the night draft on 6 November.',
     edition:['site-editions/v10-night-canon.jpg','The November night homepage with its headline, one small boat, and a star above the dark sea.','site-editions/v10-night-canon.html'],
-    detail:'In the walkthrough Bogdan put it this way in Serbian: “sitni si u velikom strašnom moru ali hrabar jer imaš cilj”. The boat is small in a frightening sea, but having somewhere to go gives you courage. Petar took this image as the starting point for the next version. Look at the clouds above the sailboat, then follow them into his dotted sky.',
+    detail:'Here’s how I put it in Serbian. “sitni si u velikom strašnom moru ali hrabar jer imaš cilj”. The boat is small in a frightening sea, but having somewhere to go gives you courage. Petar took this image as the starting point for the next version. Look at the clouds above the sailboat, then follow them into his dotted sky.',
     sources:[['View the November 6 draft source','site-editions/v10-night-canon.html'],['Open the original sea image','../assets/cinematic-sea.png']],related:[['site-verdict','Trace the earlier designs that led to the night draft.']]
   },
   {
     id:'site-hermes',trailFrom:'site-sailboat',mapPoint:[0.88,0.57],mobilePoint:[0.27,0.70],mapLabel:'Hermes Agent',subject:'websites',kind:'Visual reference',
-    title:'The dots in Hermes Agent',summary:'When Petar, who designed the site with Bogdan, worked on the sailboat, he drew on a way of making pictures he had seen in Hermes Agent.',
+    title:'The dots in Hermes Agent',summary:'When Petar and I were working on the sailboat, he had an idea for how to draw a storm. Look at the little marks in these Hermes Agent illustrations.',
     sections:[hermesPortraitStudy,hermesBackdropStudy],
     detail:'Look for the same shift from dense marks to open paper in Petar’s version of the sea.',
     nextStop:'site-dotted-sailboat',
@@ -210,39 +210,39 @@ const atlasIdeas = [
   {
     id:'four-brothers', mapPoint:[0.32, 0.46], mobilePoint:[0.24, 0.42], mapLabel:'Reviewing a draw', trailFrom:'dice',subject:'making',kind:'Review method',
     title:'How would four different reviewers test the same idea?',
-    summary:'Četiri brata, Serbian for “four brothers”, gives each reviewer a job. One builds the case, one challenges it, one checks it, and one draws the findings together.',
-    detail:'Bogdan suggested using the four roles to evaluate the result of a D.I.C.E. experiment. The project note records the suggestion. A worked example is still missing.',
+    summary:'What if I had four brothers to show an idea to? One makes the case. One tries to take it apart. One checks the facts. The fourth has to tell me where that leaves us.',
+    detail:'I called it Četiri brata. I want to put a D.I.C.E. result in front of all four. I still owe you that experiment.',
     sources:[['The project note on the four roles', null]],
     related:[['dice','Go back to the method whose results the four reviewers would examine.']]
   },
   {
     id:'kata-vera', mapPoint:[0.32,0.24], mapLabel:'Kata and Vera',subject:'making',kind:'Illustrated stories',
     title:'How did Kata and Vera come to share a story?',
-    summary:'Kata’s encounter with a bird and Vera’s garden belong to separate sets of drawings. Their paths meet in “Zvono koje je zvonilo dvaput.”',
-    detail:'The story archive keeps early scenes alongside approved illustrations and finished books. Two of the drawings below come from those earlier stories. Their shared book, whose title means “The bell that rang twice,” is one of five collected in the archive.',
+    summary:'Kata met Mingo on a snowy hill. Vera and her giraffe followed a line of little moons to Mila the camel. Then the bell on the old windmill rang twice.',
+    detail:'These two pictures came before “Zvono koje je zvonilo dvaput”, the book where their stories meet. I kept the early scenes alongside the finished books. There are five books in the collection.',
     sources:[['View a drawing from Kata’s bird story','kata-bird.jpg'],['View a drawing from Vera’s garden story','vera-garden.jpg']],
     related:[['atlas-drawings','Compare how the Atlas uses successive drawings to tell the history of a research question.']]
   },
   {
     id:'atlas-drawings', mapPoint:[0.66,0.7], mapLabel:'Drawing a research question', trailFrom:'kata-vera',subject:'making',kind:'Design study',
     title:'What makes a drawing in the Atlas grow?',
-    summary:'A first sketch can hold one question. A comparison, a source or an unanswered objection can each give the artist a reason to draw another line.',
-    detail:'The healthtech study redraws one question three times. The AI-search study uses dated documents to decide what appears in each period. In both, you can see what was added and ask what justified the addition.',
+    summary:'Every time I learn something, I want to be able to draw a little more of this place.',
+    detail:'There are three versions of the healthtech drawing. Compare them. If I can’t tell you what I found out between one drawing and the next, why am I adding another line?',
     sources:[['The original design study', null],['How the illustrated atlas began', null]],
     related:[['healthcare','Look at the three drawings side by side and see where the pharma question entered.'],['aeo','Open the dated drawings to see how individual documents added detail.']]
   },
   {
-    id:'aeo', mapPoint:[0.69,0.71], mapLabel:'An AI misreads a site',subject:'agents',kind:'Illustrated research archive',
-    title:'What happens when an AI answer disagrees with the website?',
-    summary:'In 2023, an early note recorded a mismatch between an AI answer and the site it described. The archive follows that question through ten source records from 2023 to 2026, followed by a field study of Google’s testing tools.',
-    detail:'This became a study of answer engine optimization (AEO), or how websites appear in AI-generated answers. Choose a year in the illustrated archive to see which observations and sources had been recorded by then.',
+    id:'aeo', mapPoint:[0.69,0.71], mapLabel:'The contract lifecycle question',subject:'agents',kind:'Illustrated research archive',
+    title:'AEO before I called it AEO',
+    summary:'I asked about contract lifecycle management and got a competitor’s answer. I wanted to know if the AI had even seen ours. A hidden pricing table on another site gave me a clue in July 2023.',
+    detail:'I kept going back to this. What can an AI actually read? Which version does it keep? Pick a year and you can follow the evidence I had at the time, including the holes in it.',
     sources:[['Explore the drawing by year','aeo.html#plate'],['Browse the ten source records','aeo.html#inventory'],['Read the Google fetch field study','aeo.html#field-study']],
     related:[['agent-interfaces','The next question goes from what a system can read on a website to what it can actually do there.'],['atlas-drawings','See the design decision behind the changing illustration.']]
   },
   {
     id:'banana-wars', mapPoint:[0.12, 0.65], mobilePoint:[0.25, 0.88], mapLabel:'Banana Wars', trailFrom:'trust',subject:'agents',kind:'Game experiment',
     title:'Banana Wars: what did the AI player actually do?',
-    summary:'Banana Wars is an artillery game in which AI agents shoot at each other. Each move leaves a record. Three saved matches let a reader compare what an agent attempted with what the game recorded.',
+    summary:'I wanted to know whether I could play through an agent. I took a small game, Banana Wars, and followed the journey from what I said to what the game recorded. I kept three matches.',
     detail:'The match records contain action identifiers, turn numbers and outcomes. A later draft used one of those matches alongside a D.I.C.E. draw to ask what another person could check afterward.',
     sources:[['The match record', null],['The comparison with the card draw', null]],
     related:[['trust','Read the draft that brought the two projects together.']]
@@ -263,7 +263,7 @@ const atlasIdeas = [
   "subject": "agents",
   "kind": "Archived writing draft · November 8",
   "title": "The text that came out of the experiment",
-  "summary": "Metis, one of the AI agents Bogdan works with, saved this LinkedIn draft on 8 November 2026. Its opening challenges the question of trust, then brings a card draw and an AI game into the same argument. The draft is reproduced below as written.",
+  "summary": "Metis, one of the AI agents I work with, saved this LinkedIn draft on 8 November 2026. Its opening challenges the question of trust, then brings a card draw and an AI game into the same argument. The draft is reproduced below as written.",
   "draft": [
     "Everyone asks how to trust AI agents. Wrong question.",
     "I run two systems that answered it without ever using the word \"trust.\"",
@@ -288,7 +288,7 @@ const atlasIdeas = [
       "The connection appears in this later piece of writing. It brings the independently developed game and D.I.C.E. together to ask what someone else can reconstruct from a record. Follow the next stop to the game note."
     ]
   ],
-  "detail": "The archive also proposes asking a second person to reconstruct the result, then comparing what they can recover when logs are removed. That test remains a proposal.",
+  "detail": "I’d also try asking a second person to reconstruct the result, then comparing what they can recover when logs are removed. That test remains a proposal.",
   "sources": [
     [
       "Read the archived draft as text",
@@ -334,7 +334,7 @@ const atlasIdeas = [
   "subject": "making",
   "kind": "Saved experiment · November 8",
   "title": "What happened when someone used the coin?",
-  "summary": "On 8 November 2026, a saved D.I.C.E. experiment used five words to select cards. The archive pairs that draw with a draft about whether another person can check what an AI agent did.",
+  "summary": "On 8 November 2026, a saved D.I.C.E. experiment used five words to select cards. I kept that draw beside a draft about whether another person can check what an AI agent did.",
   "seed": [
     "ograda",
     "tutor",
@@ -463,22 +463,22 @@ const atlasIdeas = [
     0.08
   ],
   "title": "What if making more content is not the problem?",
-  "summary": "A proposal for account-based marketing started a conversation about personalised website experiences. Account-based marketing, or ABM, means organising marketing around selected companies. The starting assumption was that producing enough content for those companies would be the hard part.",
+  "summary": "Give me a list of a hundred companies you want to win. I can make a hundred versions of a page. Now someone from company number seven comes back. What do we do?",
   "sections": [
     [
-      "November 12 · The proposal as Bogdan described it",
-      "Bogdan brought a proposal into the conversation and asked to develop it further. In his account of the proposal, content creation was a bottleneck. Before accepting that diagnosis, he wanted to check what already existed and what the team would actually need to invent. The shared conversation preserves his description; it does not contain the original proposal itself."
+      "November 12 · The proposal as I understood it",
+      "The proposal I brought in on 12 November assumed we’d struggle to make enough content. I wanted to open the cupboard first. How much of what we needed had somebody on the team already made? I have my description of that proposal, not the original document."
     ],
     [
       "A page is only one part of the visit",
-      "A team can make a page for a named company, add its logo and adapt the message. But that still leaves a question: what should this particular visitor learn or do next? Producing more versions does not answer that question on its own."
+      "I can put your logo up there. You know your logo already. What could I put beside it that would be worth sending to somebody else on your team?"
     ],
     [
       "Where the story begins",
-      "At this point, the idea was a question to investigate. There was no recorded test showing that a shortage of content was the main constraint. Bogdan’s next move was to examine that assumption before committing to a build."
+      "I hadn’t tested the assumption about content yet. So I went back a step and asked what would actually have to happen when a company showed up."
     ]
   ],
-  "detail": "Follow the next stop to see how the question moved from producing pages to deciding what should happen when a company visits.",
+  "detail": "That was the part of account-based marketing I wanted to work out before building anything. Who decides what company number seven sees next?",
   "nextStop": "abm-assumption",
   "related": [
     [
@@ -509,22 +509,22 @@ const atlasIdeas = [
     0.17
   ],
   "title": "The technical part looked possible. The playbook was missing.",
-  "summary": "“Tehnički deo je manje upitan” (the technical part is less in doubt). Bogdan thought the existing website workspace could support much of the proposed experience. His concern was the substance of the process: what should the team do, for whom, and under which conditions?",
+  "summary": "“Tehnički deo je manje upitan.” I was less worried about the technical part. I could picture how we’d build most of it. I couldn’t tell you what we’d do on a Tuesday morning when a company turned up twice.",
   "sections": [
     [
       "The change in the question",
       "The discussion moved from “How do we make enough personalised pages?” to “How do we decide which response makes sense?” More writing might help, but so might choosing better from the material already available. These were competing explanations to investigate."
     ],
     [
-      "What Bogdan wanted to borrow",
-      "He asked whether other teams already had useful playbooks or workflows. Could the team start from a documented approach, understand the steps and adapt it? This was a request to examine existing practice before treating the idea as something entirely new."
+      "What I wanted to borrow",
+      "I asked whether other teams already had useful playbooks or workflows. Could the team start from a documented approach, understand the steps and adapt it? This was a request to examine existing practice before treating the idea as something entirely new."
     ],
     [
       "Make the missing decision visible",
       "For a useful playbook, the team would need to name the situation, choose a response and explain why that response fits. A visitor returning to a product page and a customer researching an additional service might need very different next steps. Those examples illustrate the question; they are not observed results from this project."
     ]
   ],
-  "detail": "Bogdan then described a concrete interface that could give the team enough context to make those decisions.",
+  "detail": "I then sketched a concrete interface that could give the team enough context to make those decisions.",
   "related": [
     [
       "abm",
@@ -554,11 +554,11 @@ const atlasIdeas = [
     0.27
   ],
   "title": "Choose a company and follow what happened on the site",
-  "summary": "Bogdan pictured a list of companies in a left sidebar. Select one and inspect its visits: where it arrived from, which pages it opened, whether it returned and how its activity developed over time.",
+  "summary": "I pictured a list of companies down the left side of my screen. Click one. Let me walk the visit as it happened, page by page. Then tell me which parts of that story we’re guessing.",
   "sections": [
     [
-      "What he wanted to see",
-      "Was this just a click on an advertisement? Did the visitor reach the landing page and continue? Was the arrival organic? Had the company visited before? These were the questions behind his proposed account view."
+      "What I wanted to see",
+      "Was this just a click on an advertisement? Did the visitor reach the landing page and continue? Was the arrival organic? Had the company visited before? These were the questions behind my proposed account view."
     ],
     [
       "From an isolated click to a sequence",
@@ -566,7 +566,7 @@ const atlasIdeas = [
     ],
     [
       "An ambition that still needs checking",
-      "Bogdan imagined seeing companies currently on the site. That describes the desired experience. The conversation does not establish that reliable live identification or person-level tracking was available. Any implementation would first need to establish what the connected systems can actually identify and how current those signals are."
+      "I imagined seeing companies currently on the site. That describes the desired experience. The conversation does not establish that reliable live identification or person-level tracking was available. Any implementation would first need to establish what the connected systems can actually identify and how current those signals are."
     ]
   ],
   "detail": "The next step adds the context a page history cannot provide by itself: the relationship with the company and who is responsible for it.",
@@ -599,7 +599,7 @@ const atlasIdeas = [
     0.36
   ],
   "title": "Connect the visit to what the team already knows",
-  "summary": "The conversation named Brandfetch, 6sense, Salesforce and Salesloft as possible sources. Bogdan wanted to explore whether a selected company could bring its identity, account context and assigned sales owner into the same view.",
+  "summary": "Before I change a single word on the site I want to know one thing. Is somebody from our team already talking to these people?",
   "sections": [
     [
       "The proposed ingredients",
@@ -607,7 +607,7 @@ const atlasIdeas = [
     ],
     [
       "Where should the information live?",
-      "Bogdan floated sending the information into Webflow CMS, then explicitly left the implementation open. The later written response proposed keeping customer records in the CRM, using the website workspace to coordinate decisions and using Webflow to present the selected content. That was an architectural proposal made in response to his question."
+      "I floated sending the information into Webflow CMS, then explicitly left the implementation open. The later written response proposed keeping customer records in the CRM, using the website workspace to coordinate decisions and using Webflow to present the selected content. That was an architectural proposal made in response to his question."
     ],
     [
       "The useful handoff",
@@ -643,7 +643,7 @@ const atlasIdeas = [
     0.45
   ],
   "title": "Write the playbook before scaling the pages",
-  "summary": "A playbook describes what to do when a particular situation occurs. For this idea, it would connect an observed signal with relevant content, a responsible person, a proposed action and a way to judge whether that action helped.",
+  "summary": "Take one visit. Put marketing and sales in the same room. Ask each of them to write down what they’d do next, and why. Then swap the pieces of paper.",
   "sections": [
     [
       "A worked example · proposed, not observed",
@@ -655,7 +655,7 @@ const atlasIdeas = [
     ],
     [
       "Start with existing practice",
-      "Bogdan asked for workflows the team could learn from and adapt. The later written response suggested reviewing existing ABM products and playbooks, then trying a small pilot with a limited set of companies and a couple of clearly defined situations. It remained a proposed next step."
+      "I asked for workflows the team could learn from and adapt. The later written response suggested reviewing existing ABM products and playbooks, then trying a small pilot with a limited set of companies and a couple of clearly defined situations. It remained a proposed next step."
     ],
     [
       "The question the pilot would answer",
@@ -667,7 +667,7 @@ const atlasIdeas = [
     ],
     [
       "November 14 · A network of entrances",
-      "Bogdan expanded the idea into a net of landing pages: some organised around a vertical, some around a problem, others around a solution. The pages would bring companies into view; their subsequent activity would help the team choose relevant content. Explore one of the three entrances below. This is the next version of the proposal, not a completed pilot."
+      "I expanded the idea into a net of landing pages: some organised around a vertical, some around a problem, others around a solution. The pages would bring companies into view; their subsequent activity would help the team choose relevant content. Explore one of the three entrances below. This is the next version of the proposal, not a completed pilot."
     ]
   ],
   "detail": "The original question has changed: from “How do we produce more content?” to “We can see a company showing interest. What should we do next, and how will we know it helped?”",
@@ -702,13 +702,27 @@ const atlasIdeas = [
 ];
 
 
-// Each territory starts at a named idea. New notes with a trailFrom grow its coast.
+// The numbers follow the illustrated sailing chart. Old #map links open field notes.
 const atlasTerritories = [
-  {root:'market-shift', center:[0.18,0.20], mobileCenter:[0.24,0.12], title:'Looking for website demand', description:'A market selloff raised a question about website work. It led to a comparison of 60 companies, a separate list of nine pharma leads and a proposed test of whether buyers need website help.'},
-  {root:'quartermaster', center:[0.78,0.15], mobileCenter:[0.76,0.29], title:'Writing for buyers', description:'Start with a pirate quartermaster and the question of who decides. A guide to writing a website brief follows, then two essays on how a site can help a buyer decide.'},
-  {root:'dice', center:[0.43,0.40], mobileCenter:[0.28,0.51], title:'D.I.C.E. and the Reckoning Coin', description:'How could an AI surprise the person writing the prompt? Follow the numbered path from the first question and the wolf test to the Reckoning Coin, a saved card draw and the written draft it produced.'},
-  {root:'aeo', center:[0.16,0.77], mobileCenter:[0.76,0.73], title:'How AI reads websites', description:'In 2023, a note recorded an AI answer that disagreed with the website it described. Ten dated records and a field study follow that question, then a second one: what can an AI agent do on a site?'},
-  {root:'personal-site', center:[0.80,0.47], mobileCenter:[0.72,0.49], title:'The personal website', description:'Start with the brief and the three homepage drafts Bogdan rejected. Then follow the sailboat through the Hermes Agent references and Petar’s dotted drawing to the finished homepage.'},
-  {root:'kata-vera', center:[0.82,0.82], mobileCenter:[0.25,0.85], title:'Thinking in drawings', description:'Drawings from Kata’s bird story and Vera’s garden story sit beside the Atlas design study. In both, successive drawings let you see what changed.'},
-  {root:'abm', mapHeight:1100, mobileMapHeight:1750, mobileOverviewHeight:1180, sizeScale:1.28, center:[0.47,0.80], mobileCenter:[0.75,0.88], title:'ABM: landing pages and personalised content', description:'Start with the original question: is making more content really the problem? Then choose an entrance: industry, problem or solution. The paths meet at an account and a content offer. At stop 9, follow the same account from its first visit to a different offer on return. Finish with published experiments.'}
+  {root:'market-shift', title:'Market signals', chapter:'#idea/healthcare?map=market-shift',
+    question:'Can I spot a website brief before it goes out?', view:[16,16,14],
+    description:'Sixty companies. Two industries. I thought one group would be much busier with their websites than the other. Then I counted.'},
+  {root:'quartermaster', title:'The quartermaster', chapter:'#idea/quartermaster?map=quartermaster',
+    question:'Who gets the last word on a website?', view:[49,14,13],
+    description:'Sales wants the form. Product wants to let you straight in. I went looking for someone who could settle the argument and found him on a pirate ship.'},
+  {root:'kata-vera', title:'Kata & Vera', chapter:'guided-story.html#books',
+    question:'Who’s waiting at the bridge?', view:[84,16,15],
+    description:'I gave each of the girls her own story. The first time I sent them out together, I gave each of them half a map.'},
+  {root:'aeo', title:'Early AEO', chapter:'guided-story.html#answers',
+    question:'Why did AI pick our competitor?', view:[12,47,16],
+    description:'I knew exactly where our answer was. Then Bard found a price on another site that I couldn’t even see. What could it see that I couldn’t?'},
+  {root:'personal-site', title:'My website', chapter:'guided-story.html#website',
+    question:'How did a coin turn into a website?', view:[86,46,16],
+    description:'I hated all three homepages. The thing I wanted to keep was a little boat, almost lost in a storm.'},
+  {root:'dice', title:'D.I.C.E.', chapter:'guided-story.html#wolf',
+    question:'Can I get an AI to surprise me?', view:[26,77,19],
+    description:'The wolf was right there on the roof. I could point to the words that put it there. So I ran the experiment again. Same prompt. Same five words.'},
+  {root:'abm', title:'Inside ABM', chapter:'guided-story.html#visitor',
+    question:'What happens when company seven comes back?', view:[77,79,17],
+    description:'Give me a hundred companies and I can make a hundred pages. What I want to know is what to show the next person from that company.'}
 ];

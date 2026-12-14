@@ -22,6 +22,22 @@ BLUE, INK, MUTED = '#3F66D1', '#101A3A', '#565E76'
 NAME = 'Bogdan Vučković'
 
 
+ATLAS_COVERS = {
+    'atlas/index.html': (
+        'atlas-cover.jpg',
+        'Digital Atlas by Bogdan Vučković. A compass frames an engraved ship, lighthouse and open atlas.',
+    ),
+    'atlas/expedition.html': (
+        'atlas-story.jpg',
+        'A ship sails between the islands of the Digital Atlas.',
+    ),
+    'atlas/guided-story.html': (
+        'atlas-story.jpg',
+        'The story of the New World. A ship sails between the islands of the Digital Atlas.',
+    ),
+}
+
+
 class Head(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -103,29 +119,36 @@ def main():
             display = display.removesuffix(' · ' + subtitle).removesuffix(' · Digital Atlas')
             if subtitle == NAME and ' · ' in display:
                 display, subtitle = display.rsplit(' · ', 1)
-        image = Image.new('RGB', (1200, 630), '#FFFFFF')
-        draw = ImageDraw.Draw(image)
-        draw.text((72, 65), NAME, fill=INK, font=small)
-        image.paste(mark, (1032, 44), mark)
-        font = ImageFont.truetype(str(serif), 82)
-        lines = wrap(draw, display, font, 1056)
-        if len(lines) > 3:
-            font = ImageFont.truetype(str(serif), 70)
+        # Both Atlas covers have art-directed 1200 × 630 previews from the page artwork.
+        if file in ATLAS_COVERS:
+            name, alt = ATLAS_COVERS[file]
+            image_path = output / name
+            with Image.open(image_path) as card:
+                assert card.size == (1200, 630) and card.format == 'JPEG', file
+        else:
+            image = Image.new('RGB', (1200, 630), '#FFFFFF')
+            draw = ImageDraw.Draw(image)
+            draw.text((72, 65), NAME, fill=INK, font=small)
+            image.paste(mark, (1032, 44), mark)
+            font = ImageFont.truetype(str(serif), 82)
             lines = wrap(draw, display, font, 1056)
-        assert len(lines) <= 3, file
-        top = 205 if len(lines) == 1 else 166 if len(lines) == 2 else 142
-        for index, line in enumerate(lines):
-            assert draw.textlength(line, font=font) <= 1056, file
-            draw.text((72, top + index * 90), line, fill=INK, font=font)
-        if subtitle != display:
-            draw.text((72, top + len(lines) * 90 + 14), subtitle, fill=BLUE, font=subtitle_font)
-        draw.line((72, 522, 1128, 522), fill='#D7E4F7', width=2)
-        draw.text((72, 550), 'bogdanvuckovic.com', fill=MUTED, font=small)
-        slug = 'home' if file == 'index.html' else file.removesuffix('.html').replace('/', '-')
-        image_path = output / (slug + '.png')
-        image.save(image_path, optimize=True)
+            if len(lines) > 3:
+                font = ImageFont.truetype(str(serif), 70)
+                lines = wrap(draw, display, font, 1056)
+            assert len(lines) <= 3, file
+            top = 205 if len(lines) == 1 else 166 if len(lines) == 2 else 142
+            for index, line in enumerate(lines):
+                assert draw.textlength(line, font=font) <= 1056, file
+                draw.text((72, top + index * 90), line, fill=INK, font=font)
+            if subtitle != display:
+                draw.text((72, top + len(lines) * 90 + 14), subtitle, fill=BLUE, font=subtitle_font)
+            draw.line((72, 522, 1128, 522), fill='#D7E4F7', width=2)
+            draw.text((72, 550), 'bogdanvuckovic.com', fill=MUTED, font=small)
+            slug = 'home' if file == 'index.html' else file.removesuffix('.html').replace('/', '-')
+            image_path = output / (slug + '.png')
+            image.save(image_path, optimize=True)
+            alt = f'{display}. Blue compass with a red tip on a white background.'
         image_url = 'https://bogdanvuckovic.com/assets/og/' + image_path.name
-        alt = f'{display}. Blue compass with a red tip on a white background.'
         metadata = {
             'og:site_name': NAME,
             'og:title': title,
@@ -133,7 +156,7 @@ def main():
             'og:type': 'article' if (route.startswith('/notes/') and file != 'notes/index.html') or route.startswith('/work/') else 'website',
             'og:url': url,
             'og:image': image_url,
-            'og:image:type': 'image/png',
+            'og:image:type': 'image/jpeg' if image_path.suffix == '.jpg' else 'image/png',
             'og:image:width': '1200',
             'og:image:height': '630',
             'og:image:alt': alt,

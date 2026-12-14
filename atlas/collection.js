@@ -9,7 +9,7 @@
   const count = document.querySelector('#result-count');
   const map = createTerritoryMap(atlasIdeas, atlasTerritories);
   let readerMap = '';
-  let lastDirectory = '#explore';
+  let lastDirectory = '#index';
 
   function element(tag, value, className) {
     const node = document.createElement(tag);
@@ -28,12 +28,21 @@
     return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f.]/g, '');
   }
 
+  // Island labels and plate captions often name the subject that the title leaves open.
+  const searchIndex = new Map(atlasIdeas.map(idea => {
+    const text = [idea.title, idea.mapLabel, idea.summary, idea.detail, idea.kind, atlasSubjects[idea.subject]];
+    for (const [title, passage, media] of idea.sections || []) {
+      text.push(title, passage, media?.caption, media?.alt);
+    }
+    if (idea.id === 'dice-wolf') text.push(document.querySelector('#wolf-pair').content.textContent);
+    return [idea.id, normalized(text.join(' '))];
+  }));
+
   function showResults() {
     const query = normalized(search.value.trim());
-    const matches = atlasIdeas.filter(idea => {
-      const text = [idea.title, idea.summary, idea.detail, idea.kind, atlasSubjects[idea.subject]].join(' ');
-      return (!subject.value || subject.value === idea.subject) && normalized(text).includes(query);
-    });
+    const matches = atlasIdeas.filter(idea =>
+      (!subject.value || subject.value === idea.subject) && searchIndex.get(idea.id).includes(query)
+    );
     results.replaceChildren();
     count.textContent = matches.length ? matches.length + (matches.length === 1 ? ' idea' : ' ideas') : 'No ideas match this search. Try another word or topic, or show all ideas.';
     if (!matches.length) {
@@ -419,13 +428,13 @@
     const heading = element('h1', idea.title);
     heading.tabIndex = -1;
     const nav = element('nav', '', 'reading-navigation');
-    nav.setAttribute('aria-label', 'Return to the map or collection');
+    nav.setAttribute('aria-label', 'Return to the field notes or collection');
     const territory = map.territories.get(map.membership.get(idea.id));
     if (!readerMap) nav.append(link(lastDirectory.includes('?') ? '← Back to search results' : '← Browse all ideas', lastDirectory, 'reader-back'));
     if (viaBearing) {
       nav.append(link('← Back to the compass crossing','#map/dice?at=dice-coin&stage=bearing','reader-back'));
     } else if (territory) {
-      nav.append(link(readerMap ? '← ' + territory.title + ' map' : 'See this idea on the map →', '#map/' + territory.root + '?at=' + idea.id, 'reader-back'));
+      nav.append(link(readerMap ? '← ' + territory.title + ' · Field notes' : 'See the field notes →', '#map/' + territory.root + '?at=' + idea.id, 'reader-back'));
     }
     reader.replaceChildren(nav,
       element('p', atlasSubjects[idea.subject] + ' · ' + idea.kind, 'reader-kind'),
@@ -483,6 +492,8 @@
     if (idea.id === 'healthcare') reader.append(document.querySelector('#growth-drawings').content.cloneNode(true));
     if (idea.id === 'kata-vera') reader.append(storyArt());
     reader.append(element('p', idea.detail, 'body-copy'));
+    const path = {aeo:['Follow the investigation from 2023','guided-story.html#answers'], 'kata-vera':['Meet Mingo, Mila and the giraffe','guided-story.html#books'], 'banana-wars':['Follow AI as Controller','expedition.html'], 'four-brothers':['Try the four questions','expedition.html#brothers'],abm:['How I arrived at the network','guided-story.html#visitor']};
+    if (path[idea.id]) reader.append(link(path[idea.id][0]+' →', path[idea.id][1],'route-next'));
     if (idea.id === 'dice') reader.append(link('Follow the wolf test →','#idea/dice-wolf?map=dice','route-next'));
     if (idea.id === 'dice-wolf') reader.append(link('Continue to the homepage, game and orchid trials →','#idea/dice-trials?map=dice','route-next'));
     if (idea.id === 'dice-trials') reader.append(link('How the five words became a coin →','#idea/dice-coin?map=dice','route-next'));
@@ -520,7 +531,7 @@
     const region = map.territories.get(requestedMap);
     const legacy = { editions: 'healthcare', philosophy: 'atlas-drawings' };
     const idea = byId.get(legacy[route] || (route.startsWith('idea/') && route.slice(5)));
-    hero.hidden = Boolean(idea || region);
+    hero.hidden = Boolean(idea || region || route === 'chart');
     browse.hidden = Boolean(idea);
     reader.hidden = !idea;
     document.title = idea ? idea.title + ' · Digital Atlas' : 'Digital Atlas · Bogdan Vučković';
@@ -532,19 +543,37 @@
       else window.scrollTo(0, 0);
       return;
     }
-    document.querySelector('.browse-heading').hidden = Boolean(region);
-    document.querySelector('.browse-layout').hidden = Boolean(region);
-    map.show(region?.root, params.get('at'), params.get('stage'));
+    const chart = route === 'chart';
+    document.querySelector('.browse-heading').hidden = Boolean(region || chart);
+    document.querySelector('#map-book').hidden = !region && !chart;
+    document.querySelector('.browse-layout').hidden = Boolean(region || chart);
+    if (region || chart) {
+      map.show(region?.root, params.get('at'), params.get('stage'));
+    }
+    if (chart) {
+      document.querySelector('#map-heading').focus({preventScroll:true});
+      document.querySelector('#map-book').scrollIntoView();
+      return;
+    }
     if (region) {
       document.title = document.querySelector('#map-heading').textContent + ' · Digital Atlas';
-      const turn = region.root === 'dice' && params.get('at') === 'dice-coin' && ['coin','bearing'].includes(params.get('stage')) ? document.querySelector('#turn-map-coin') : null;
-      (turn || document.querySelector('.last-stop') || document.querySelector('#map-heading')).focus({preventScroll:true});
-      document.querySelector('#map-book').scrollIntoView();
+      const panel=document.querySelector('#coin-studies');
+      const control=!panel.hidden && (panel.querySelector('#turn-map-coin:not([hidden])') ||
+        panel.querySelector('[data-coin-stage][aria-pressed="true"]'));
+      const selection=document.querySelector('.last-stop');
+      const target=control || selection || document.querySelector('#map-heading');
+      target.focus({preventScroll:true});
+      if (control) panel.scrollIntoView({block:'nearest'});
+      else {
+        document.querySelector('#map-book').scrollIntoView();
+        if (selection && selection.getBoundingClientRect().bottom>innerHeight)
+          selection.scrollIntoView({block:'center'});
+      }
       return;
     }
     search.value = params.get('q') || '';
     subject.value = Object.hasOwn(atlasSubjects, params.get('subject')) ? params.get('subject') : '';
-    lastDirectory = route === 'explore' || route === 'index' ? location.hash : '#explore';
+    lastDirectory = route === 'index' || (route === 'explore' && query) ? location.hash : '#index';
     showResults();
     if (route === 'index' || (route === 'explore' && query)) {
       document.querySelector('#index-heading').scrollIntoView();

@@ -1,0 +1,92 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--cream);color:var(--ink);margin:0;font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.brand{font:300 48px/1.03 var(--serif);letter-spacing:-.045em}
+em{color:var(--blue);font-weight:inherit}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+button,summary{cursor:pointer}
+input,button,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:0;background:none}
+button:hover,a:hover{color:var(--electric)}
+:focus-visible{outline:3px solid var(--electric);outline-offset:3px}
+.mast,.mast nav,.heading,.status,footer{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.mast,footer{padding:20px 5%;border-bottom:1px solid var(--line);font-size:14px}
+.brand{font-size:30px;text-decoration:none;color:var(--ink)}
+main,footer{width:min(90%,1500px);margin:auto}
+.heading{padding:clamp(36px,5vw,76px) 0 30px;align-items:end}
+.heading p{max-width:34ch;font:italic 300 clamp(22px,2vw,30px)/1.2 var(--serif);text-wrap:balance;padding-bottom:6px}
+.overline,.status,label,legend{font:500 12px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.11em;color:var(--blue)}
+h1{font-size:clamp(64px,7vw,110px);margin:.22em 0 -.11em -.035em}
+.game{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(320px,1fr);gap:4%;border-top:1px solid var(--line)}
+.status{padding:10px 0;gap:10px}
+.status .almanac{letter-spacing:0;text-transform:none;font-size:13px}
+label{display:block;margin:22px 0 8px}
+input,textarea{width:100%;background:var(--paper);padding:12px;border:1px solid #8c97af}
+.primary{background:var(--blue);color:var(--paper);min-height:48px;padding:10px 22px;border:0;font-weight:500;display:inline-block;text-decoration:none}
+.primary:hover{color:var(--paper);background:var(--ink)}
+.plain{border:0;text-decoration:underline;text-underline-offset:4px;padding:7px 0;color:var(--blue);font-size:14px}
+.plain:hover{color:var(--ink)}
+.notebook{border-top:1px solid var(--line);display:grid;grid-template-columns:40% 50%;justify-content:space-between;padding:68px 0 90px;margin-top:52px}
+.notebook h2{font-size:clamp(42px,5vw,84px);margin-top:16px;text-wrap:balance}
+.notebook p{font-size:clamp(17px,1.4vw,21px);margin:0 0 1.3em;max-width:55ch}
+details{border-block:1px solid var(--line);margin-bottom:26px;padding:18px 0}
+summary{color:var(--blue);font-weight:500}
+.notebook details p{font-size:16px;margin:16px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 40px}
+@media(max-width:960px){
+ .heading p{font-size:21px;max-width:26ch}
+ .game{display:block}
+ .notebook{display:block;padding:36px 0}
+ .notebook h2{margin-bottom:24px}
+}
+@media(max-width:710px){
+ .mast{padding:16px 5%}.mast,.mast nav{gap:14px;font-size:13px}
+ .brand{font-size:23px}
+ .heading{display:block;padding:26px 0 18px}
+ h1{font-size:min(12vw,78px);margin-bottom:12px}
+ .heading p{max-width:35ch;font-size:19px}
+ .status{font-size:11px;letter-spacing:.04em;padding-block:0}
+ .almanac{gap:8px}.almanac button{padding-left:8px}
+ .overline,label,legend{font-size:11px}
+ footer{display:grid;gap:20px}
+}
+@media(max-width:380px){.mast nav a:last-child{display:none}.status .almanac{font-size:12px}}
+
+.first-leg{margin-top:0;align-items:center}
+.first-leg .relic,#banana .relic{width:min(76%,340px)}
+.receipt{margin:24px 0;padding:20px;border-block:1px solid var(--bronze);background:#eee9dc}
+.receipt small{font:500 13px var(--sans);text-transform:uppercase;letter-spacing:.1em}
+.receipt dl{display:grid;grid-template-columns:auto 1fr;margin-bottom:0;gap:6px 12px}
+.receipt dd{margin:0;font:15px/1.6 monospace;overflow-wrap:anywhere}
+#translation{border-block:1px solid var(--line);padding:50px 0}
+#translation h2{font-size:clamp(38px,5.5vw,78px);margin:22px 0}
+#translation>p{max-width:66ch;font-size:18px;margin:0 0 24px}
+#translation details{margin:28px 0 0;border-bottom:none}
+#translation details p{margin-top:12px;max-width:68ch}
+#characters{border-top:none}
+.brothers{padding-left:20px}
+.brothers li{margin-bottom:16px}
+@media(max-width:960px){.first-leg .relic,#banana .relic{margin:0 auto 16px;width:160px}}
+
+/* Expedition 01. Compare the instruction and the move, on the same chart. */
+#order,#compare{overflow-wrap:anywhere}
+#translation #order{max-width:25ch;text-wrap:balance}
+#translation #order.long{font-size:clamp(29px,3.4vw,52px);max-width:42ch}
+#translation .trial-help,#trial-status,#copy-report{display:block;max-width:78ch;color:var(--muted);font:400 14px/1.5 var(--sans);margin:0 0 18px}
+#trial-status:empty,#copy-report:empty{display:none}
+.trial-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;margin:15px 0}
+.trial-tools .plain{min-height:42px;font-weight:500}
+#custom-order{max-width:740px}
+#own-words{resize:vertical}
+#compare{scroll-margin-top:26px;display:grid;grid-template-columns:1fr 1.1fr;gap:6%;padding:38px 0 6px;margin-top:20px;border-top:1px solid var(--bronze)}
+#compare h3{margin:16px 0 25px;font-size:clamp(34px,3.65vw,65px);max-width:16ch;text-wrap:balance}
+#compare [role=group]{gap:6px}
+#compare [aria-pressed]{font-size:15px;min-height:44px;padding:8px 14px;border:1px solid var(--blue);color:var(--blue)}
+#compare [aria-pressed=true]{background:var(--blue);color:var(--cream)}
+.crossing-details{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 20px;margin:0 0 24px}
+.crossing-details dt{font:500 12px/1.8 var(--sans);text-transform:uppercase;color:var(--muted);letter-spacing:.08em}
+.crossing-details dd{margin:0}
+#review-words{font:italic 400 clamp(22px,2vw,32px)/1.16 var(--serif)}
+#earlier{color:var(--blue);max-width:58ch}
+@media(max-width:930px){#compare{display:block}#compare h3{max-width:25ch}.crossing-details{margin-top:24px}}
+@media(max-width:610px){.trial-tools{gap:2px 16px}#order-tools .primary{width:100%}#compare [aria-pressed]{padding:7px 10px;font-size:14px}#translation>p{font-size:16px}#translation #order{font-size:clamp(32px,8.5vw,46px)}.crossing-details{gap:10px 12px}}

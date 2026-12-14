@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" stroke="#153486">
+  <defs>
+    <g id="point">
+      <path d="M320 26V43m0-32v12M314 26h12" stroke-width=".8"/>
+      <path d="M320 9l2.8 13 8.2 4-8.2 3L320 42l-2.8-13-8.2-3 8.2-4Z" fill="#f7f4ed"/>
+      <path d="M320 9v17h-11l8.2-4ZM320 42V26h11l-8.2 3Z" fill="#153486" stroke="none"/>
+    </g>
+    <g id="mark">
+      <path d="M320 25v24" stroke-width="1.4"/>
+      <circle cx="320" cy="26" r="3.5" fill="#f7f4ed"/>
+    </g>
+    <g id="quadrant">
+      <use href="#mark" transform="rotate(15 320 320)"/>
+      <use href="#mark" transform="rotate(30 320 320)"/>
+      <use href="#mark" transform="rotate(45 320 320)"/>
+      <use href="#mark" transform="rotate(60 320 320)"/>
+      <use href="#mark" transform="rotate(75 320 320)"/>
+    </g>
+  </defs>
+  <circle cx="320" cy="320" r="294" stroke-width=".6"/>
+  <circle cx="320" cy="320" r="285" stroke-dasharray=".8 4.17419" stroke-dashoffset=".4" stroke-width="6"/>
+  <circle cx="320" cy="320" r="282" stroke-dasharray="1 23.6091" stroke-dashoffset=".5" stroke-width="12"/>
+  <circle cx="320" cy="320" r="274" stroke-width=".8"/>
+  <circle cx="320" cy="320" r="268" stroke-width="1.5"/>
+  <use href="#quadrant"/><use href="#quadrant" transform="rotate(90 320 320)"/>
+  <use href="#quadrant" transform="rotate(180 320 320)"/><use href="#quadrant" transform="rotate(270 320 320)"/>
+  <use href="#point"/><use href="#point" transform="rotate(90 320 320)"/><use href="#point" transform="rotate(180 320 320)"/><use href="#point" transform="rotate(270 320 320)"/>
+  <path d="M313 39h14l-7 16Z" fill="#a75336" stroke="none"/>
+</svg>

@@ -55,7 +55,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -76,7 +76,7 @@ atlasIdeas.push(...[
       0.58
     ],
     "title": "Start with the industry a company recognises",
-    "summary": "One entrance into the network is a page for a particular vertical. It should describe work that people in that industry recognise and offer evidence relevant to it.",
+    "summary": "If you’ve ever had to reshuffle a day’s worth of jobs because one technician called in sick, I want you to recognise your morning on this page.",
     "sections": [
       [
         "The net is made of useful entrances",
@@ -101,7 +101,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -122,7 +122,7 @@ atlasIdeas.push(...[
       0.57
     ],
     "title": "Start with a problem the visitor wants to solve",
-    "summary": "A second entrance names a specific difficulty. The visitor can find useful help before deciding whether they need a particular product.",
+    "summary": "I’ve got a van going back to the same address twice. Show me what we missed the first time. You’ve got my attention.",
     "sections": [
       [
         "Make the problem recognisable",
@@ -147,7 +147,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -168,7 +168,7 @@ atlasIdeas.push(...[
       0.68
     ],
     "title": "Start with the solution someone is already researching",
-    "summary": "A third entrance serves visitors who can name the change they want: connect dispatch, job records and invoicing. They need to understand fit and trade-offs.",
+    "summary": "Now I know what I want. Can you get the job record from dispatch into the hands of the technician and through to invoicing? Show me where it breaks.",
     "sections": [
       [
         "Answer the evaluation question",
@@ -193,7 +193,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ],
       [
@@ -218,7 +218,7 @@ atlasIdeas.push(...[
       0.78
     ],
     "title": "Bring the visits together without inventing certainty",
-    "summary": "An account is a company we want to understand or work with. A useful account view separates observed activity, the evidence for a company match and our interpretation of what the company might need.",
+    "summary": "Two visits. One company name. How did we decide those visits belong together? I want that answer on the screen, right beside the company.",
     "sections": [
       [
         "Keep anonymous visits useful",
@@ -247,7 +247,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -268,7 +268,7 @@ atlasIdeas.push(...[
       0.82
     ],
     "title": "Offer one piece of content that fits the visit",
-    "summary": "The slide-in is a small invitation beside the page. Its job is to help with a recognisable question: diagnose a recurring problem, plan a change or evaluate a solution.",
+    "summary": "You’re halfway down an article and here comes the little box. Before I put that thing on your screen I want to be able to finish this sentence. I interrupted you because…",
     "sections": [
       [
         "A proposed rule, ready to test",
@@ -304,7 +304,7 @@ atlasIdeas.push(...[
     "subject": "websites",
     "kind": "ABM demonstration · November 14",
     "title": "The same account returns. The offer remembers the first visit.",
-    "summary": "Northline Maintenance first arrives through a page about repeat visits. Later, it returns to a solution page. Walk through both visits, open the pilot plan, then switch to the sales view to choose a specific follow-up using the recorded activity and conversation context.",
+    "summary": "Last week somebody from Northline was reading about repeat visits. Today somebody is looking at a shared job record. Same company. Could be two people. Walk it with me.",
     "returnJourney": true,
     "sections": [
       [
@@ -323,10 +323,10 @@ atlasIdeas.push(...[
     "detail": "November 15 extension: after opening the pilot plan, use “See what sales sees” to review the actual demo history and compare three follow-up offers. The next map stop examines published evidence.",
     "sources": [
       [
-        "Bogdan’s request for a returning-account demonstration · working conversation, November 14, 2026",
+        "My request for a returning-account demonstration · working conversation, November 14, 2026",
         null
       ],
-      ["Bogdan’s request for the sales history and next offer · working conversation, November 15, 2026", null]
+      ["My request for the sales history and next offer · working conversation, November 15, 2026", null]
     ],
     "related": [
       [
@@ -344,7 +344,7 @@ atlasIdeas.push(...[
     "kind": "ABM development · November 14",
     "sources": [
       [
-        "Bogdan’s landing-page network proposal · working conversation, November 14, 2026",
+        "My landing-page network proposal · working conversation, November 14, 2026",
         null
       ]
     ],
@@ -369,7 +369,7 @@ atlasIdeas.push(...[
       0.98
     ],
     "title": "What other teams tested, and what we should test here",
-    "summary": "Published examples support parts of this idea. They do not prove the whole network, company identification and slide-in sequence as one system. Each result below belongs to its own experiment.",
+    "summary": "I went looking for teams who’d tried parts of this. Here’s what I’d borrow from them and where I’d still have to run my own test.",
     "sections": [
       [
         "What we can reasonably borrow",

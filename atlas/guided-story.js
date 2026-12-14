@@ -7,7 +7,7 @@
   function markChapter() {
     let active = chapters[0];
     for (const chapter of chapters) {
-      if (chapter.getBoundingClientRect().top <= Math.min(window.innerHeight * .35, 220)) active = chapter;
+      if (chapter.getBoundingClientRect().top <= Math.max(144, Math.min(window.innerHeight * .35, 220))) active = chapter;
     }
     for (const link of chapterLinks) {
       if (link.hash === `#${active.id}`) link.setAttribute('aria-current', 'location');
@@ -24,6 +24,46 @@
   window.addEventListener('pageshow', markChapter);
   markChapter();
 
+  // Keep the original file links usable even without dialog support.
+  const viewer = document.querySelector('.plate-viewer');
+  if (viewer?.showModal) {
+    const plates = [...document.querySelectorAll('.experiment .work-plate a')];
+    const controls = [...viewer.querySelectorAll('.viewer-switch button')];
+    function showPlate(index) {
+      const plate = plates[index];
+      const image = plate.querySelector('img').cloneNode();
+      image.loading = 'eager';
+      const fullSize = viewer.querySelector('.viewer-art a');
+      fullSize.href = plate.href;
+      fullSize.replaceChildren(image);
+      viewer.querySelector('#viewer-caption').textContent = plate.nextElementSibling.textContent;
+      controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+    }
+    plates.forEach((plate, i) => {
+      plate.setAttribute('aria-haspopup', 'dialog');
+      plate.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        showPlate(i);
+        viewer.showModal();
+      });
+      controls[i].addEventListener('click', () => showPlate(i));
+    });
+    viewer.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      const index = event.key === 'ArrowLeft' ? 0 : 1;
+      showPlate(index);
+      controls[index].focus();
+    });
+    viewer.addEventListener('click', event => {
+      if (event.target !== viewer) return;
+      const bounds = viewer.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right ||
+          event.clientY < bounds.top || event.clientY > bounds.bottom) viewer.close();
+    });
+  }
+
   const coin = document.getElementById('turn-coin');
   coin.addEventListener('click', () => {
     const bearing = coin.getAttribute('aria-pressed') !== 'true';
@@ -38,8 +78,8 @@
   });
 
   const periods = {
-    '2023': ['An observation', 'It got some features wrong, too.', 'My July note is the record I have. I’d need the original exchange to check those details again.'],
-    '2024': ['More questions', 'What did the answer use?', 'My January notes leaned on a 93.8% statistic from outside research. My article draft repeated it from the same source without rechecking it.'],
+    '2023': ['The hidden table', 'We took the old table out.', 'My note from 19 July records the removal and a second worry. Bard was also describing features incorrectly.'],
+    '2024': ['More questions', 'What did the answer use?', 'I compared pages that ranked with pages the answer cited. In January I turned my research notes into an article draft, then a set of questions for writers.'],
     '2025': ['The playbook', 'What should we actually measure?', 'I proposed tracking where a business shows up, how the answers describe it and who gets cited. The targets in the playbook still need testing.'],
     '2026': ['A field study', 'What did Google actually fetch?', 'The session notes describe requests from Google’s testing tools. I’d check them against the original request logs first. I left the logger running. On three later dates, requests that identified as Googlebot came back. Only the 22 November visit was verified by DNS. Indexing and AI citations would each need their own test.']
   };
@@ -57,44 +97,47 @@
     });
   }
 
-  // These synthetic examples and resources are copied from abm-network.js.
-  const entrances = {
-    vertical: {
-      page: 'Field service software for HVAC contractors',
-      visit: 'Reads the HVAC page, then opens the multi-site maintenance example.',
-      offer: 'A multi-site maintenance checklist',
-      reason: 'Planning maintenance across several sites? Use six questions to check what your current process can handle.',
-      inference: 'Multi-site maintenance may be relevant. Industry fit alone does not reveal a purchase plan.',
-      content: ['List the sites, equipment and maintenance intervals you need to cover.', 'Identify who owns each schedule and who can change it.', 'Check how urgent jobs are prioritised alongside planned work.', 'Confirm what a technician can access without a connection.', 'Decide which proof of completion the customer needs.', 'Name one measure for a pilot: missed visits, repeat visits or scheduling time.']
-    },
-    pain: {
-      page: 'Reduce repeat visits caused by missing job information',
-      visit: 'Reads the repeat-visit article and returns to the section about technicians arriving without the right history.',
-      offer: 'A repeat-visit audit worksheet',
-      reason: 'Still sending someone back to finish a job? Review ten recent repeat visits and find which information was missing.',
-      inference: 'Incomplete job information is a plausible concern. A return visit is not proof of buying intent.',
-      content: ['Choose ten recent jobs that required an unplanned return.', 'For each, record the stated reason for the second visit.', 'Mark whether equipment history, parts, photos or access details were missing.', 'Record when the missing information became available.', 'Choose the most frequent preventable cause and one change to test.', 'Review the next ten comparable jobs; compare causes, not just the raw number of visits.']
-    },
-    solution: {
-      page: 'Connect dispatch, job records and invoicing',
-      visit: 'Opens the integration guide, then the migration questions.',
-      offer: 'An integration planning checklist',
-      reason: 'Mapping how a new system would fit? Use this checklist to identify records, owners and failure cases before choosing a tool.',
-      inference: 'The visitor may be evaluating how a system would fit. An integration page visit does not establish budget or authority.',
-      content: ['Name the source of truth for customers, jobs, parts and invoices.', 'List which records need to move in each direction.', 'Decide how duplicate records and conflicting updates are resolved.', 'Identify who reviews a failed transfer and how quickly.', 'Choose a small migration sample and a way to reconcile it.', 'Write acceptance criteria and a rollback plan before moving live records.']
+})();
+
+(() => {
+  const intro = document.querySelector('.first-look');
+  const reveal = document.querySelector('#reveal');
+  const trigger = intro.querySelector('button');
+  intro.hidden = false;
+  reveal.hidden = true;
+  trigger.addEventListener('click', () => {
+    reveal.hidden = false;
+    trigger.setAttribute('aria-expanded', 'true');
+    intro.hidden = true;
+    reveal.focus({preventScroll:true});
+    reveal.scrollIntoView({block:'start'});
+  });
+
+})();
+
+(() => {
+  const map=document.getElementById('two-halves');
+  if(!map)return;
+  const button=map.querySelector('button');
+  const panel=map.querySelector('.rock-story>div');
+  const stages=[
+    ['apart',panel.querySelector('span').textContent,panel.querySelector('h3').textContent,panel.querySelector('p').textContent,button.textContent,map.querySelector('[role=img]').getAttribute('aria-label')],
+    ['joined','One route','“We both only saw half.”','Kata was right about the windmill. Mingo was right about the bridge. Vera had it in two words. Maybe both. Now turn it over.','Turn the map over ↻','A trail winds downhill from the old windmill to the wooden bridge.'],
+    ['turned','The other side','“Drugarice.”','Friends. Vera touches the two birds. Mila knows this bridge. Kata folds the map, hands it to her and says, “Then you lead.”','Start again ↺','Two birds face one another on the bridge. Between them hangs a little bell, with five stars above it.']
+  ];
+  let current=0;
+  button.addEventListener('click',()=>{
+    current=(current+1)%stages.length;
+    const [stage,kicker,heading,body,action,description]=stages[current];
+    map.dataset.stage=stage;
+    panel.querySelector('span').textContent=kicker;
+    panel.querySelector('h3').textContent=heading;
+    panel.querySelector('p').textContent=body;
+    map.querySelector('[role=img]').setAttribute('aria-label',description);
+    button.textContent=action;
+    map.querySelector('a').hidden=stage!=='turned';
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+      panel.animate([{opacity:.12},{opacity:1}],{duration:900,easing:'ease-in-out'});
     }
-  };
-  for (const button of document.querySelectorAll('[data-entry]')) {
-    button.addEventListener('click', () => {
-      for (const peer of document.querySelectorAll('[data-entry]')) peer.setAttribute('aria-pressed', String(peer === button));
-      const entry = entrances[button.dataset.entry];
-      for (const field of ['page', 'visit', 'offer', 'reason', 'inference']) document.getElementById(`entry-${field}`).textContent = entry[field];
-      document.querySelector('#resource-details summary').textContent = button.dataset.entry === 'pain' ? 'Open the worksheet' : 'Open the checklist';
-      document.getElementById('resource-items').replaceChildren(...entry.content.map(text => {
-        const item = document.createElement('li');
-        item.textContent = text;
-        return item;
-      }));
-    });
-  }
+  });
 })();

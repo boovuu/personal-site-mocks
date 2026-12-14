@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI as Controller · Expedition 01 · Digital Atlas</title>
+<meta name="description" content="A thousand actions, a sentence, and an experiment with Banana Wars. An inventure by Bogdan Vučković.">
+<link rel="canonical" href="https://bogdanvuckovic.com/atlas/expedition.html">
+<!-- social sharing -->
+<meta property="og:site_name" content="Bogdan Vučković">
+<meta property="og:title" content="AI as Controller · Expedition 01 · Digital Atlas">
+<meta property="og:description" content="Can I steer a ship with a sentence? Try the first Digital Atlas expedition.">
+<meta property="og:url" content="https://bogdanvuckovic.com/atlas/expedition.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bogdanvuckovic.com/assets/og/atlas-story.jpg">
+<meta property="og:image:alt" content="A ship sails between the islands of the Digital Atlas.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- end social sharing -->
+<link rel="icon" href="/favicon-compass.png">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/atlas-foundation.css">
+<link rel="stylesheet" href="ocean.css?v=landfall-1">
+<link rel="stylesheet" href="passage.css">
+<link rel="stylesheet" href="objects.css">
+<script defer src="ocean.js?v=landfall-1"></script>
+<script defer src="sea-trial.js?v=landfall-1"></script>
+<script defer src="objects.js"></script>
+<script defer src="sky.js"></script>
+</head>
+<body>
+<header class="mast"><a href="index.html" class="brand">Digital <em>Atlas</em></a><nav><a href="index.html#explore">World map</a><a href="guided-story.html#crossing">The story</a></nav></header>
+<main>
+  <section class="heading"><div><span class="overline">Expedition 01 &nbsp; / &nbsp; Under way</span><h1>AI as <em>Controller</em></h1></div>
+    <p>Give me a bucket of a thousand actions. How many can I reach with one sentence?</p>
+  </section>
+  <section class="notebook first-leg">
+    <div><i class="relic" style="background-position:66.667% 100%" aria-hidden="true"></i></div>
+    <div><p>I’m interested in that split second between knowing what I want to do in a game and remembering which bloody button does it.</p>
+      <p>Imagine you’ve built a world where a player can do a thousand things. How many will they ever discover? Now let me talk to it. I tell an agent what I mean. It has to look inside that bucket, pick the right actions and hand them to the game.</p>
+      <p>That’s the idea. A thousand is the ambition. To find out where the translation breaks, I started much smaller.</p>
+      <a href="#banana">First test · Banana Wars ↓</a>
+    </div>
+  </section>
+  <section class="notebook" id="banana">
+    <div><span class="overline">01 / The mechanics</span><h2>Why <em>Banana Wars?</em></h2><i class="relic" style="background-position:100% 100%" aria-hidden="true"></i></div>
+    <div><p>Two gorillas, a hill and a turn to take. Small enough that I could follow the whole thing. A person gives their agent a strategy. The agent looks at the game, chooses a move through MCP and the game records what happened. You watch it in the browser.</p>
+    <p>I kept three matches. Pick one move and you can follow it all the way back to its entry in the log.</p>
+    <blockquote class="receipt"><small>Banana Wars / Match record</small><dl><dt>Match</dt><dd>bw-d7864563b4db</dd><dt>Action</dt><dd>metis-84f4f7e1</dd><dt>Outcome</dt><dd>impact</dd></dl></blockquote>
+    <p>There’s the move. Now tell me whether it was what the player meant. That’s a much harder question. I want both sides of that exchange on the table.</p>
+    <a href="index.html#idea/trust?map=dice">Why Metis put a game move next to a card draw →</a></div>
+  </section>
+  <section id="translation">
+    <span class="overline">02 / One sentence at sea</span>
+    <h2 id="order" aria-live="polite"></h2>
+    <p>I know where I want to go. I’ve left the island’s name out of the sentence. Will my agent put me on the right shore?</p>
+    <div class="trial-tools" id="order-tools">
+      <button class="primary" id="run-example" type="button" hidden>Sail this example →</button>
+      <button class="plain" id="switch-example" type="button">Another sentence ↻</button>
+      <button class="plain" id="edit-order" type="button">Use my own words</button>
+      <button class="plain" id="copy-order" type="button">Copy for an agent</button>
+    </div>
+    <form id="custom-order" hidden>
+      <label for="own-words">What would you say to the navigator?</label>
+      <textarea id="own-words" rows="2" maxlength="360" required></textarea>
+      <div class="trial-tools"><button class="primary">Use this sentence</button><button type="button" id="cancel-order" class="plain">Cancel</button></div>
+    </form>
+    <p class="trial-help" id="how-to">The example follows a route I chose. To test your agent, copy the sentence and give it to a WebMCP agent on this page.</p>
+    <small id="copy-report" role="status"></small>
+    <div class="status"><span>The Atlas / Live chart</span><div class="almanac"><button data-night>Night</button><button data-still>Pause waves</button></div></div>
+    <div data-ocean data-lab></div>
+    <section class="trial-note" id="compare" hidden aria-labelledby="review-title" tabindex="-1">
+      <div>
+        <span class="overline" id="review-no">Crossing 01</span>
+        <h3 id="review-title">Is that where you <em>meant to go?</em></h3>
+        <div class="trial-tools" role="group" aria-label="Did the move match your sentence?">
+          <button type="button" aria-pressed="false">Exactly</button>
+          <button type="button" aria-pressed="false">Wrong island</button>
+          <button type="button" aria-pressed="false">Hard to tell</button>
+        </div>
+      </div>
+      <div>
+        <dl class="crossing-details">
+          <dt>Words</dt><dd id="review-words"></dd>
+          <dt>Move</dt><dd id="review-move"></dd>
+          <dt>Arrival</dt><dd><a id="review-place"></a></dd>
+        </dl>
+        <p id="earlier" hidden></p>
+        <div class="trial-tools">
+          <!-- return action -->
+          <a class="plain" href="#translation">Try again ↑</a>
+        </div>
+        <small id="trial-status" role="status"></small>
+      </div>
+    </section>
+    <details><summary>How the translation works</summary><p>The map gives a connected agent eight destinations. The agent chooses one and calls <code>atlas_sail</code>. For the hidden price, I’d expect <code>aeo</code>. It can also call <code>atlas_zoom</code> and <code>atlas_sky</code>. The helm lets you make the same move by hand.</p><p>The log pairs the sentence on this page with the move the map received. It can’t see your conversation with the agent.</p></details>
+  </section>
+  <section class="notebook" id="characters">
+    <div><span class="overline">03 / The visual question</span><h2>Can I tell what the character <em>understood?</em></h2></div>
+    <div><p>Then I went down another rabbit hole. How do you actually make the characters? I’ve been collecting material in NotebookLM about the visual side of making games.</p>
+    <p>Here’s one thing I’d love to try. I tell a character to take me somewhere. Before it takes a step, it looks towards the place it thinks I meant. Half a second. Would I know it had misunderstood me in time to stop it?</p>
+    <p>That’s where I’d pick up the experiment next.</p></div>
+  </section>
+  <section class="notebook" id="brothers">
+    <div><span class="overline">A way to evaluate the idea</span><h2>Četiri brata.<br><em>Four Brothers.</em></h2></div>
+    <div><p>Ask the same person to sell you an idea and tell you what’s wrong with it. Good luck. I’d split the job four ways. Here’s how I’d put this one through it.</p>
+    <ol class="brothers"><li><b>Build the case.</b> What could a player do with words that would be painful with a menu?</li><li><b>Argue against it.</b> At what point do I feel like I’m watching someone else play?</li><li><b>Check the evidence.</b> Can we place the original instruction beside the move and the result?</li><li><b>Make the call.</b> What would be enough to convince us to build the next ten actions?</li></ol>
+    <a href="index.html#idea/four-brothers?map=dice">Where the four roles came in →</a></div>
+  </section>
+  <div data-cabinet="controller"></div>
+</main>
+<footer><a href="guided-story.html#crossing">← Back to the story</a><a href="index.html#explore">Explore the map →</a></footer>
+</body>
+</html>

@@ -1,13 +1,14 @@
 (() => {
   'use strict';
   const stops = {
-    opening: ['00', 'The question'],
-    wolf: ['01', 'The wolf test'],
+    opening: ['00', 'The Atlas'],
+    wolf: ['01', 'D.I.C.E.'],
     coin: ['02', 'The coin'],
     website: ['03', 'The website'],
-    answers: ['04', 'AI answers'],
-    visitor: ['05', 'The visitor'],
-    crossing: ['06', 'Open water']
+    answers: ['04', 'Early AEO'],
+    visitor: ['05', 'Inside ABM'],
+    books: ['06', 'Kata & Vera'],
+    crossing: ['07', 'AI as Controller']
   };
   const storageKey = 'atlas-guided-crossing';
   // Restore the latest chapter on ordinary loads and browser Back/Forward.
@@ -17,10 +18,21 @@
     if (!resume) return;
     let lastStop = null;
     try { lastStop = sessionStorage.getItem(storageKey); } catch { /* Navigation works without storage. */ }
-    if (!Object.hasOwn(stops, lastStop)) return;
-    const [number, label] = stops[lastStop];
-    resume.href = `guided-story.html#${lastStop}`;
-    resume.querySelector('[data-resume-label]').textContent = `Continue the guided story · ${number} / ${label}`;
+    const continuing = Object.hasOwn(stops, lastStop) && lastStop !== 'opening';
+    const [number, label] = continuing ? stops[lastStop] : stops.opening;
+    resume.href = continuing ? `guided-story.html#${lastStop}` : 'guided-story.html';
+    resume.querySelector('[data-resume-label]').textContent = continuing
+      ? `Continue · ${number} / ${label}` : 'Read the story';
+    const cover = document.querySelector('[data-cover-story]');
+    if (!cover) return;
+    cover.href = resume.href;
+    cover.querySelector('span').textContent = continuing ? 'Read on · ' + number : 'Begin the story';
+    if (continuing) cover.setAttribute('aria-label', `Read on · ${number} / ${label}`);
+    else cover.removeAttribute('aria-label');
+    for (const link of document.querySelectorAll('.contents a')) {
+      if (link.hash === resume.hash) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
   }
   restoreStoryLink();
   window.addEventListener('pageshow', restoreStoryLink);
