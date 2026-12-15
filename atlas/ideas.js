@@ -20,7 +20,7 @@ const atlasIdeas = [
     summary:'Try briefing me on your homepage without naming a single section. Who’s coming? What do you want them to be able to decide by the time they leave?',
     detail:'Say it’s an operations lead deciding whether a demo is worth an hour. Now I can make a page. Show me the job they’re trying to do, which part the product handles and what they’ll still have to do themselves.',
     sources:[['Read the website briefing guide','../notes/website-purpose.html']],
-    related:[['abm','Follow the ABM story: what changes when this brief concerns a specific company and the next step in its visit?'],['camouflage','Once you know what the buyer needs to decide, consider how much of the argument the homepage should make for them.'],['brand','A buyer who already knows the brand brings something different to that same page.']]
+    related:[['abm','Try the brief with one of a hundred companies on an ABM list.'],['camouflage','Once you know what the buyer needs to decide, consider how much of the argument the homepage should make for them.'],['brand','A buyer who already knows the brand brings something different to that same page.']]
   },
   {
     id:'camouflage', mapPoint:[0.26,0.25], mapLabel:'Selling through evidence', trailFrom:'website-purpose', subject:'websites', kind:'Essay',
@@ -44,7 +44,7 @@ const atlasIdeas = [
     summary:'Everyone wants to be the captain. I keep coming back to the guy who had to divide the provisions and settle an argument with half the ship listening.',
     detail:'Picture a marketing team the night before launch. Sales wants a demo form. Product wants an open tour. The designer has already built both. Who gets to make the call, and who comes back on Monday to find out if it worked? That’s why I went looking into pirate quartermasters.',
     sources:[['Read “The quartermaster’s place”','../notes/quartermaster.html']],
-    related:[['abm-playbook','The ABM playbook turns this ownership question into a proposed process: who reviews a signal, chooses a response and checks the result?'],['website-purpose','A website brief eventually reaches the same practical question. Who owns the decision and the outcome?']]
+    related:[['abm-playbook','Who promised to call Northline on Monday, and what do they owe them?'],['website-purpose','A website brief eventually reaches the same practical question. Who owns the decision and the outcome?']]
   },
   {
     id:'healthcare', mapPoint:[0.43,0.52], mapLabel:'Comparing 60 companies', trailFrom:'market-shift', subject:'research', kind:'Research in progress',
@@ -453,7 +453,7 @@ const atlasIdeas = [
 },
 {
   "id": "abm",
-  "mapLabel": "1 · More content?",
+  "mapLabel": "1 · A hundred pages",
   "mapPoint": [
     0.18,
     0.13
@@ -462,35 +462,35 @@ const atlasIdeas = [
     0.23,
     0.08
   ],
-  "title": "What if making more content is not the problem?",
-  "summary": "Give me a list of a hundred companies you want to win. I can make a hundred versions of a page. Now someone from company number seven comes back. What do we do?",
+  "title": "Would you forward a picture of your own logo?",
+  "summary": "I can put your logo at the top of a landing page, write your company name underneath it and send you the link. I’m trying to imagine the email you’d write when you forwarded it to a colleague.",
   "sections": [
     [
-      "November 12 · The proposal as I understood it",
-      "The proposal I brought in on 12 November assumed we’d struggle to make enough content. I wanted to open the cupboard first. How much of what we needed had somebody on the team already made? I have my description of that proposal, not the original document."
+      "“Look, it’s us.”",
+      "There was an account-based marketing proposal I was thinking through on 12 November. As I understood it, we had a problem. With a long enough list of companies to go after, how on earth were we going to make enough content for all of them?"
     ],
     [
-      "A page is only one part of the visit",
-      "I can put your logo up there. You know your logo already. What could I put beside it that would be worth sending to somebody else on your team?"
+      "I wanted a look in the sent folder",
+      "Give me half an hour with somebody in sales. Show me the last thing you sent a buyer who asked how this would work with their system. Was it a link? A screenshot? Did you end up drawing it for them?"
     ],
     [
-      "Where the story begins",
-      "I hadn’t tested the assumption about content yet. So I went back a step and asked what would actually have to happen when a company showed up."
+      "Suppose we’ve drawn it three times",
+      "I’d be inclined to spend the afternoon getting that drawing right. Then I’d want to see where it went. Did the person we sent it to pass it on to the engineer who’d have to make it work?"
     ]
   ],
-  "detail": "That was the part of account-based marketing I wanted to work out before building anything. Who decides what company number seven sees next?",
+  "detail": "That’s how I ended up picturing a hundred names down the left side of a screen. On Monday morning, one of them lights up.",
   "nextStop": "abm-assumption",
   "related": [
     [
       "website-purpose",
-      "This earlier guide asks what a visitor should be able to decide. The ABM conversation applies that question to a particular company and moment."
+      "What should a visitor be able to decide after reading the page?"
     ]
   ],
   "subject": "websites",
-  "kind": "ABM concept · November 12",
+  "kind": "ABM concept · 12 November",
   "sources": [
     [
-      "Read the original conversation · November 12, 2026",
+      "My description of the proposal in the original conversation · 12 November 2026",
       "https://chatgpt.com/share/6af88bfd-b254-83ed-974c-014fcdaaf658"
     ]
   ]
@@ -499,7 +499,7 @@ const atlasIdeas = [
   "id": "abm-assumption",
   "trailFrom": "abm",
   "nextStop": "abm-account",
-  "mapLabel": "2 · Question the bottleneck",
+  "mapLabel": "2 · Monday morning",
   "mapPoint": [
     0.51,
     0.1
@@ -508,34 +508,34 @@ const atlasIdeas = [
     0.73,
     0.17
   ],
-  "title": "The technical part looked possible. The playbook was missing.",
-  "summary": "“Tehnički deo je manje upitan.” I was less worried about the technical part. I could picture how we’d build most of it. I couldn’t tell you what we’d do on a Tuesday morning when a company turned up twice.",
+  "title": "Company seven is back. Would you call?",
+  "summary": "I’ve got the screen open in front of me, at least in my head. Number seven has been here twice. Go on then. What’s the first sentence out of my mouth?",
   "sections": [
     [
-      "The change in the question",
-      "The discussion moved from “How do we make enough personalised pages?” to “How do we decide which response makes sense?” More writing might help, but so might choosing better from the material already available. These were competing explanations to investigate."
+      "“I see you’ve been on our website.”",
+      "Well, that’s a lovely way to start a conversation. And who exactly am I saying this to? There might be three hundred people working there."
     ],
     [
-      "What I wanted to borrow",
-      "I asked whether other teams already had useful playbooks or workflows. Could the team start from a documented approach, understand the steps and adapt it? This was a request to examine existing practice before treating the idea as something entirely new."
+      "The bit I was enjoying",
+      "“Tehnički deo je manje upitan,” I wrote. I was less worried about the technical part. I was already thinking about where I’d get the logo, how I’d match a company to a visit and what I’d send into Webflow."
     ],
     [
-      "Make the missing decision visible",
-      "For a useful playbook, the team would need to name the situation, choose a response and explain why that response fits. A visitor returning to a product page and a customer researching an additional service might need very different next steps. Those examples illustrate the question; they are not observed results from this project."
+      "The bit I wanted to borrow",
+      "I asked about other teams’ ABM playbooks. I wanted to sit beside someone who used one. Let me watch you open an account on Monday morning, read the history and decide you’re going to leave this one alone. What did you see?"
     ]
   ],
-  "detail": "I then sketched a concrete interface that could give the team enough context to make those decisions.",
+  "detail": "So let’s try it. Click on number seven.",
   "related": [
     [
       "abm",
-      "Return to the initial assumption about content production."
+      "Start with the hundred companies on the list."
     ]
   ],
   "subject": "websites",
-  "kind": "ABM concept · November 12",
+  "kind": "ABM concept · 12 November",
   "sources": [
     [
-      "Read the original conversation · November 12, 2026",
+      "Read the original conversation · 12 November 2026",
       "https://chatgpt.com/share/6af88bfd-b254-83ed-974c-014fcdaaf658"
     ]
   ]
@@ -544,7 +544,7 @@ const atlasIdeas = [
   "id": "abm-account",
   "trailFrom": "abm-assumption",
   "nextStop": "abm-context",
-  "mapLabel": "3 · Follow the company",
+  "mapLabel": "3 · Two people, one name",
   "mapPoint": [
     0.83,
     0.23
@@ -553,34 +553,34 @@ const atlasIdeas = [
     0.24,
     0.27
   ],
-  "title": "Choose a company and follow what happened on the site",
-  "summary": "I pictured a list of companies down the left side of my screen. Click one. Let me walk the visit as it happened, page by page. Then tell me which parts of that story we’re guessing.",
+  "title": "One engineer or two readers?",
+  "summary": "In the version I’d sketched out, I could click on a company and follow the visit from the first ad or search result to the last page. I liked the idea of watching it happen live.",
   "sections": [
     [
-      "What I wanted to see",
-      "Was this just a click on an advertisement? Did the visitor reach the landing page and continue? Was the arrival organic? Had the company visited before? These were the questions behind my proposed account view."
+      "Play it through once",
+      "On Friday an engineer opens a guide to connecting two systems. On Monday the same company turns up on the same page. I can practically see the engineer coming back to finish the job."
     ],
     [
-      "From an isolated click to a sequence",
-      "A single page view provides little context. A sequence could help the team ask a better question: what has this company already encountered, and what information might help next? The sidebar would provide a way into that history. It was not intended to be the whole product."
+      "Play it through again",
+      "On Friday the engineer gets as far as the diagram, copies the link into an email and goes home. On Monday the person responsible for the budget opens it over breakfast. It’s the first time they’ve heard of us."
     ],
     [
-      "An ambition that still needs checking",
-      "I imagined seeing companies currently on the site. That describes the desired experience. The conversation does not establish that reliable live identification or person-level tracking was available. Any implementation would first need to establish what the connected systems can actually identify and how current those signals are."
+      "Now look at the screen",
+      "At company level I’ve got the same two lines in both versions. And I’ve been generous with myself. I still had to find out how quickly I could get a reliable company match in the first place."
     ]
   ],
-  "detail": "The next step adds the context a page history cannot provide by itself: the relationship with the company and who is responsible for it.",
+  "detail": "There’s a third version. On Friday somebody on our side sent them the link. I’d like to read that email.",
   "related": [
     [
       "abm-assumption",
-      "Revisit why seeing activity matters only if it helps the team choose a response."
+      "What decision is this screen supposed to help me make?"
     ]
   ],
   "subject": "websites",
-  "kind": "ABM concept · November 12",
+  "kind": "ABM concept · 12 November",
   "sources": [
     [
-      "Read the original conversation · November 12, 2026",
+      "Read the original conversation · 12 November 2026",
       "https://chatgpt.com/share/6af88bfd-b254-83ed-974c-014fcdaaf658"
     ]
   ]
@@ -589,7 +589,7 @@ const atlasIdeas = [
   "id": "abm-context",
   "trailFrom": "abm-account",
   "nextStop": "abm-playbook",
-  "mapLabel": "4 · Add the missing context",
+  "mapLabel": "4 · The promise we made",
   "mapPoint": [
     0.52,
     0.34
@@ -598,34 +598,34 @@ const atlasIdeas = [
     0.73,
     0.36
   ],
-  "title": "Connect the visit to what the team already knows",
-  "summary": "Before I change a single word on the site I want to know one thing. Is somebody from our team already talking to these people?",
+  "title": "What did we promise on Friday?",
+  "summary": "Let me give number seven a name. Northline Maintenance is a heating contractor I made up for the prototype. We sell scheduling software. They already have a dispatch system they’d quite like to keep.",
   "sections": [
     [
-      "The proposed ingredients",
-      "Brandfetch came up as a possible source for the logo. 6sense came up when discussing account information and a possible persona. Sales data could potentially identify the person responsible for the relationship. These were integration ideas to check, not a record of completed connections."
+      "A line in the sales notes",
+      "Imagine finding this beside the two visits. “They want to know whether the access note goes through to the technician’s phone. I’ll check with the team and call on Monday.”"
     ],
     [
-      "Where should the information live?",
-      "I floated sending the information into Webflow CMS, then explicitly left the implementation open. The later written response proposed keeping customer records in the CRM, using the website workspace to coordinate decisions and using Webflow to present the selected content. That was an architectural proposal made in response to his question."
+      "Take the visits away",
+      "Am I still going to call? Of course I am. I said I would. If I’m the person looking after Northline, the first person I need to speak to this morning is the one who knows how that connection works."
     ],
     [
-      "The useful handoff",
-      "With the relevant context available, the team could describe a handoff: what happened, what is known about the company, who should consider it and which response might help. Missing or uncertain data would still need to stay visible. A company’s logo alone cannot explain what its visitors need."
+      "Where I’d look",
+      "I’d been thinking about Brandfetch for the logo, 6sense for a possible company match, Salesforce and Salesloft for the conversation. I even wondered about putting it all in Webflow. For now, I’d settle for seeing Friday’s promise and the name of the person who made it beside those two visits."
     ]
   ],
-  "detail": "The pieces now have a purpose. The final stop turns them into a proposed playbook: an explicit route from a signal to an action and a way to check the result.",
+  "detail": "That leaves me with a question for the website. What’s so important about an access note?",
   "related": [
     [
       "abm-account",
-      "Return to the visit history that this context would accompany."
+      "See what I could piece together from the website alone."
     ]
   ],
   "subject": "websites",
-  "kind": "ABM concept · November 12",
+  "kind": "ABM concept · 12 November",
   "sources": [
     [
-      "Read the original conversation · November 12, 2026",
+      "Read the original conversation · 12 November 2026",
       "https://chatgpt.com/share/6af88bfd-b254-83ed-974c-014fcdaaf658"
     ]
   ]
@@ -633,7 +633,7 @@ const atlasIdeas = [
 {
   "id": "abm-playbook",
   "trailFrom": "abm-context",
-  "mapLabel": "5 · Decide the next step",
+  "mapLabel": "5 · The key to the roof",
   "mapPoint": [
     0.19,
     0.37
@@ -642,55 +642,51 @@ const atlasIdeas = [
     0.25,
     0.45
   ],
-  "title": "Write the playbook before scaling the pages",
-  "summary": "Take one visit. Put marketing and sales in the same room. Ask each of them to write down what they’d do next, and why. Then swap the pieces of paper.",
+  "title": "The technician was right on time",
+  "summary": "Two o’clock, Mill Lane offices. The van’s outside. The technician has the right part, the right tools and the whole afternoon to service a unit on the roof. The door to the roof is locked.",
   "sections": [
     [
-      "A worked example · proposed, not observed",
-      "Suppose a company with an active sales opportunity returns to security-related pages. A candidate playbook might ask its sales owner to review that activity, check the current conversation and select an appropriate security document. A follow-up could then address an actual outstanding question. The visits would be a reason to investigate, not proof that the company is ready to buy."
+      "Back at Northline",
+      "Dispatch opens the original booking email. “Please come before noon. The caretaker has the only roof key.” Somebody copied the address into the job sheet. Somebody picked a free slot. By the time the technician rings the office, the caretaker’s been gone for two hours."
     ],
     [
-      "What each playbook needs",
-      "Define the trigger and the evidence needed to trust it. State the intended outcome, the approved material to use, who decides whether to act and how the action is recorded. Finally, name the result that would tell the team whether this was useful. This is an editorial expansion of the process discussed in the conversation."
+      "Hang on. I know that job sheet.",
+      "I’ve been designing one for sales. A company name and a couple of page views, beautifully laid out. Leave Friday’s promise buried in the customer record and I’ve done exactly what dispatch did to the technician."
     ],
     [
-      "Start with existing practice",
-      "I asked for workflows the team could learn from and adapt. The later written response suggested reviewing existing ABM products and playbooks, then trying a small pilot with a limited set of companies and a couple of clearly defined situations. It remained a proposed next step."
+      "Give me another go at the booking",
+      "Put the note about the key beside the appointment while the dispatcher can still move it. Ten o’clock is free. I’d like to show that little change to the person who runs Northline."
     ],
     [
-      "The question the pilot would answer",
-      "Does the process help the team make a more relevant response, sooner? Evidence might include whether sales used the recommendation, whether a buyer’s question was resolved and whether the relationship progressed. Counting newly generated pages would not, by itself, answer the question that started this story."
-    ],
-    [
-      "Where the archive ends",
-      "The conversation records the idea and its first elaboration. It does not establish a deployed account system, a completed pilot or measured outcomes. The next chapter would need evidence from trying the playbook."
-    ],
-    [
-      "November 14 · A network of entrances",
-      "I expanded the idea into a net of landing pages: some organised around a vertical, some around a problem, others around a solution. The pages would bring companies into view; their subsequent activity would help the team choose relevant content. Explore one of the three entrances below. This is the next version of the proposal, not a completed pilot."
+      "14 November · Three ways in",
+      "I’d been drawing a network of landing pages organised by industry, problem and solution. Now I had something worth putting on all three. I could write the Mill Lane job once and let three people find it for three quite different reasons."
     ]
   ],
-  "detail": "The original question has changed: from “How do we produce more content?” to “We can see a company showing interest. What should we do next, and how will we know it helped?”",
+  "detail": "Pick a seat at Northline. You’re covering a shift, working out why the van went back, or checking what the software can send.",
   "related": [
     [
       "website-purpose",
-      "Continue to the website brief: what decision should the page help a visitor make?"
+      "Write the brief for one of the three pages."
     ],
     [
       "quartermaster",
-      "Follow the question of ownership: who can choose the next action and take responsibility for its result?"
+      "Who gets the final say when sales and marketing disagree?"
     ],
     [
       "abm",
-      "Return to the beginning and compare the final question with the starting assumption."
+      "Go back to the list of a hundred companies."
     ]
   ],
   "subject": "websites",
-  "kind": "ABM concept · November 12",
+  "kind": "ABM playbook · 12–14 November",
   "sources": [
     [
-      "Read the original conversation · November 12, 2026",
+      "Read the original conversation · 12 November 2026",
       "https://chatgpt.com/share/6af88bfd-b254-83ed-974c-014fcdaaf658"
+    ],
+    [
+      "My notes on the three landing pages · 14 November 2026",
+      null
     ]
   ],
   "nextStops": [
@@ -724,5 +720,5 @@ const atlasTerritories = [
     description:'The wolf was right there on the roof. I could point to the words that put it there. So I ran the experiment again. Same prompt. Same five words.'},
   {root:'abm', title:'Inside ABM', chapter:'guided-story.html#visitor',
     question:'What happens when company seven comes back?', view:[77,79,17],
-    description:'Give me a hundred companies and I can make a hundred pages. What I want to know is what to show the next person from that company.'}
+    description:'I thought I was working out how to build a hundred landing pages. Then a technician got to Mill Lane two hours after the caretaker had taken the key home.'}
 ];
