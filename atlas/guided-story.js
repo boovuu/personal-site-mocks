@@ -93,7 +93,7 @@
       document.getElementById('year-body').textContent = body;
       const source = document.getElementById('year-source');
       source.href = year === '2026' ? 'aeo.html#field-study' : 'aeo.html#plate';
-      source.textContent = year === '2026' ? 'Read the field study ↗' : 'Open the illustrated research ↗';
+      source.querySelector('[data-year-source-label]').textContent = year === '2026' ? 'Read the field study' : 'Open the illustrated research';
     });
   }
 

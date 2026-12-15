@@ -466,3 +466,6 @@ html:has(:is(#windmills,#little-door,#two-halves):target){scroll-behavior:auto}
  .rock-story p{max-width:64ch}
  #join-map::before{inset:0 0 auto;aspect-ratio:1.7}
 }
+
+/* Keep decorative diagonal arrows independent of emoji fonts. */
+.story-arrow{display:inline-block;width:.78em;height:.78em;vertical-align:-.04em;pointer-events:none}
