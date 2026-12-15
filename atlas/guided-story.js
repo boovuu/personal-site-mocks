@@ -4,21 +4,75 @@
   // The chapter links remain ordinary anchors, including with JavaScript disabled.
   const chapters = [...document.querySelectorAll('[data-chapter]')];
   const chapterLinks = [...document.querySelectorAll('.journey-nav > a')];
-  function markChapter() {
-    let active = chapters[0];
-    for (const chapter of chapters) {
-      if (chapter.getBoundingClientRect().top <= Math.max(144, Math.min(window.innerHeight * .35, 220))) active = chapter;
+  const resume = document.querySelector('[data-resume-story]');
+  const resumeLink = resume?.querySelector('a');
+  const progressKey = 'atlas-guided-story-chapter-v1';
+  let savedChapter;
+  try {
+    savedChapter = window.localStorage.getItem(progressKey);
+  } catch {
+    // Storage may be disabled; the story and its anchors still work.
+  }
+
+  function showResume() {
+    if (!resumeLink) return;
+    const target = chapters.slice(1).find(chapter => chapter.id === savedChapter);
+    resume.hidden = !target || !!window.location.hash;
+    if (target) resumeLink.href = `#${target.id}`;
+  }
+
+  function saveChapter(chapter) {
+    if (!chapter || chapter === chapters[0] || chapter.id === savedChapter) return;
+    try {
+      window.localStorage.setItem(progressKey, chapter.id);
+      savedChapter = chapter.id;
+      showResume();
+    } catch {
+      // Never require storage to use chapter navigation.
     }
+  }
+
+  function markChapter(record = false) {
+    let active = chapters[0];
+    const readingLine = Math.max(144, Math.min(window.innerHeight * .35, 220));
+    let atReadingLine;
+    for (const chapter of chapters) {
+      const bounds = chapter.getBoundingClientRect();
+      if (bounds.top <= readingLine) active = chapter;
+      if (bounds.top <= readingLine && bounds.bottom > readingLine) atReadingLine = chapter;
+    }
+    if (record === true) saveChapter(atReadingLine);
     for (const link of chapterLinks) {
       if (link.hash === `#${active.id}`) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
   }
+  // Ignore automatic scrolling from page load, layout changes and history restoration.
+  // Arm recording only for a fresh scroll gesture or an explicit chapter jump.
+  let scrollIntentUntil = 0;
+  function noteScrollIntent(event) {
+    if (event.isTrusted) scrollIntentUntil = performance.now() + 1000;
+  }
+  window.addEventListener('touchmove', noteScrollIntent, { passive: true });
+  window.addEventListener('wheel', noteScrollIntent, { passive: true });
+  window.addEventListener('keydown', event => {
+    if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key) &&
+        !event.target?.closest('input, textarea, select, button, [contenteditable]')) noteScrollIntent(event);
+  });
+  window.addEventListener('hashchange', () => {
+    const chapter = chapters.find(item => `#${item.id}` === window.location.hash);
+    saveChapter(chapter);
+    showResume();
+  });
+  showResume();
   let scheduled = false;
   window.addEventListener('scroll', () => {
     if (scheduled) return;
     scheduled = true;
-    requestAnimationFrame(() => { markChapter(); scheduled = false; });
+    requestAnimationFrame(() => {
+      markChapter(performance.now() < scrollIntentUntil);
+      scheduled = false;
+    });
   }, { passive: true });
   window.addEventListener('resize', markChapter);
   window.addEventListener('pageshow', markChapter);
