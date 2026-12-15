@@ -1,1 +1,6 @@
 node_modules/
+
+# Keep editorial source documents out of the published tree.
+site-soul.md
+sell-by-camouflage.md
+strategy-history.json
