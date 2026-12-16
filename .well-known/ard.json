@@ -22,7 +22,7 @@
       "displayName": "Find relevant work",
       "type": "text/html",
       "url": "https://bogdanvuckovic.com/",
-      "description": "Use find_relevant_work in a browser with WebMCP to match a capability to public evidence.",
+      "description": "Use find_relevant_work to match capabilities, list_docs or search_docs to find a page, and read_page to read the source.",
       "trustManifest": {
         "identity": "https://bogdanvuckovic.com/",
         "identityType": "https"

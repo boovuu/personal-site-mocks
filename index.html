@@ -913,6 +913,104 @@ if (modelContext?.registerTool) {
       };
     }
   });
+
+  // Load only the public page index, and only when a reader invokes a tool.
+  let published;
+  async function readPublicFile(path) {
+    const response = await fetch(path, {
+      credentials: 'omit', redirect: 'error', mode: 'same-origin',
+      referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(10000)
+    });
+    if (!response.ok) throw new Error('Could not read the public document. Try the site index at /llms.txt.');
+    return response.text();
+  }
+  async function directory() {
+    if (published) return published;
+    const raw = await readPublicFile('/pages.jsonl');
+    const entries = raw.trim().split('\n').map(line => {
+      const { name, description, url, encoding } = JSON.parse(line);
+      const address = new URL(url);
+      const markdown = new URL(encoding.contentUrl);
+      if (address.origin !== location.origin || markdown.origin !== location.origin ||
+          markdown.search || markdown.hash || !/^\/[a-z0-9/-]+\.md$/.test(markdown.pathname)) {
+        throw new Error('The public directory contains an invalid document address.');
+      }
+      const part = address.pathname.split('/')[1];
+      const section = ['docs','cli','sandbox'].includes(part) ? 'docs'
+        : ['work','notes','atlas'].includes(part) ? part : 'site';
+      return { title: name, description, url, section, markdown: markdown.pathname };
+    });
+    published = entries;
+    return published;
+  }
+  await modelContext.registerTool({
+    name: 'list_docs',
+    description: 'List documentation sections and pages in the public portfolio. Browse guides, work, essays and Atlas projects. Pass a returned URL to read_page for its full text.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        section: {
+          type: 'string', enum: ['all','docs','work','notes','atlas','site'], default: 'all',
+          description: 'Choose docs for API guides, work for cases, notes for essays, atlas for experiments, site for other pages, or all to see the whole directory.'
+        }
+      },
+      additionalProperties: false
+    },
+    annotations: { readOnlyHint: true, consequentialHint: false, untrustedContentHint: false },
+    execute: async ({ section = 'all' } = {}) => {
+      const pages = await directory();
+      return { pages: pages.filter(p => section === 'all' || p.section === section) };
+    }
+  });
+  await modelContext.registerTool({
+    name: 'search_docs',
+    description: 'Search the titles and descriptions of public guides, case studies and essays for a topic. Returns matching pages and their canonical URLs for read_page.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        query: {
+          type: 'string', minLength: 1, maxLength: 180,
+          description: 'A topic or keywords, such as hybrid publishing, Webflow or search.'
+        }
+      },
+      required: ['query'],
+      additionalProperties: false
+    },
+    annotations: { readOnlyHint: true, consequentialHint: false, untrustedContentHint: false },
+    execute: async ({ query }) => {
+      if (typeof query !== 'string' || !query.trim() || query.length > 180) {
+        return { error: 'Supply a topic using 1 to 180 characters.' };
+      }
+      const words = query.trim().toLowerCase().split(/\s+/);
+      const pages = await directory();
+      return { results: pages.filter(p => {
+        const text = (p.title + ' ' + p.description).toLowerCase();
+        return words.every(word => text.includes(word));
+      }) };
+    }
+  });
+  await modelContext.registerTool({
+    name: 'read_page',
+    description: 'Read the full Markdown text of one published documentation page, article or case study. Use an exact URL from list_docs or search_docs. Cite the canonical page URL.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        url: {
+          type: 'string', format: 'uri', maxLength: 256,
+          description: 'The canonical public page URL returned by list_docs or search_docs.'
+        }
+      },
+      required: ['url'],
+      additionalProperties: false
+    },
+    annotations: { readOnlyHint: true, consequentialHint: false, untrustedContentHint: false },
+    execute: async ({ url }) => {
+      const page = (await directory()).find(entry => entry.url === url);
+      if (!page) return { error: 'Choose a published URL from list_docs or search_docs.' };
+      const text = await readPublicFile(page.markdown);
+      return { title: page.title, url: page.url, text };
+    }
+  });
 } else {
   console.info('[WebMCP] document.modelContext is not available; the human website remains fully functional.');
 }

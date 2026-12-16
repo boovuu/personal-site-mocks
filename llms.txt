@@ -20,6 +20,10 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 - [Portfolio documentation server](https://bogdanvuckovic.com/mcp/server-card): Connect to https://bogdanvuckovic.com/mcp with Streamable HTTP. The public server requires no login. Use search_docs with a topic, then get_page with the returned canonical URL. Use resources/list to browse all available sources.
 - [When to use each tool](https://bogdanvuckovic.com/llms.md): Examples and source guidance.
 
+## Browser tools
+
+On the [homepage](https://bogdanvuckovic.com/), use list_docs to browse sections or search_docs to match titles and descriptions. Give read_page an exact URL from either result to get the full Markdown. Search terms stay in the browser.
+
 ## Work
 
 - [Selected work](https://bogdanvuckovic.com/index.md): Four examples, their scope and the evidence for each.

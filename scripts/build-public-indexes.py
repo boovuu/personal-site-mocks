@@ -99,7 +99,7 @@ def build():
         entries.append(dict(identifier='urn:air:bogdanvuckovic.com:'+slug,displayName=label,
                             type=kind,url=BASE+path,description=desc))
     entry('portfolio','Portfolio and essays','text/plain','llms.txt','Find public cases, writing and experiments by topic.')
-    entry('webmcp','Find relevant work','text/html','','Use find_relevant_work in a browser with WebMCP to match a capability to public evidence.')
+    entry('webmcp','Find relevant work','text/html','','Use find_relevant_work to match capabilities, list_docs or search_docs to find a page, and read_page to read the source.')
     entry('pages','Published page descriptions','application/x-ndjson','pages.jsonl','Read one schema.org WebPage per line with links to the original page and its Markdown copy.')
     entry('instructions','Portfolio research instructions','text/markdown','agents.md','When to use the work directory, MCP search and the Digital Atlas, with citation guidance.')
     entry('portfolio-docs:mcp','Portfolio documentation search','application/mcp-server-card+json','mcp/server-card','Search and read published portfolio pages using the read-only MCP server.')
