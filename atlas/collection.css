@@ -113,6 +113,9 @@ html {scroll-behavior:auto}
 .wolf-plates .reading-passage {margin:0}
 .reading-passage blockquote {border-left:2px solid #a66239;margin:18px 0;padding-left:16px;font:italic 400 25px/1.25 Newsreader,Georgia,serif}
 .reading-passage cite {display:block;font:500 13px/1.6 Arial,sans-serif;margin-top:5px}
+.shift-reply {max-width:45ch;margin:22px 0 28px;border-left:2px solid #a66239;padding-left:16px;font:italic 400 25px/1.25 Newsreader,Georgia,serif}
+.shift-reply button {background:transparent;border:0;padding:0 6px;min-width:48px;min-height:44px;font:inherit;color:#193d7c;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}
+.shift-reply figcaption {margin-top:4px;font:500 15px/1.5 'Instrument Sans',Arial,sans-serif;color:#384965}
 .wolf-plates p + p {margin-top:.8em}
 .route-next {display:inline-block;background:#1c3965;color:#fff6df;padding:13px 18px;margin:20px 0 4px}
 @media(max-width:640px){.wolf-plates{grid-template-columns:1fr;gap:24px}.fixed-seed{gap:4px 16px}}

@@ -22,7 +22,7 @@
     book:[9,'The character notebook','NotebookLM · Study in progress','I’m collecting how game characters are made. The question I want to bring back to the controls is how a character shows you what it understood before it acts.','Read the design question','expedition.html#characters'],
     brothers:[6,'Four Brothers','An evaluation principle','Build the strongest case for it. Argue against it. Check the evidence. Make a call. I want each brother to do one job before they compare notes.','See the four questions','expedition.html#brothers'],
     market:[7,'Sixty companies','Market signals','Thirty healthtech companies. Thirty in cybersecurity. Five signs of website activity on one side, four on the other. How many would hire outside help? I don’t know yet.','Inspect the comparison','index.html#idea/healthcare?map=market-shift'],
-    ledger:[9,'The quartermaster’s ledger','Writing for buyers','When a website team disagrees, who can make the decision? I went looking for an answer on a pirate ship.','Read the connection','index.html#idea/quartermaster?map=quartermaster'],
+    ledger:[9,'The quartermaster’s ledger','The quartermaster','“Cleared harbour at four.” The story starts an hour earlier, with six casks of water on the quay and a man asleep below deck.','Read the four field notes','index.html#idea/quartermaster?map=quartermaster'],
     bird:['kata-bird.jpg','Kata’s bird','Story illustration','Before the two stories met, there was a bird.','Open the illustration','kata-bird.jpg'],
     garden:['vera-garden.jpg','Vera’s garden','Story illustration','And there was a garden. The two paths meet in The Bell That Rang Twice.','Read about the book','index.html#idea/kata-vera?map=kata-vera']
   };

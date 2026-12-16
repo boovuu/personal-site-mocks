@@ -15,36 +15,62 @@ const petarSkyStudy = ['November 9 · The dots become the opening sky','Now look
 
 const atlasIdeas = [
   {
-    id:'website-purpose', mapPoint:[0.58,0.47], mapLabel:'Writing a website brief', trailFrom:'quartermaster', subject:'websites', kind:'Guide',
-    title:'What do you want your website to do?',
-    summary:'Try briefing me on your homepage without naming a single section. Who’s coming? What do you want them to be able to decide by the time they leave?',
-    detail:'Say it’s an operations lead deciding whether a demo is worth an hour. Now I can make a page. Show me the job they’re trying to do, which part the product handles and what they’ll still have to do themselves.',
-    sources:[['Read the website briefing guide','../notes/website-purpose.html']],
-    related:[['abm','Try the brief with one of a hundred companies on an ABM list.'],['camouflage','Once you know what the buyer needs to decide, consider how much of the argument the homepage should make for them.'],['brand','A buyer who already knows the brand brings something different to that same page.']]
+    id:'quartermaster', mapPoint:[0.34,0.74], mapLabel:'1 · The missing hour', nextStop:'website-purpose', subject:'websites', kind:'The quartermaster · 1 of 4',
+    title:'“Cleared harbour at four.”',
+    summary:'Give me those four words in a ship’s log and I could spend all afternoon imagining the hour they left out.',
+    sections:[
+      ['Three in the morning', 'Six casks of drinking water still on the quay. The captain means to catch the tide. One of the men has been hauling on a wet rope for two hours. He knows exactly whose turn it is. He heads for the hatch.'],
+      ['“Let him sleep.”', 'The quartermaster takes a turn on the rope himself. The man asleep below grew up rowing out before dawn to help his father lift the nets. In daylight half the crew could take the ship through the shoals. In the dark there’s only him.']
+    ],
+    detail:'By the time the captain gives the order, the water’s aboard and the man who knows the channel is at the helm. Under those four words in the log there’s room for one signature. The captain’s.',
+    sources:[['The quartermaster’s place · How pirate crews divided authority','../notes/quartermaster.html']],
+    related:[['camouflage','Read the entry in the other log.'],['abm-playbook','A technician crosses town with an address and a time. What did the dispatcher leave out?']]
   },
   {
-    id:'camouflage', mapPoint:[0.26,0.25], mapLabel:'Selling through evidence', trailFrom:'website-purpose', subject:'websites', kind:'Essay',
-    title:'What happens when a homepage stops trying so hard to sell?',
-    summary:'You know that moment in a sales conversation when you realise the other guy needs a yes? I can feel it on a homepage too.',
-    detail:'That’s where “Sell by camouflaging intent” came from. I’d love to win the work. So here, have a look at a decision I made and the other two things I could have done. Would you have picked the same one?',
+    id:'website-purpose', mapPoint:[0.58,0.47], mapLabel:'2 · Can we just move the form up?', trailFrom:'quartermaster', nextStop:'brand', subject:'websites', kind:'The quartermaster · 2 of 4',
+    title:'“Can we just move the form up?”',
+    summary:'A website has a log too. I can tell you who moved the form and the exact minute they did it. I’d quite like to sit in on the hour before that change.',
+    sections:[
+      ['Nine o’clock', 'Say we make software for restaurants. It helps managers find cover when somebody calls in sick. Sales has had another call from someone who went looking for the demo form and found the phone number in the footer first. Fair enough. Move the form up.'],
+      ['Twenty past nine', 'Product wants the tour above the form. They’ve spent half the week giving hour-long demos to people who keep asking a question the tour was supposed to answer.'],
+      ['Company policy for the afternoon', 'Send both requests to the same developer and whoever writes last gets to decide what the company thinks is important. At least as far as anyone visiting the site can tell.']
+    ],
+    detail:'This is the bit of a website brief I’d happily spend the morning on. Who rang the number in the footer? And what was the question that kept coming up in the demos?',
+    sources:[['What the F do you want your website to do? · The briefing guide','../notes/website-purpose.html']],
+    related:[['quartermaster','Go back to the hour missing from the ship’s log.'],['abm','What would change if I knew which company you worked for?']]
+  },
+  {
+    id:'brand', mapPoint:[0.78,0.23], mapLabel:'3 · Six months and ten seconds', trailFrom:'website-purpose', nextStop:'camouflage', subject:'websites', kind:'The quartermaster · 3 of 4',
+    title:'Six months and ten seconds',
+    summary:'Take the man who rang. He runs a restaurant. For six months the owner of the place across the street has been telling him how much easier his Fridays are since he started using an app to fill shifts.',
+    sections:[
+      ['Give him the form', 'He’s finally asked his neighbour for the link. Put the form where he can see it and he’ll book a demo in ten seconds. I could make a lovely report out of those ten seconds. How much credit do you suppose his neighbour would get?'],
+      ['Across town, a table of twelve', 'At four last Friday, a waiter called in sick. His manager had a table of twelve coming at seven and spent forty minutes on the phone finding cover. It’s Monday morning. She’s just come across the same app for the first time.'],
+      ['She plays the tour twice', 'A manager taps an empty shift. Six waiters get a message. One replies “Yes” and his name appears on the rota. The second time through, she hits pause the moment that word appears.']
+    ],
+    detail:'She books an hour with the team to ask a question that takes about five seconds. “Can you show me the Friday when nobody says yes?”',
+    sources:[['When does the brand sell? When does the website?','../notes/brand-and-website.html']],
+    related:[['website-purpose','Why two people wanted the same space on the homepage.'],['quartermaster','Read all four notes from the beginning.']]
+  },
+  {
+    id:'camouflage', mapPoint:[0.26,0.25], mapLabel:'4 · The Friday nobody says yes', trailFrom:'brand', subject:'websites', kind:'The quartermaster · 4 of 4',
+    title:'The Friday nobody says yes',
+    summary:'Run the tour again. It’s four o’clock at the restaurant. A shift goes out to six waiters. This time it stays open.',
+    sections:[
+      ['At a quarter past four', 'Her phone buzzes. “Shift still open. Four declined. Two haven’t seen the message.” She knows which two to ring first. And now she’s got a much better question for Sales. “Can I get that alert after five minutes?”'],
+      ['I’d move the form up', 'The man with the recommendation can get straight to it. For her I’d keep the tour right beside it and put those fifteen minutes back in. Funny that the most interesting thing we can show her is the bit of the job she’ll still have to do herself.'],
+      ['One last request', 'I’m halfway through writing “Can we just make a second version of the tour?” when I notice the table of twelve has gone missing.'],
+      ['What I’d send the developer', '“She’s got twelve people coming at seven. She’s down a waiter. She’s watched our tour twice and she still has no idea what happens if nobody takes the shift. How would you show her?”'],
+      ['The reply I’d love to get', '“Why make the whole thing twice? Let her change the one word she paused on.”']
+    ],
+    shiftReply:{
+      question:'“Can you be here by seven?”',
+      yes:'4.01 pm · Shift covered. The waiter’s name goes on the rota.',
+      no:'4.15 pm · Shift still open. Four declined. Two haven’t seen the message.'
+    },
+    detail:'Friday’s entry in the change log reads “Made one word clickable.”',
     sources:[['Read “Sell by camouflaging intent”','../notes/sell-by-camouflage.html']],
-    related:[['website-purpose','The companion guide turns the essay’s question into a brief. It asks which decision belongs to the visitor.']]
-  },
-  {
-    id:'brand', mapPoint:[0.78,0.23], mapLabel:'The buyer who knows you', trailFrom:'website-purpose', subject:'websites', kind:'Essay',
-    title:'When does the brand sell? When does the website?',
-    summary:'You’ve heard a friend swear by a product for six months. I found it ten seconds ago. We’re looking at the same page. Which of us is the headline written for?',
-    detail:'I want to know what the buyer brought with them before we give the website all the credit. Then I want to see what happens when somebody arrives with none of that goodwill.',
-    sources:[['Read the brand and website essay','../notes/brand-and-website.html']],
-    related:[['website-purpose','Use the distinction to decide what a specific page should help a buyer do.']]
-  },
-  {
-    id:'quartermaster', mapPoint:[0.34,0.74], mapLabel:'Who decides?', subject:'websites', kind:'Essay',
-    title:'What can a pirate quartermaster teach a marketing team?',
-    summary:'Everyone wants to be the captain. I keep coming back to the guy who had to divide the provisions and settle an argument with half the ship listening.',
-    detail:'Picture a marketing team the night before launch. Sales wants a demo form. Product wants an open tour. The designer has already built both. Who gets to make the call, and who comes back on Monday to find out if it worked? That’s why I went looking into pirate quartermasters.',
-    sources:[['Read “The quartermaster’s place”','../notes/quartermaster.html']],
-    related:[['abm-playbook','Who promised to call Northline on Monday, and what do they owe them?'],['website-purpose','A website brief eventually reaches the same practical question. Who owns the decision and the outcome?']]
+    related:[['quartermaster','The other four words, in the ship’s log.'],['brand','Meet the two people who came to the same page.'],['abm-playbook','One missing line sends a technician across town.']]
   },
   {
     id:'healthcare', mapPoint:[0.43,0.52], mapLabel:'Comparing 60 companies', trailFrom:'market-shift', subject:'research', kind:'Research in progress',
@@ -670,7 +696,7 @@ const atlasIdeas = [
     ],
     [
       "quartermaster",
-      "Who gets the final say when sales and marketing disagree?"
+      "What happened in the hour the captain left out of the log?"
     ],
     [
       "abm",
@@ -704,8 +730,8 @@ const atlasTerritories = [
     question:'Can I spot a website brief before it goes out?', view:[16,16,14],
     description:'Sixty companies. Two industries. I thought one group would be much busier with their websites than the other. Then I counted.'},
   {root:'quartermaster', title:'The quartermaster', chapter:'#idea/quartermaster?map=quartermaster',
-    question:'Who gets the last word on a website?', view:[49,14,13],
-    description:'Sales wants the form. Product wants to let you straight in. I went looking for someone who could settle the argument and found him on a pirate ship.'},
+    question:'Who got the ship out of harbour?', view:[49,14,13],
+    description:'The captain has an hour to catch the tide. Six casks of water are still on the quay. The quartermaster insists on letting one man sleep.'},
   {root:'kata-vera', title:'Kata & Vera', chapter:'guided-story.html#books',
     question:'Who’s waiting at the bridge?', view:[84,16,15],
     description:'I gave each of the girls her own story. The first time I sent them out together, I gave each of them half a map.'},

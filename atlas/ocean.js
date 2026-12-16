@@ -351,7 +351,7 @@
   });
   const descriptions = {
     'market-shift':['Can a market selloff tell me who needs a website?','index.html#idea/healthcare?map=market-shift'],
-    quartermaster:['Who makes the call when the website team disagrees?','index.html#idea/quartermaster?map=quartermaster'],
+    quartermaster:['Who got the ship out of harbour?','index.html#idea/quartermaster?map=quartermaster'],
     'kata-vera':['Two sisters follow a torn map to a goose waiting for a swallow at the bridge.','guided-story.html#books'],
     aeo:['Why did the AI favour a competitor? And how did Bard find a price nobody could see?','guided-story.html#answers'],
     'personal-site':['Three rejected homepages, one tiny boat and the coin that connected them.','guided-story.html#website'],
@@ -368,9 +368,9 @@
       'That’s close enough to make me suspicious of my own theory.'
     ],
     quartermaster:[
-      'Everyone wants to be the captain.',
-      'Picture a marketing team the night before launch.',
-      'Sales wants a demo form. Product wants an open tour. The designer has already built both.'
+      'Cleared harbour at four.',
+      'Can we just move the form up?',
+      'Can you show me the Friday when nobody says yes?'
     ],
     'kata-vera':[
       'And up on the snowy hill there’s something pink.',

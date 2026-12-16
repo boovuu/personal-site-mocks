@@ -147,6 +147,21 @@
     return section;
   }
 
+  function shiftReply({question, yes, no}) {
+    const excerpt = element('figure', '', 'shift-reply');
+    const answer = element('button', 'Yes');
+    answer.type = 'button';
+    const result = element('figcaption', yes);
+    result.setAttribute('role', 'status');
+    answer.addEventListener('click', () => {
+      const accepted = answer.textContent === 'Yes';
+      answer.textContent = accepted ? 'No' : 'Yes';
+      result.textContent = accepted ? no : yes;
+    });
+    excerpt.append(question, ' ', answer, result);
+    return excerpt;
+  }
+
   let offerSupport;
   function loadOfferSupport() {
     if (!offerSupport) offerSupport = (async () => {
@@ -502,6 +517,7 @@
     }
     if (idea.returnJourney) reader.append(abmReturnJourney());
     for (const passage of idea.sections || []) reader.append(readingPassage(passage));
+    if (idea.shiftReply) reader.append(shiftReply(idea.shiftReply));
     if (idea.entry && Object.hasOwn(abmEntries, idea.entry)) reader.append(abmJobRecord());
     if (idea.abmExample) reader.append(abmExample(entry, idea.id === 'abm-offer'));
     if (idea.id === 'banana-wars') {
