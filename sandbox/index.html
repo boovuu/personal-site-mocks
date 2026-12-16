@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio search sandbox · Test environment</title>
+<meta name="description" content="Try a read-only search against two fixed examples before connecting your client to the full portfolio.">
+<link rel="canonical" href="https://bogdanvuckovic.com/sandbox/">
+<link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/sandbox/index.md">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
+<meta property="og:title" content="Portfolio search sandbox">
+<meta property="og:description" content="Try a read-only search against two fixed examples before connecting your client to the full portfolio.">
+<meta property="og:url" content="https://bogdanvuckovic.com/sandbox/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/work-case.css">
+<link rel="stylesheet" href="/assets/atlas-foundation.css?v=1">
+<link rel="stylesheet" href="/assets/notes-essay.css?v=5">
+<link rel="stylesheet" href="/assets/site-header.css?v=2">
+<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}</style>
+<script defer src="/assets/site-header.js"></script>
+<script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "@id": "https://bogdanvuckovic.com/sandbox/",
+ "url": "https://bogdanvuckovic.com/sandbox/",
+ "name": "Portfolio search sandbox",
+ "description": "Try a read-only search against two fixed examples before connecting your client to the full portfolio.",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@id": "https://bogdanvuckovic.com/#website"
+ },
+ "author": {
+  "@type": "Person",
+  "@id": "https://bogdanvuckovic.com/#person",
+  "name": "Bogdan Vučković",
+  "sameAs": [
+   "https://www.linkedin.com/in/boovuu/",
+   "https://github.com/boovuu"
+  ]
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#title">Skip to the text</a>
+<!-- shared navigation -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-home" href="/" aria-label="Bogdan Vučković, homepage">
+      <span class="site-name">Bogdan Vučković</span>
+      <span class="site-byline">Marketing · direction · systems</span>
+    </a>
+    <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-destinations" hidden>Menu</button>
+    <nav id="site-destinations" aria-label="Main navigation">
+      <a href="/#approach">Perspective</a>
+      <a href="/#work">Work</a>
+      <a href="/atlas/">Digital Atlas</a>
+      <a href="/dice.html">D.I.C.E.</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<!-- end shared navigation -->
+<main class="essay-shell">
+<header class="essay-hero essay-hero-text"><div>
+<p class="essay-kicker">Test environment</p>
+<h1 id="title" tabindex="-1">Portfolio search sandbox</h1>
+<p class="essay-lede">Try a read-only search against two fixed examples before connecting your client to the full portfolio.</p>
+</div></header>
+<div class="essay-layout">
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Use the test endpoint</a></li><li><a href="#part-1">Check a result</a></li><li><a href="#part-2">Read the full collection</a></li></ol></nav>
+<div class="essay-reading">
+<section id="part-0"><h2>Use the test endpoint</h2>
+<p>Set the Streamable HTTP server URL in your MCP client to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. You can connect without an account or an API key. This test environment uses a snapshot of the workspace and hybrid publishing cases. There are no live integrations or write operations.</p>
+</section>
+<section id="part-1"><h2>Check a result</h2>
+<p>Call <code>search_docs</code> with <code>{"query":"hybrid publishing","limit":1}</code>. The first result should be <a href="/work/hybrid-publishing.html">One website, two publishing systems</a>. Send its URL to <code>get_page</code> and check that the response mentions Sanity.</p>
+<p>Call <code>resources/list</code> to confirm the collection has two pages. Try a URL outside the collection with <code>get_page</code>. The result should flag an error and tell you how to find a published page.</p>
+</section>
+<section id="part-2"><h2>Read the full collection</h2>
+<p>Switch to the <a href="/docs/">public portfolio MCP server</a> to include the Digital Atlas and the essays in your search.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="essay-footer essay-shell"><p>© Bogdan Vučković</p><a href="/">Home</a><a href="/about/">About</a></footer>
+</body>
+</html>

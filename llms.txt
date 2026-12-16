@@ -10,6 +10,8 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 
 ## MCP server
 
+- [MCP server and portfolio API documentation](https://bogdanvuckovic.com/docs/): Client setup, arguments and response fields.
+- [Sandbox](https://bogdanvuckovic.com/sandbox/): Test the same tools against two fixed cases at https://bogdanvuckovic.com/sandbox/mcp.
 - [Portfolio documentation server](https://bogdanvuckovic.com/mcp/server-card): Connect to https://bogdanvuckovic.com/mcp with Streamable HTTP. The public server requires no login. Use search_docs with a topic, then get_page with the returned canonical URL. Use resources/list to browse all available sources.
 - [When to use each tool](https://bogdanvuckovic.com/llms.md): Examples and source guidance.
 

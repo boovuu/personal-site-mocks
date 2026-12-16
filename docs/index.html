@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bogdan Vučković’s portfolio API · Read-only MCP server</title>
+<meta name="description" content="Search my published case studies and essays, then open the original page to check the evidence.">
+<link rel="canonical" href="https://bogdanvuckovic.com/docs/">
+<link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/docs/index.md">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
+<meta property="og:title" content="Bogdan Vučković’s portfolio API">
+<meta property="og:description" content="Search my published case studies and essays, then open the original page to check the evidence.">
+<meta property="og:url" content="https://bogdanvuckovic.com/docs/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/work-case.css">
+<link rel="stylesheet" href="/assets/atlas-foundation.css?v=1">
+<link rel="stylesheet" href="/assets/notes-essay.css?v=5">
+<link rel="stylesheet" href="/assets/site-header.css?v=2">
+<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}</style>
+<script defer src="/assets/site-header.js"></script>
+<script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "@id": "https://bogdanvuckovic.com/docs/",
+ "url": "https://bogdanvuckovic.com/docs/",
+ "name": "Bogdan Vučković’s portfolio API",
+ "description": "Search my published case studies and essays, then open the original page to check the evidence.",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@id": "https://bogdanvuckovic.com/#website"
+ },
+ "author": {
+  "@type": "Person",
+  "@id": "https://bogdanvuckovic.com/#person",
+  "name": "Bogdan Vučković",
+  "sameAs": [
+   "https://www.linkedin.com/in/boovuu/",
+   "https://github.com/boovuu"
+  ]
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#title">Skip to the text</a>
+<!-- shared navigation -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-home" href="/" aria-label="Bogdan Vučković, homepage">
+      <span class="site-name">Bogdan Vučković</span>
+      <span class="site-byline">Marketing · direction · systems</span>
+    </a>
+    <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-destinations" hidden>Menu</button>
+    <nav id="site-destinations" aria-label="Main navigation">
+      <a href="/#approach">Perspective</a>
+      <a href="/#work">Work</a>
+      <a href="/atlas/">Digital Atlas</a>
+      <a href="/dice.html">D.I.C.E.</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<!-- end shared navigation -->
+<main class="essay-shell">
+<header class="essay-hero essay-hero-text"><div>
+<p class="essay-kicker">Read-only MCP server</p>
+<h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio API</h1>
+<p class="essay-lede">Search my published case studies and essays, then open the original page to check the evidence.</p>
+</div></header>
+<div class="essay-layout">
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Connect to the MCP server</a></li><li><a href="#part-1">Search, then check the source</a></li><li><a href="#part-2">Test in the sandbox</a></li></ol></nav>
+<div class="essay-reading">
+<section id="part-0"><h2>Connect to the MCP server</h2>
+<p>Use <code>https://bogdanvuckovic.com/mcp</code> as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.</p>
+<p>Start with the <a href="/mcp/server-card">server card</a> for connection details. If your reader works with ordinary links, use the <a href="/llms.txt">site index</a> or <a href="/pages.jsonl">page feed</a> instead. Each page in the feed links to its HTML and Markdown versions.</p>
+</section>
+<section id="part-1"><h2>Search, then check the source</h2>
+<p>Call <code>search_docs</code> with a short <code>query</code> such as “hybrid publishing”. You can set <code>limit</code> from 1 to 10. The default is five results. Each match includes a title, an excerpt and a canonical URL.</p>
+<p>Pass that URL to <code>get_page</code> to read the complete text. For this example, open <a href="/work/hybrid-publishing.html">One website, two publishing systems</a> and check which work belonged to the application team. If a search comes back empty, try a shorter phrase.</p>
+<p>To browse the whole collection, use <code>resources/list</code>. Read one of those URIs with <code>resources/read</code>. Both reading methods accept only pages in this collection.</p>
+</section>
+<section id="part-2"><h2>Test in the sandbox</h2>
+<p>Connect to <code>https://bogdanvuckovic.com/sandbox/mcp</code> to test an integration against two fixed case studies. The <a href="/sandbox/">sandbox guide</a> includes a sample search, an expected result and a way to check error handling.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="essay-footer essay-shell"><p>© Bogdan Vučković</p><a href="/">Home</a><a href="/about/">About</a></footer>
+</body>
+</html>

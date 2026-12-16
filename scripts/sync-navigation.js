@@ -13,6 +13,8 @@ const pages = {
   'dice-story.html': ['/dice.html', 'location'],
   'about/index.html': [],
   'privacy/index.html': [],
+  'docs/index.html': [],
+  'sandbox/index.html': [],
   'workbench.html': [],
   'archive.html': [],
 };

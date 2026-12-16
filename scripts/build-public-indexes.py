@@ -35,6 +35,8 @@ def render(node, url):
     text = body.strip()
     if not text:
         return ' '
+    if tag=='code':
+        return chr(96)+text+chr(96)
     if tag=='a' and node.get('href'):
         dest = urljoin(url, node['href'])
         if urlsplit(dest).scheme in ('http','https'):
