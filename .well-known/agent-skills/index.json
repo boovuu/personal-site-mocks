@@ -1,22 +1,19 @@
 {
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
   "skills": [
     {
       "name": "portfolio-research",
       "description": "Find a documented example of Bogdan Vučković’s Webflow, CMS, analytics or marketing work and cite its scope accurately.",
-      "files": [
-        "SKILL.md"
-      ],
+      "type": "skill-md",
       "url": "https://bogdanvuckovic.com/.well-known/agent-skills/portfolio-research/SKILL.md",
-      "sha256": "193c3e6a10b9828bb102bd0a46c9a08750704684219b68acbd756d5611d0584c"
+      "digest": "sha256:eaa3efbef1cc0f47f621164422284d5a79d0e4945da08dfdbea73c2126a3f432"
     },
     {
       "name": "website-brief",
       "description": "Turn a marketing request into a one-page website brief using Bogdan Vučković’s published planning guide.",
-      "files": [
-        "SKILL.md"
-      ],
+      "type": "skill-md",
       "url": "https://bogdanvuckovic.com/.well-known/agent-skills/website-brief/SKILL.md",
-      "sha256": "e52337625b223d4ad453644791be73443f245ea0af3c61bcbb1e9e27f86adf59"
+      "digest": "sha256:b688f3140b822043b3b4a262d041c414db9ddf2554363b20a7560ca2f8fbf986"
     }
   ]
 }

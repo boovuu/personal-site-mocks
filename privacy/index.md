@@ -13,7 +13,7 @@ You can read the portfolio without an account. Here’s what the site loads and 
 
 ## Page visits
 
-GitHub Pages hosts these pages and Cloudflare delivers them. Your browser sends request details such as your IP address and the page you ask for. Pages that use Google Fonts also request font files from Google.
+GitHub Pages hosts these pages and Cloudflare delivers them and may load a browser script to measure page performance. Your browser sends request details such as your IP address and the page you ask for. Pages that use Google Fonts also request font files from Google.
 
 On the homepage and selected pages, I use Google Tag Manager and Google Analytics to see which pages people visit and which links they follow. The site also loads RB2B on those pages to help identify some US business visitors. These tools load separately from session recording.
 

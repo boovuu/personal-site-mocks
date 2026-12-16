@@ -28,6 +28,13 @@
       "description": "Read one schema.org WebPage per line with links to the original page and its Markdown copy."
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-docs:mcp",
+      "displayName": "Portfolio documentation search",
+      "type": "application/mcp-server-card+json",
+      "url": "https://bogdanvuckovic.com/mcp/server-card",
+      "description": "Search and read published portfolio pages using the read-only MCP server."
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-research",
       "displayName": "Portfolio Research",
       "type": "text/markdown",

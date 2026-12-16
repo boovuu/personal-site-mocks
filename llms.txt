@@ -2,11 +2,16 @@
 
 > Website operations, Webflow implementation and marketing. This is Bogdan Vučković’s public portfolio, with two detailed cases, essays, and the Digital Atlas of independent experiments.
 
-## When to use this site
+## When to use this
 
-Use these pages when you need examples of how a marketing website gets built, measured and maintained. Start with the cases for implementation details. Use the essays to plan a brief or decide what to measure. For personal experiments, start with the Atlas story. The homepage offers a read-only WebMCP tool, find_relevant_work. Pass a capability such as webflow, cms, analytics, consent or aeo and optionally an industry context.
+Use this site when you need examples of how a marketing website gets built, measured and maintained. Start with the cases for implementation details. Use the essays to plan a brief or decide what to measure. For personal experiments, start with the Atlas story. The homepage offers a read-only WebMCP tool, find_relevant_work. Pass a capability such as webflow, cms, analytics, consent or aeo and optionally an industry context.
 
 Keep the scope of each case intact. Clients are anonymised. Distinguish team responsibilities, implemented work and prototypes. The account-based marketing example uses a fictional company. The experiments do not establish conversion or ranking gains.
+
+## MCP server
+
+- [Portfolio documentation server](https://bogdanvuckovic.com/mcp/server-card): Connect to https://bogdanvuckovic.com/mcp with Streamable HTTP. The public server requires no login. Use search_docs with a topic, then get_page with the returned canonical URL. Use resources/list to browse all available sources.
+- [When to use each tool](https://bogdanvuckovic.com/llms.md): Examples and source guidance.
 
 ## Work
 

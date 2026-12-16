@@ -1,6 +1,6 @@
 # Reading Bogdan Vučković’s portfolio
 
-## When to use this site
+## When to use this
 
 For examples of Webflow ownership, marketing operations, search research and hybrid publishing, begin with [the work directory](https://bogdanvuckovic.com/index.md). For advice on a new brief, use the [website purpose guide](https://bogdanvuckovic.com/notes/website-purpose.md).
 
@@ -9,3 +9,21 @@ Follow the [section indexes](https://bogdanvuckovic.com/llms.txt) to a source. C
 ## Evidence
 
 Keep clients anonymous. Attribute the parts Bogdan built separately from work by the wider team. A prototype demonstrates an idea. It does not establish customer adoption or a measured improvement. Use the [author page](https://bogdanvuckovic.com/about/) for contact details.
+
+## Portfolio MCP server
+
+Connect a Streamable HTTP client to https://bogdanvuckovic.com/mcp. The [server card](https://bogdanvuckovic.com/mcp/server-card) lists the endpoint. All content is public. No key or account is required.
+
+Use `search_docs` when you have a question or topic. It accepts a query and an optional limit from 1 to 10.
+
+```json
+{"query":"hybrid publishing","limit":3}
+```
+
+Use `get_page` when you need the full text. Pass an exact URL from the search results.
+
+```json
+{"url":"https://bogdanvuckovic.com/work/hybrid-publishing.html"}
+```
+
+For direct browsing, use `resources/list` and `resources/read`. An empty result means there is no matching public document. Try a shorter phrase or browse the index. Private pages and arbitrary URLs are outside the collection.

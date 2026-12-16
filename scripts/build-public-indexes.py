@@ -99,14 +99,15 @@ def build():
     entry('portfolio','Portfolio and essays','text/plain','llms.txt','Find public cases, writing and experiments by topic.')
     entry('webmcp','Find relevant work','text/html','','Use find_relevant_work in a browser with WebMCP to match a capability to public evidence.')
     entry('pages','Published page descriptions','application/x-ndjson','pages.jsonl','Read one schema.org WebPage per line with links to the original page and its Markdown copy.')
+    entry('portfolio-docs:mcp','Portfolio documentation search','application/mcp-server-card+json','mcp/server-card','Search and read published portfolio pages using the read-only MCP server.')
     skills=[]
     for name in SKILLS:
         path=f'.well-known/agent-skills/{name}/SKILL.md'
         raw=Path(path).read_bytes()
         desc=re.search(r'^description: (.+)$',raw.decode(),re.M)[1]
-        skills.append(dict(name=name,description=desc,files=['SKILL.md'],url=BASE+path,sha256=sha256(raw).hexdigest()))
+        skills.append(dict(name=name,description=desc,type='skill-md',url=BASE+path,digest='sha256:'+sha256(raw).hexdigest()))
         entry(name,name.replace('-',' ').title(),'text/markdown',path,desc)
-    dump('.well-known/agent-skills/index.json',{'skills':skills})
+    dump('.well-known/agent-skills/index.json',{'$schema':'https://schemas.agentskills.io/discovery/0.2.0/schema.json','skills':skills})
     host=dict(displayName='Bogdan Vučković',identifier=BASE,documentationUrl=BASE+'llms.md')
     dump('.well-known/ai-catalog.json',{'specVersion':'1.0','host':host,'entries':entries})
     dump('.well-known/ard.json',{'specVersion':'0.91','host':host,'entries':[
