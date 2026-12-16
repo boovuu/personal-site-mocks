@@ -35,3 +35,9 @@ The database exporter now writes inside this checkout. The content drift check c
 ## Cinematic alternative
 
 `cinematic.html` explores a full-screen sea, sky, guiding star and sailing ship. It shares the editorial content and leaves `index.html` intact. The hero uses a generated still image with slow movement; reduced-motion preferences disable the movement.
+
+## Public text formats
+
+The site serves static files directly with GitHub Pages. Keep `.nojekyll` so the Markdown copies and `.well-known` discovery documents remain accessible. The homepage illustrations are unchanged JPEGs in `assets/home/`.
+
+When editing published copy, run `python3 scripts/build-public-indexes.py` from this directory with Beautiful Soup 4 installed. The generator reads sitemap-backed public HTML only. It updates Markdown, section indexes, catalogs and the schema feed. Review the diff and commit the generated files with the source. For a new page, add a canonical URL and a Markdown alternate, commit the HTML locally, run `python3 scripts/update-sitemap.py`, then regenerate. The root `llms.txt` is curated by hand.

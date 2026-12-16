@@ -1,0 +1,140 @@
+---
+title: "Website Operations & Marketing · Bogdan Vučković"
+description: "I take responsibility for website delivery, from the marketing brief to Webflow implementation, measurement and ongoing improvement. Selected work by Bogdan Vučković."
+canonical: "https://bogdanvuckovic.com/"
+source: "https://bogdanvuckovic.com/"
+---
+
+# The work behind the website.
+
+Marketing priorities need someone to carry them through. I take responsibility for the website work: shaping the brief, coordinating delivery and keeping the site working after launch.
+
+[Perspective ↗](https://bogdanvuckovic.com/#approach) [View work ↗](https://bogdanvuckovic.com/#work)
+
+“and a star to steer her by” John Masefield · Sea-Fever
+
+[Continue ↓](https://bogdanvuckovic.com/#approach)
+
+01 / Perspective
+
+## From marketing priorities to a working website.
+
+I work with marketing leaders to decide what a visitor needs to understand and which decision the site should help them make. That becomes a practical brief for the people writing, designing and building it.
+
+I carry that brief through implementation: the pages, the publishing structure, the forms and the measurement. I work across the team to resolve what is missing, check the release and keep the site moving as campaigns and priorities change.
+
+[Explore Atlas](https://bogdanvuckovic.com/atlas/)
+
+02 / Selected client work
+
+## What that means in practice.
+
+Website ownership, audience experiments, discovery and hybrid publishing. Four examples of the work I take on within client and agency teams.
+
+Enterprise browser
+
+01
+
+### Taking responsibility for the website between launches
+
+Within an agency team, I own ongoing Webflow delivery for an enterprise browser business: launches and campaign pages, reusable content systems, HubSpot forms, measurement and consent. I work across marketing, design, operations and security to carry changes through to production and keep the site working afterwards.
+
+The website workspace grew out of that responsibility. I built it as a workspace for publishing, integrations, indexing and the checks after launch, connecting Webflow content with traffic, search, behaviour and hiring systems. It is the most substantial example of how I turn recurring website work into a system the team can use.
+
+I also built a separate account-based marketing prototype. It lets you follow two visits from a fictional company and decide whether sales should get in touch.
+
+**Scope and evidence** Ongoing website delivery and workspace implementation within a wider team. The detailed case distinguishes implemented integrations from prototype work. The ABM example has yet to run as a client pilot.
+
+Explore the workspace and the ABM prototype
+
+[Read the workspace case →](https://bogdanvuckovic.com/work/website-workspace.html) [Try the two-visit ABM demo →](https://bogdanvuckovic.com/atlas/#idea/abm-return?map=abm)
+
+Contract management SaaS
+
+02
+
+### Learning how different audiences respond
+
+I took three website rebrands through to launch while keeping analytics, SEO and experimentation part of the ongoing work. I built regional demand-generation pages, ran A/B tests and personalisation with Mutiny and VWO, and used Plausible for website analytics.
+
+The recurring question was how different audiences responded: which message helped them understand the offer, which page supported their next decision, and what we should test next. My role covered the implementation, measurement and website work through each launch.
+
+**Scope and evidence** Three production rebrands, regional pages, analytics, SEO and experimentation. The example describes delivery responsibilities and the question behind the tests, without claiming a verified conversion lift for an individual experiment.
+
+Tax software
+
+03
+
+### Testing how buyers find the product
+
+I test focused landing pages, programmatic pages built around recurring tax questions, and different approaches to answer engine optimisation (AEO). Each gives us a way to explore how a buyer discovers the product and understands where it fits.
+
+The work spans the message on a landing page, the structure of a page family, and the direct answers, FAQs and structured data that make the content easier to interpret. I turn those approaches into working pages that we can inspect, compare and refine.
+
+**Scope and evidence** The author’s account identifies experimentation across landing pages, programmatic content and AEO as the focus. Project records document page templates, direct-answer content and structured data. No conversion, ranking or AI-citation lift is claimed.
+
+Related AEO research in the Atlas
+
+[How an AI answer can misread a website →](https://bogdanvuckovic.com/atlas/#idea/aeo)
+
+Furnished rentals · hybrid platform
+
+04
+
+### Sanity + Webflow, working as one website
+
+I work on the marketing and content layer of a hybrid Sanity + Webflow platform, alongside the application team. Vercel document rewrites serve selected Webflow pages through the main site’s URLs, alongside the React and Sanity experience.
+
+The content work spans hundreds of CMS records and two languages. I build and check the templates, Sanity-backed apartment components, city and neighbourhood relationships, links and images that keep those pages coherent. Migration audits and release checks carry that work across the platform boundary.
+
+**Scope and evidence** Shared platform architecture; my contribution covers Webflow implementation, content and CMS work, Sanity-backed components and verification. Document rewrite describes how pages are served under the main domain.
+
+The architecture and the work at its boundaries
+
+[Read the hybrid publishing case →](https://bogdanvuckovic.com/work/hybrid-publishing.html)
+
+03 / What I take responsibility for
+
+## The brief, the release and what follows.
+
+### A brief people can act on.
+
+I help clarify the audience, the decision and the scope. The team can see what needs to change, who needs to contribute and how we will judge the work.
+
+### A release that has been checked.
+
+I build in Webflow, connect the CMS, forms and measurement, and check the complete journey before release. I bring unresolved content and specialist decisions back to their owners.
+
+### A site the team can keep using.
+
+I maintain templates and integrations, document the work and implement experiments. The next campaign starts with a working system and the context from the last one.
+
+04 / Notes on direction
+
+## Questions worth keeping open.
+
+[All notes ↗](https://bogdanvuckovic.com/notes/)
+
+[01 ### The quartermaster’s place Clear decisions, a capable crew, and the organisation that lets people do their best work. Read the essay ↗](https://bogdanvuckovic.com/notes/quartermaster.html) [02 ### When does the brand sell? When does the website? The relationship between being remembered, being considered, and helping a buyer decide. Read the essay ↗](https://bogdanvuckovic.com/notes/brand-and-website.html) [03 ### What should your website actually do? A practical guide to the decisions that belong before the brief. Read the guide ↗](https://bogdanvuckovic.com/notes/website-purpose.html) [04 ### When persuasion becomes noise A closer look at restraint, trust, and the boundary between persuasion and pressure. Read the essay ↗](https://bogdanvuckovic.com/notes/sell-by-camouflage.html)
+
+05 / An independent project
+
+## D.I.C.E.
+
+Chance opens. The bearing is yours.
+
+An object, a condition, a constraint. Five arbitrary words become one hash, and the hash deals the same cards on every machine. What happens next is judgement.
+
+Seed / Reading / Result
+
+[Explore D.I.C.E. ↗](https://bogdanvuckovic.com/dice.html)
+
+A good place to start
+
+## What does the website need to do next?
+
+A campaign to launch, a site to take over, or a question the numbers cannot yet answer. Tell me what is changing and where the work is getting stuck. That is enough to begin.
+
+[Find me on LinkedIn ↗](https://www.linkedin.com/in/boovuu/)
+
+[Original page](https://bogdanvuckovic.com/)

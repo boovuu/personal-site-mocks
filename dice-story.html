@@ -147,7 +147,7 @@
   </div>
 </header>
 <!-- end shared navigation -->
-<div class="shell story">
+<main class="shell story">
 
 
 <div class="dice-head">
@@ -174,11 +174,11 @@
 
 <div class="console">
   <div class="rowline words">
-    <div><label>Word 1</label><input type="text" id="w1"></div>
-    <div><label>Word 2</label><input type="text" id="w2"></div>
-    <div><label>Word 3</label><input type="text" id="w3"></div>
-    <div><label>Word 4</label><input type="text" id="w4"></div>
-    <div><label>Word 5</label><input type="text" id="w5"></div>
+    <div><label for="w1">Word 1</label><input type="text" id="w1"></div>
+    <div><label for="w2">Word 2</label><input type="text" id="w2"></div>
+    <div><label for="w3">Word 3</label><input type="text" id="w3"></div>
+    <div><label for="w4">Word 4</label><input type="text" id="w4"></div>
+    <div><label for="w5">Word 5</label><input type="text" id="w5"></div>
   </div>
   <div class="rowline actions"><button id="go">Draw</button><span class="tryline">No rerolls: once a word is drawn, its card is final.</span></div>
   <p class="hint">Try: <button class="ghost" id="try">plazma shake known earthquake background</button>, or invent your own five. Diacritics welcome; they are folded before hashing.</p>
@@ -195,7 +195,7 @@
 <a href="https://gist.github.com/boovuu/42303606f20a52a02cd5ff5b69520ffe">RITUAL.md</a>.
 The same draw, decided the same way, forever.</p></footer>
 
-</div>
+</main>
 <script>
 var TABLES = {
   1:["Place we visit","snowy hill","winter garden","quiet forest","village farm","lakeside path","a magical place of your choice"],

@@ -1,0 +1,12 @@
+# Digital Atlas · Bogdan Vučković
+
+## Reading list
+
+- [Digital Atlas](https://bogdanvuckovic.com/atlas/index.md): I follow questions about websites, games and AI wherever they take me. Sail the Digital Atlas, follow my first expedition or start with the wolf.
+- [The story of the New World · Digital Atlas](https://bogdanvuckovic.com/atlas/guided-story.md): How a wolf, a coin and a question about contract software found their way onto one map. Follow my inventures through D.I.C.E., AEO, ABM and AI as Controller.
+- [AEO Thought Trail · Digital Atlas](https://bogdanvuckovic.com/atlas/aeo.md): Follow AI search research from 2023 to 2026, including a field study that traces three Googlebot visits from the first HTML request to the JavaScript pixel.
+- [AI as Controller · Expedition 01 · Digital Atlas](https://bogdanvuckovic.com/atlas/expedition.md): A thousand actions, a sentence, and an experiment with Banana Wars. An inventure by Bogdan Vučković.
+
+## Related
+
+- [Full site index](https://bogdanvuckovic.com/llms.txt): Other sections and author information.

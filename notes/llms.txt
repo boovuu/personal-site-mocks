@@ -1,0 +1,13 @@
+# Essays and guides · Bogdan Vučković
+
+## Reading list
+
+- [Essays & guides · Digital Atlas](https://bogdanvuckovic.com/notes/index.md): Three essays and a guide on websites, the buyers who use them, and the teams that run them. Each piece links its sources and says what they cannot prove.
+- [When does the brand sell? When does the website?](https://bogdanvuckovic.com/notes/brand-and-website.md): The distinction is useful when it changes a decision: what to invest in, what to ask the website to do, and what evidence would tell us it is working.
+- [The quartermaster’s place](https://bogdanvuckovic.com/notes/quartermaster.md): How pirate crews divided authority, as Leeson describes it, and what that suggests about decision rights, delegated judgement, and accountability in marketing work.
+- [Sell by camouflaging intent](https://bogdanvuckovic.com/notes/when-persuasion-becomes-noise.md): Why a website may sell better when it announces less: the professional sources, the six rules the copy obeys, and the fair-chase boundary.
+- [What the F do you want your website to do?](https://bogdanvuckovic.com/notes/website-purpose.md): Eight decisions to settle before anyone writes a website brief, and a one-page brief to record them.
+
+## Related
+
+- [Full site index](https://bogdanvuckovic.com/llms.txt): Other sections and author information.

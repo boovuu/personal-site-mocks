@@ -1,0 +1,10 @@
+# Website case studies · Bogdan Vučković
+
+## Reading list
+
+- [A workspace for the website team](https://bogdanvuckovic.com/work/website-workspace.md): A workspace I built to connect content, search visibility and page performance, with a clear next step for the website team.
+- [One website, two publishing systems](https://bogdanvuckovic.com/work/hybrid-publishing.md): Marketing and content work across a hybrid Sanity + Webflow platform, joined through Vercel document rewrites.
+
+## Related
+
+- [Full site index](https://bogdanvuckovic.com/llms.txt): Other sections and author information.

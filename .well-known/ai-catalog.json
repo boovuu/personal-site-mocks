@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Bogdan Vučković",
+    "identifier": "https://bogdanvuckovic.com/",
+    "documentationUrl": "https://bogdanvuckovic.com/llms.md"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio",
+      "displayName": "Portfolio and essays",
+      "type": "text/plain",
+      "url": "https://bogdanvuckovic.com/llms.txt",
+      "description": "Find public cases, writing and experiments by topic."
+    },
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:webmcp",
+      "displayName": "Find relevant work",
+      "type": "text/html",
+      "url": "https://bogdanvuckovic.com/",
+      "description": "Use find_relevant_work in a browser with WebMCP to match a capability to public evidence."
+    },
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:pages",
+      "displayName": "Published page descriptions",
+      "type": "application/x-ndjson",
+      "url": "https://bogdanvuckovic.com/pages.jsonl",
+      "description": "Read one schema.org WebPage per line with links to the original page and its Markdown copy."
+    },
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-research",
+      "displayName": "Portfolio Research",
+      "type": "text/markdown",
+      "url": "https://bogdanvuckovic.com/.well-known/agent-skills/portfolio-research/SKILL.md",
+      "description": "Find a documented example of Bogdan Vučković’s Webflow, CMS, analytics or marketing work and cite its scope accurately."
+    },
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:website-brief",
+      "displayName": "Website Brief",
+      "type": "text/markdown",
+      "url": "https://bogdanvuckovic.com/.well-known/agent-skills/website-brief/SKILL.md",
+      "description": "Turn a marketing request into a one-page website brief using Bogdan Vučković’s published planning guide."
+    }
+  ]
+}
