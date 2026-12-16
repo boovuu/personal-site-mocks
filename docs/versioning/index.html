@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Versioning and deprecation policy · Versioning and deprecation policy</title>
+<meta name="description" content="The portfolio API uses v1. No operation has a scheduled retirement date.">
+<link rel="canonical" href="https://bogdanvuckovic.com/docs/versioning/">
+<link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/docs/versioning/index.md">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
+<meta property="og:title" content="Versioning and deprecation policy">
+<meta property="og:description" content="The portfolio API uses v1. No operation has a scheduled retirement date.">
+<meta property="og:url" content="https://bogdanvuckovic.com/docs/versioning/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/work-case.css">
+<link rel="stylesheet" href="/assets/atlas-foundation.css?v=1">
+<link rel="stylesheet" href="/assets/notes-essay.css?v=5">
+<link rel="stylesheet" href="/assets/site-header.css?v=2">
+<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}</style>
+<script defer src="/assets/site-header.js"></script>
+<script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "@id": "https://bogdanvuckovic.com/docs/versioning/",
+ "url": "https://bogdanvuckovic.com/docs/versioning/",
+ "name": "Versioning and deprecation policy",
+ "description": "The portfolio API uses v1. No operation has a scheduled retirement date.",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@id": "https://bogdanvuckovic.com/#website"
+ },
+ "author": {
+  "@type": "Person",
+  "@id": "https://bogdanvuckovic.com/#person",
+  "name": "Bogdan Vučković",
+  "sameAs": [
+   "https://www.linkedin.com/in/boovuu/",
+   "https://github.com/boovuu"
+  ]
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#title">Skip to the text</a>
+<!-- shared navigation -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-home" href="/" aria-label="Bogdan Vučković, homepage">
+      <span class="site-name">Bogdan Vučković</span>
+      <span class="site-byline">Marketing · direction · systems</span>
+    </a>
+    <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-destinations" hidden>Menu</button>
+    <nav id="site-destinations" aria-label="Main navigation">
+      <a href="/#approach">Perspective</a>
+      <a href="/#work">Work</a>
+      <a href="/atlas/">Digital Atlas</a>
+      <a href="/dice.html">D.I.C.E.</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<!-- end shared navigation -->
+<main class="essay-shell">
+<header class="essay-hero essay-hero-text"><div>
+<p class="essay-kicker">Versioning and deprecation policy</p>
+<h1 id="title" tabindex="-1">Versioning and deprecation policy</h1>
+<p class="essay-lede">The portfolio API uses v1. No operation has a scheduled retirement date.</p>
+</div></header>
+<div class="essay-layout">
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#version">Choose a version</a></li><li><a href="#deprecation">Check for deprecation</a></li><li><a href="#migrate">Test a migration</a></li></ol></nav>
+<div class="essay-reading">
+<section id="version"><h2>Choose a version</h2>
+<p>Use <code>/api/v1</code> for the public collection and <code>/sandbox/api/v1</code> for the two examples. Keep the version in your requests. The <a href="/openapi.json">OpenAPI description</a> lists both servers.</p>
+<p>New pages, optional fields and additional operations can appear in v1. Ignore unfamiliar fields and read the collection again when starting a new search. A change that removes a field or changes its meaning belongs in a new major version.</p>
+</section>
+<section id="deprecation"><h2>Check for deprecation</h2>
+<p>When a replacement is available and a change is planned, check this page for the affected operation and migration steps. A <code>Deprecation</code> header on the operation gives its deprecation date. A <code>Sunset</code> header gives the planned removal date once one is set.</p>
+<p>There is no fixed notice period. Move to the replacement before the sunset date. An ordinary update to the text of an essay does not change the API version.</p>
+</section>
+<section id="migrate"><h2>Test a migration</h2>
+<p>Use the <a href="/sandbox/">sandbox</a> to compare a search, a page read and a missing page response before switching versions. Check the returned IDs, canonical URLs and the way the client handles JSON errors. Return to the <a href="/docs/">API guide</a> for the current examples.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="essay-footer essay-shell"><p>© Bogdan Vučković</p><a href="/">Home</a><a href="/about/">About</a></footer>
+</body>
+</html>

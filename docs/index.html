@@ -73,7 +73,7 @@
 <p class="essay-lede">Search my published case studies and essays, then open the original page to check the evidence.</p>
 </div></header>
 <div class="essay-layout">
-<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Connect to the MCP server</a></li><li><a href="#part-1">Search, then check the source</a></li><li><a href="#part-2">Test in the sandbox</a></li></ol></nav>
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Connect to the MCP server</a></li><li><a href="#part-1">Search, then check the source</a></li><li><a href="#part-2">Test in the sandbox</a></li><li><a href="#http">Search over HTTP</a></li><li><a href="#versioning">Errors and versioning</a></li></ol></nav>
 <div class="essay-reading">
 <section id="part-0"><h2>Connect to the MCP server</h2>
 <p>Use <code>https://bogdanvuckovic.com/mcp</code> as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.</p>
@@ -86,6 +86,15 @@
 </section>
 <section id="part-2"><h2>Test in the sandbox</h2>
 <p>Connect to <code>https://bogdanvuckovic.com/sandbox/mcp</code> to test an integration against two fixed case studies. The <a href="/sandbox/">sandbox guide</a> includes a sample search, an expected result and a way to check error handling.</p>
+</section>
+<section id="http"><h2>Search over HTTP</h2>
+<p>Open <a href="/api/v1/search?query=hybrid%20publishing&amp;limit=1">a search for hybrid publishing</a>. The first result has the ID <code>work-hybrid-publishing</code>. Use that ID to <a href="/api/v1/pages/work-hybrid-publishing">read the full case</a> in JSON. The <code>text</code> field contains Markdown and <code>url</code> points to the original page.</p>
+<p>Start at <a href="/api/v1/pages">the page list</a> to browse all sources. Use <code>limit</code> to choose between 1 and 20 items. To continue, send the same request with <code>cursor</code> set to the previous <code>next_cursor</code>. Stop when it is null.</p>
+<p>See the <a href="/openapi.json">OpenAPI specification</a> for all three operations or use the <a href="/cli/">portfolio CLI and JavaScript client</a> to try them in a terminal.</p>
+</section>
+<section id="versioning"><h2>Errors and versioning</h2>
+<p>If a request fails, read <code>code</code> and <code>hint</code> in the JSON response. For a 429 response, wait the number of seconds in <code>Retry-After</code>. The limit is 600 reads a minute per running instance, shared by callers.</p>
+<p>The current API is v1. Read the <a href="/docs/versioning/">versioning and deprecation policy</a> before building an integration.</p>
 </section>
 </div>
 </div>

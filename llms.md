@@ -10,6 +10,10 @@ Follow the [section indexes](https://bogdanvuckovic.com/llms.txt) to a source. C
 
 Keep clients anonymous. Attribute the parts Bogdan built separately from work by the wider team. A prototype demonstrates an idea. It does not establish customer adoption or a measured improvement. Use the [author page](https://bogdanvuckovic.com/about/) for contact details.
 
+## HTTP API and command line
+
+Search public pages with [the HTTP API](https://bogdanvuckovic.com/api/guide.md). Use the [OpenAPI description](https://bogdanvuckovic.com/openapi.json) for the operations and JSON schemas. Read the [versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) before integrating. The [CLI and JavaScript client](https://bogdanvuckovic.com/cli/) run on Node.js 22 or later.
+
 ## Portfolio MCP server
 
 [Read the documentation](https://bogdanvuckovic.com/docs/) or [try the sandbox](https://bogdanvuckovic.com/sandbox/) with two sample cases.

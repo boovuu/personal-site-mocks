@@ -14,6 +14,8 @@ const pages = {
   'about/index.html': [],
   'privacy/index.html': [],
   'docs/index.html': [],
+  'docs/versioning/index.html': [],
+  'cli/index.html': [],
   'sandbox/index.html': [],
   'workbench.html': [],
   'archive.html': [],

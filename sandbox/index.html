@@ -73,7 +73,7 @@
 <p class="essay-lede">Try a read-only search against two fixed examples before connecting your client to the full portfolio.</p>
 </div></header>
 <div class="essay-layout">
-<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Use the test endpoint</a></li><li><a href="#part-1">Check a result</a></li><li><a href="#part-2">Read the full collection</a></li></ol></nav>
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#part-0">Use the test endpoint</a></li><li><a href="#part-1">Check a result</a></li><li><a href="#part-2">Read the full collection</a></li><li><a href="#http">Try the HTTP sandbox</a></li></ol></nav>
 <div class="essay-reading">
 <section id="part-0"><h2>Use the test endpoint</h2>
 <p>Set the Streamable HTTP server URL in your MCP client to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. You can connect without an account or an API key. This test environment uses a snapshot of the workspace and hybrid publishing cases. There are no live integrations or write operations.</p>
@@ -84,6 +84,10 @@
 </section>
 <section id="part-2"><h2>Read the full collection</h2>
 <p>Switch to the <a href="/docs/">public portfolio MCP server</a> to include the Digital Atlas and the essays in your search.</p>
+</section>
+<section id="http"><h2>Try the HTTP sandbox</h2>
+<p>Open the <a href="/sandbox/api/v1/pages">sandbox page list</a>. You should see two items. Run <a href="/sandbox/api/v1/search?query=hybrid%20publishing&amp;limit=1">the same search over HTTP</a> and compare the first result with the MCP result above.</p>
+<p>To test a missing page, request <code>/sandbox/api/v1/pages/home</code>. The sandbox returns 404 and the error code <code>page_not_found</code>. To switch to the full collection, remove <code>/sandbox</code> from the path.</p>
 </section>
 </div>
 </div>

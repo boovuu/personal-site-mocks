@@ -103,6 +103,8 @@ def build():
     entry('pages','Published page descriptions','application/x-ndjson','pages.jsonl','Read one schema.org WebPage per line with links to the original page and its Markdown copy.')
     entry('instructions','Portfolio research instructions','text/markdown','agents.md','When to use the work directory, MCP search and the Digital Atlas, with citation guidance.')
     entry('portfolio-docs:mcp','Portfolio documentation search','application/mcp-server-card+json','mcp/server-card','Search and read published portfolio pages using the read-only MCP server.')
+    entry('portfolio-api','Portfolio API','application/vnd.oai.openapi+json','openapi.json','List, search and read public pages using the OpenAPI description.')
+    entry('portfolio-cli','Portfolio CLI and JavaScript client','text/html','cli/','Download and run the read-only client in Node.js.')
     skills=[]
     for name in SKILLS:
         path=f'.well-known/agent-skills/{name}/SKILL.md'

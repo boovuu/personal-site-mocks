@@ -10,7 +10,10 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 
 - [Agent instructions](https://bogdanvuckovic.com/agents.md): When to use each source and how to cite it.
 
-## MCP server
+## Portfolio API and MCP server
+
+- [Portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) runs on Node.js 22 or later.
+- [Versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) covers changes to the HTTP interface.
 
 - [MCP server and portfolio API documentation](https://bogdanvuckovic.com/docs/): Client setup, arguments and response fields.
 - [Sandbox](https://bogdanvuckovic.com/sandbox/): Test the same tools against two fixed cases at https://bogdanvuckovic.com/sandbox/mcp.

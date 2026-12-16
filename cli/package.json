@@ -1,0 +1,19 @@
+{
+  "name": "bogdanvuckovic-cli",
+  "version": "1.0.0",
+  "description": "Search and read Bogdan Vučković’s public case studies and essays from Node.js or a terminal.",
+  "type": "module",
+  "exports": "./portfolio.mjs",
+  "bin": { "bv-portfolio": "./portfolio.mjs" },
+  "files": ["portfolio.mjs"],
+  "engines": { "node": ">=22" },
+  "homepage": "https://bogdanvuckovic.com/cli/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boovuu/personal-site-mocks.git",
+    "directory": "cli"
+  },
+  "author": "Bogdan Vučković",
+  "license": "UNLICENSED",
+  "private": true
+}
