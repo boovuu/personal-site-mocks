@@ -22,11 +22,12 @@
 <style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}</style>
 <script defer src="/assets/site-header.js"></script>
 <script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://bogdanvuckovic.com/openapi.json">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "WebPage",
- "@id": "https://bogdanvuckovic.com/docs/",
+ "@type": "TechArticle",
+ "@id": "https://bogdanvuckovic.com/docs/#guide",
  "url": "https://bogdanvuckovic.com/docs/",
  "name": "Bogdan Vučković’s portfolio API",
  "description": "Search my published case studies and essays, then open the original page to check the evidence.",
@@ -42,7 +43,41 @@
    "https://www.linkedin.com/in/boovuu/",
    "https://github.com/boovuu"
   ]
- }
+ },
+ "headline": "Bogdan Vučković’s portfolio API",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://bogdanvuckovic.com/docs/"
+ },
+ "about": [
+  {
+   "@type": "WebAPI",
+   "@id": "https://bogdanvuckovic.com/api/v1#api",
+   "name": "Bogdan Vučković portfolio API",
+   "url": "https://bogdanvuckovic.com/api/v1",
+   "documentation": "https://bogdanvuckovic.com/docs/",
+   "provider": {
+    "@id": "https://bogdanvuckovic.com/#person"
+   }
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://bogdanvuckovic.com/cli/#source",
+   "name": "Bogdan Vučković’s portfolio CLI",
+   "url": "https://bogdanvuckovic.com/cli/",
+   "programmingLanguage": "JavaScript",
+   "runtimePlatform": "Node.js 22 or later",
+   "codeRepository": "https://github.com/boovuu/personal-site-mocks/tree/main/cli",
+   "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://bogdanvuckovic.com/api/portfolio.mjs",
+    "encodingFormat": "text/plain"
+   },
+   "author": {
+    "@id": "https://bogdanvuckovic.com/#person"
+   }
+  }
+ ]
 }
 </script>
 </head>
