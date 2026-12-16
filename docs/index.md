@@ -15,7 +15,7 @@ Search my published case studies and essays, then open the original page to chec
 
 Use `https://bogdanvuckovic.com/mcp` as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.
 
-Start with the [server card](https://bogdanvuckovic.com/mcp/server-card) for connection details. If your reader works with ordinary links, use the [site index](https://bogdanvuckovic.com/llms.txt) or [page feed](https://bogdanvuckovic.com/pages.jsonl) instead. Each page in the feed links to its HTML and Markdown versions.
+Find `com.bogdanvuckovic/portfolio-docs` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.bogdanvuckovic) or open the [server card](https://bogdanvuckovic.com/mcp/server-card) for connection details. If your reader works with ordinary links, use the [site index](https://bogdanvuckovic.com/llms.txt) or [page feed](https://bogdanvuckovic.com/pages.jsonl) instead. Each page in the feed links to its HTML and Markdown versions.
 
 ## Search, then check the source
 

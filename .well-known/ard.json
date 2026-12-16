@@ -40,6 +40,17 @@
       }
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:instructions",
+      "displayName": "Portfolio research instructions",
+      "type": "text/markdown",
+      "url": "https://bogdanvuckovic.com/agents.md",
+      "description": "When to use the work directory, MCP search and the Digital Atlas, with citation guidance.",
+      "trustManifest": {
+        "identity": "https://bogdanvuckovic.com/",
+        "identityType": "https"
+      }
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-docs:mcp",
       "displayName": "Portfolio documentation search",
       "type": "application/mcp-server-card+json",

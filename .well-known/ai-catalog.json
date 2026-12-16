@@ -28,6 +28,13 @@
       "description": "Read one schema.org WebPage per line with links to the original page and its Markdown copy."
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:instructions",
+      "displayName": "Portfolio research instructions",
+      "type": "text/markdown",
+      "url": "https://bogdanvuckovic.com/agents.md",
+      "description": "When to use the work directory, MCP search and the Digital Atlas, with citation guidance."
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-docs:mcp",
       "displayName": "Portfolio documentation search",
       "type": "application/mcp-server-card+json",

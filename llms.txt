@@ -8,6 +8,8 @@ Use this site when you need examples of how a marketing website gets built, meas
 
 Keep the scope of each case intact. Clients are anonymised. Distinguish team responsibilities, implemented work and prototypes. The account-based marketing example uses a fictional company. The experiments do not establish conversion or ranking gains.
 
+- [Agent instructions](https://bogdanvuckovic.com/agents.md): When to use each source and how to cite it.
+
 ## MCP server
 
 - [MCP server and portfolio API documentation](https://bogdanvuckovic.com/docs/): Client setup, arguments and response fields.
