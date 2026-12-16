@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Bogdan Vučković's read-only portfolio client. Requires Node.js 22 or later.
 import {existsSync,realpathSync} from 'node:fs';
+import {basename} from 'node:path';
 import {pathToFileURL} from 'node:url';
 const api = 'https://bogdanvuckovic.com/api/v1/';
 async function read(path, options={}) {
@@ -28,9 +29,18 @@ export function getPage(id) {
 }
 if (process.argv[1] && existsSync(process.argv[1]) && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   const [action,...args] = process.argv.slice(2);
-  const usage = 'Usage\n  node portfolio.mjs list [cursor]\n  node portfolio.mjs search "hybrid publishing" [cursor]\n  node portfolio.mjs get work-hybrid-publishing';
+  const command = basename(process.argv[1])==='bv-portfolio' ? 'bv-portfolio' : 'node portfolio.mjs';
+  const usage = [
+    'Read Bogdan Vučković’s public portfolio',
+    '  '+command+' list [cursor]',
+    '  '+command+' search "hybrid publishing" [cursor]',
+    '  '+command+' get work-hybrid-publishing',
+    'List and search return JSON. Get prints Markdown. Use --version for the client version.',
+    'More information at https://bogdanvuckovic.com/cli/'
+  ].join('\n');
   try {
     if (!action || ['-h','--help'].includes(action)) console.log(usage);
+    else if (['--version','-v'].includes(action) && !args.length) console.log('1.0.0');
     else if (action==='list' && args.length<=1) console.log(JSON.stringify(await listPages({cursor:args[0]}),null,2));
     else if (action==='search' && args.length>=1 && args.length<=2) console.log(JSON.stringify(await searchPages(args[0],{cursor:args[1]}),null,2));
     else if (action==='get' && args.length===1) console.log((await getPage(args[0])).text);

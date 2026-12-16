@@ -1,21 +1,38 @@
-# Bogdan Vučković’s portfolio CLI and JavaScript client
+# Bogdan Vučković’s portfolio CLI and JavaScript SDK
 
-Search public case studies and essays and read the full Markdown on Node.js 22 or later. The client uses built-in modules and makes read-only requests to bogdanvuckovic.com. No account or API key is required. Keep confidential details out of search terms.
+Search public case studies and essays, then read a page in Markdown. The client runs on Node.js 22 or later, uses no third-party dependencies and makes read-only requests to bogdanvuckovic.com. No account or API key is required. Keep private details out of queries.
 
-## Run the client
+## Run a search
 
-Read [the source](https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs) and save [portfolio.mjs](https://bogdanvuckovic.com/api/portfolio.mjs).
+Use the versioned download from the portfolio. Run this in a terminal to try it without a global installation.
 
-    node portfolio.mjs list
-    node portfolio.mjs search "hybrid publishing"
-    node portfolio.mjs get work-hybrid-publishing
+    npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"
 
-List and search print JSON. If next_cursor is present, pass its value as the last argument to the same command. The get command prints Markdown.
+To install the client in a project and read the first match, run these commands from the project directory.
 
-## Import the functions
+    npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz
+    npx bv-portfolio list
+    npx bv-portfolio search "hybrid publishing"
+    npx bv-portfolio get work-hybrid-publishing
 
-    import { listPages, searchPages, getPage } from './portfolio.mjs'
-    const { items } = await searchPages('hybrid publishing', { limit: 1 })
-    if (items.length) console.log((await getPage(items[0].id)).url)
+List and search print JSON. To continue, pass the value of next_cursor as the last argument to the same command. Stop when next_cursor is null. The get command prints the full Markdown. Errors go to standard error and set a nonzero exit status.
 
-See [the API guide](https://bogdanvuckovic.com/docs/) for the HTTP and MCP interfaces and [the OpenAPI document](https://bogdanvuckovic.com/openapi.json) for field definitions. Cite the canonical page URL when quoting a source.
+## Use the SDK
+
+The package includes TypeScript declarations. Import its functions in an ES module.
+
+    import { listPages, searchPages, getPage } from 'bogdanvuckovic-cli'
+
+    const results = await searchPages('hybrid publishing', { limit: 1 })
+    if (results.items.length) {
+      const page = await getPage(results.items[0].id)
+      console.log(page.title, page.url)
+    }
+
+    const first = await listPages({ limit: 5 })
+    if (first.next_cursor) {
+      const next = await listPages({ limit: 5, cursor: first.next_cursor })
+      console.log(next.items)
+    }
+
+The [CLI guide](https://bogdanvuckovic.com/cli/) also offers a [single-file download](https://bogdanvuckovic.com/api/portfolio.mjs). See the [API documentation](https://bogdanvuckovic.com/docs/) for HTTP and MCP examples or [test the API](https://bogdanvuckovic.com/sandbox/) with two case studies. Cite each page’s canonical URL.

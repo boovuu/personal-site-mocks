@@ -104,7 +104,8 @@ def build():
     entry('instructions','Portfolio research instructions','text/markdown','agents.md','When to use the work directory, MCP search and the Digital Atlas, with citation guidance.')
     entry('portfolio-docs:mcp','Portfolio documentation search','application/mcp-server-card+json','mcp/server-card','Search and read published portfolio pages using the read-only MCP server.')
     entry('portfolio-api','Portfolio API','application/vnd.oai.openapi+json','openapi.json','List, search and read public pages using the OpenAPI description.')
-    entry('portfolio-cli','Portfolio CLI and JavaScript client','text/html','cli/','Download and run the read-only client in Node.js.')
+    entry('portfolio-guides','API and MCP documentation','text/html','docs/','Try the HTTP sandbox or connect to the MCP server without credentials.')
+    entry('portfolio-cli','Portfolio CLI and JavaScript SDK','text/html','cli/','Run the CLI or install the Node.js client with TypeScript declarations.')
     skills=[]
     for name in SKILLS:
         path=f'.well-known/agent-skills/{name}/SKILL.md'

@@ -1,6 +1,6 @@
 ---
-title: "Bogdan Vučković’s portfolio CLI · Node.js client"
-description: "Search case studies and essays in your terminal, then read the full text in Markdown."
+title: "Bogdan Vučković’s portfolio CLI and JavaScript SDK"
+description: "Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original."
 canonical: "https://bogdanvuckovic.com/cli/"
 source: "https://bogdanvuckovic.com/cli/"
 ---
@@ -9,11 +9,17 @@ Node.js client
 
 # Bogdan Vučković’s portfolio CLI
 
-Search case studies and essays in your terminal, then read the full text in Markdown.
+Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.
 
 ## Get the client
 
-Use Node.js 22 or later. [Download portfolio.mjs](https://bogdanvuckovic.com/api/portfolio.mjs) and check the [source on GitHub](https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs). The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.
+Use Node.js 22 or later. To try the CLI without a global install, run this command in your terminal. It downloads version 1.0.0 directly from this site.
+
+`npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"`
+
+You can also download the [CLI and SDK archive](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) and check its [SHA-256 checksum](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256).
+
+For a single file, [download portfolio.mjs](https://bogdanvuckovic.com/api/portfolio.mjs) and check the [source on GitHub](https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs). The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.
 
 Open a terminal in the folder where you saved the file. Run `node portfolio.mjs --help` to see the available commands.
 
@@ -29,7 +35,13 @@ Run `node portfolio.mjs get work-hybrid-publishing` to print the complete case. 
 
 ## Use JavaScript
 
-From another Node.js module in the same directory, use `import { searchPages, listPages, getPage } from "./portfolio.mjs"`. Each function returns a promise. Pass a topic to `searchPages` or a page ID to `getPage`.
+To install the JavaScript SDK with its TypeScript declarations, run this command inside your project.
+
+`npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz`
+
+In an ES module, use `import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"`. You can also run `npx bv-portfolio list` from the project directory.
+
+If you saved the single file, put your module in the same folder and use `import { searchPages, listPages, getPage } from "./portfolio.mjs"`. Each function returns a promise. Pass a topic to `searchPages` or a page ID to `getPage`.
 
 See the [code examples](https://bogdanvuckovic.com/api/guide.md) or open the [portfolio API and MCP guide](https://bogdanvuckovic.com/docs/) for other ways to search.
 

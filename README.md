@@ -1,4 +1,8 @@
-# Personal site
+# Bogdan Vučković’s portfolio
+
+The [public website](https://bogdanvuckovic.com/) collects my work and essays. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to search them over HTTP or connect to my read-only [MCP server](https://bogdanvuckovic.com/docs/#part-0). Try the [two-case sandbox](https://bogdanvuckovic.com/sandbox/) without credentials. For terminal access, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) and [source](cli/).
+
+## Site files
 
 - `index.html`: the current homepage, a self-contained editorial page using Petar’s bitmap design. Its copy lives in this file.
 - `work/website-workspace.html`: the detailed website workspace case (`work/wos.html` redirects here), linked from the broader enterprise website example.

@@ -3,10 +3,22 @@
   "version": "1.0.0",
   "description": "Search and read Bogdan Vučković’s public case studies and essays from Node.js or a terminal.",
   "type": "module",
-  "exports": "./portfolio.mjs",
-  "bin": { "bv-portfolio": "./portfolio.mjs" },
-  "files": ["portfolio.mjs"],
-  "engines": { "node": ">=22" },
+  "exports": {
+    ".": {
+      "types": "./portfolio.d.mts",
+      "default": "./portfolio.mjs"
+    }
+  },
+  "bin": {
+    "bv-portfolio": "./portfolio.mjs"
+  },
+  "files": [
+    "portfolio.mjs",
+    "portfolio.d.mts"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
   "homepage": "https://bogdanvuckovic.com/cli/",
   "repository": {
     "type": "git",
@@ -15,5 +27,18 @@
   },
   "author": "Bogdan Vučković",
   "license": "UNLICENSED",
-  "private": true
+  "keywords": [
+    "bogdanvuckovic",
+    "portfolio",
+    "cli",
+    "sdk",
+    "markdown",
+    "webflow"
+  ],
+  "main": "./portfolio.mjs",
+  "types": "./portfolio.d.mts",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
 }

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bogdan Vučković’s portfolio CLI · Node.js client</title>
-<meta name="description" content="Search case studies and essays in your terminal, then read the full text in Markdown.">
+<title>Bogdan Vučković’s portfolio CLI and JavaScript SDK</title>
+<meta name="description" content="Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.">
 <link rel="canonical" href="https://bogdanvuckovic.com/cli/">
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/cli/index.md">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
 <meta property="og:title" content="Bogdan Vučković’s portfolio CLI">
-<meta property="og:description" content="Search case studies and essays in your terminal, then read the full text in Markdown.">
+<meta property="og:description" content="Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.">
 <meta property="og:url" content="https://bogdanvuckovic.com/cli/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
@@ -30,7 +30,7 @@
  "@id": "https://bogdanvuckovic.com/cli/#guide",
  "url": "https://bogdanvuckovic.com/cli/",
  "name": "Bogdan Vučković’s portfolio CLI",
- "description": "Search case studies and essays in your terminal, then read the full text in Markdown.",
+ "description": "Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.",
  "inLanguage": "en",
  "isPartOf": {
   "@id": "https://bogdanvuckovic.com/#website"
@@ -95,13 +95,16 @@
 <header class="essay-hero essay-hero-text"><div>
 <p class="essay-kicker">Node.js client</p>
 <h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio CLI</h1>
-<p class="essay-lede">Search case studies and essays in your terminal, then read the full text in Markdown.</p>
+<p class="essay-lede">Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.</p>
 </div></header>
 <div class="essay-layout">
 <nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#download">Get the client</a></li><li><a href="#search">Search the portfolio</a></li><li><a href="#read">Read a case</a></li><li><a href="#javascript">Use JavaScript</a></li></ol></nav>
 <div class="essay-reading">
 <section id="download"><h2>Get the client</h2>
-<p>Use Node.js 22 or later. <a href="/api/portfolio.mjs" download="portfolio.mjs">Download portfolio.mjs</a> and check the <a href="https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs">source on GitHub</a>. The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.</p>
+<p>Use Node.js 22 or later. To try the CLI without a global install, run this command in your terminal. It downloads version 1.0.0 directly from this site.</p>
+<p><code>npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"</code></p>
+<p>You can also download the <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz">CLI and SDK archive</a> and check its <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256">SHA-256 checksum</a>.</p>
+<p>For a single file, <a href="/api/portfolio.mjs" download="portfolio.mjs">download portfolio.mjs</a> and check the <a href="https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs">source on GitHub</a>. The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.</p>
 <p>Open a terminal in the folder where you saved the file. Run <code>node portfolio.mjs --help</code> to see the available commands.</p>
 </section>
 <section id="search"><h2>Search the portfolio</h2>
@@ -112,7 +115,10 @@
 <p>Run <code>node portfolio.mjs get work-hybrid-publishing</code> to print the complete case. Use the original <a href="/work/hybrid-publishing.html">case study URL</a> if you cite it.</p>
 </section>
 <section id="javascript"><h2>Use JavaScript</h2>
-<p>From another Node.js module in the same directory, use <code>import { searchPages, listPages, getPage } from "./portfolio.mjs"</code>. Each function returns a promise. Pass a topic to <code>searchPages</code> or a page ID to <code>getPage</code>.</p>
+<p>To install the JavaScript SDK with its TypeScript declarations, run this command inside your project.</p>
+<p><code>npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz</code></p>
+<p>In an ES module, use <code>import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"</code>. You can also run <code>npx bv-portfolio list</code> from the project directory.</p>
+<p>If you saved the single file, put your module in the same folder and use <code>import { searchPages, listPages, getPage } from "./portfolio.mjs"</code>. Each function returns a promise. Pass a topic to <code>searchPages</code> or a page ID to <code>getPage</code>.</p>
 <p>See the <a href="/api/guide.md">code examples</a> or open the <a href="/docs/">portfolio API and MCP guide</a> for other ways to search.</p>
 </section>
 </div>

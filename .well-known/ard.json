@@ -73,11 +73,22 @@
       }
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-guides",
+      "displayName": "API and MCP documentation",
+      "type": "text/html",
+      "url": "https://bogdanvuckovic.com/docs/",
+      "description": "Try the HTTP sandbox or connect to the MCP server without credentials.",
+      "trustManifest": {
+        "identity": "https://bogdanvuckovic.com/",
+        "identityType": "https"
+      }
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-cli",
-      "displayName": "Portfolio CLI and JavaScript client",
+      "displayName": "Portfolio CLI and JavaScript SDK",
       "type": "text/html",
       "url": "https://bogdanvuckovic.com/cli/",
-      "description": "Download and run the read-only client in Node.js.",
+      "description": "Run the CLI or install the Node.js client with TypeScript declarations.",
       "trustManifest": {
         "identity": "https://bogdanvuckovic.com/",
         "identityType": "https"

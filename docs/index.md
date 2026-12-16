@@ -1,6 +1,6 @@
 ---
-title: "Bogdan Vučković’s portfolio API · Read-only MCP server"
-description: "Search my published case studies and essays, then open the original page to check the evidence."
+title: "Bogdan Vučković’s portfolio API docs and MCP server"
+description: "Search my case studies and essays with the HTTP API, MCP server or Node.js client. Each result links to the original page."
 canonical: "https://bogdanvuckovic.com/docs/"
 source: "https://bogdanvuckovic.com/docs/"
 ---
@@ -9,7 +9,17 @@ Read-only MCP server
 
 # Bogdan Vučković’s portfolio API
 
-Search my published case studies and essays, then open the original page to check the evidence.
+Search my case studies and essays with the HTTP API, MCP server or Node.js client. Each result links to the original page.
+
+## Try the API
+
+Open the [sandbox page list](https://bogdanvuckovic.com/sandbox/api/v1/pages) in your browser. You should see two case studies and `"total": 2`. Both the sandbox and the full portfolio accept read-only requests without a login, token or API key.
+
+To run a search in your terminal, copy this command.
+
+`curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1"`
+
+The first result should have the ID `work-hybrid-publishing`. Remove `/sandbox` from the URL to search all published pages. For a reusable client, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/).
 
 ## Connect to the MCP server
 

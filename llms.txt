@@ -14,7 +14,7 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 
 - [CLI source on GitHub](https://github.com/boovuu/personal-site-mocks/tree/main/cli) contains the JavaScript client, commands and usage examples.
 
-- [Portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) runs on Node.js 22 or later.
+- [Portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) for Node.js 22 or later. The [direct download](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) includes TypeScript declarations.
 - [Versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) covers changes to the HTTP interface.
 
 - [MCP server and portfolio API documentation](https://bogdanvuckovic.com/docs/): Client setup, arguments and response fields.
