@@ -95,7 +95,7 @@ When the base spread is not enough, three more cards come from the remaining und
 
 ## From deal to reading
 
-The console above ends where the craft begins: the engine deals, a reader composes. Here is the method shown once, on a real draw. The seed silver lantern market drift, configuration 01, hash d52281f3378db6bf, entropy 3:
+The console above ends where the craft begins: the engine deals, a reader composes. Here is the method shown once, on a real draw. The seed silver lantern market drift, configuration 01, hash `d52281f3378db6bf`, entropy 3:
 
 Position Class Card
 

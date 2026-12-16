@@ -1,0 +1,28 @@
+---
+title: "Portfolio search sandbox · Test environment"
+description: "Try a read-only search against two fixed examples before connecting your client to the full portfolio."
+canonical: "https://bogdanvuckovic.com/sandbox/"
+source: "https://bogdanvuckovic.com/sandbox/"
+---
+
+Test environment
+
+# Portfolio search sandbox
+
+Try a read-only search against two fixed examples before connecting your client to the full portfolio.
+
+## Use the test endpoint
+
+Set the Streamable HTTP server URL in your MCP client to `https://bogdanvuckovic.com/sandbox/mcp`. You can connect without an account or an API key. This test environment uses a snapshot of the workspace and hybrid publishing cases. There are no live integrations or write operations.
+
+## Check a result
+
+Call `search_docs` with `{"query":"hybrid publishing","limit":1}`. The first result should be [One website, two publishing systems](https://bogdanvuckovic.com/work/hybrid-publishing.html). Send its URL to `get_page` and check that the response mentions Sanity.
+
+Call `resources/list` to confirm the collection has two pages. Try a URL outside the collection with `get_page`. The result should flag an error and tell you how to find a published page.
+
+## Read the full collection
+
+Switch to the [public portfolio MCP server](https://bogdanvuckovic.com/docs/) to include the Digital Atlas and the essays in your search.
+
+[Original page](https://bogdanvuckovic.com/sandbox/)

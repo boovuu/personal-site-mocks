@@ -147,7 +147,7 @@ Preserved evidence and what is still missing
 
 [Read the evidence extract and claim ledger](https://bogdanvuckovic.com/atlas/records/aeo-field-study-2026-11-14.json). It keeps short verbatim passages, the reported event times, source section references and a separate hypothesis list. Infrastructure identifiers and visitor-level data are omitted from this public extract.
 
-The full session account is kept unchanged in my private archive. Its SHA-256 fingerprint is fac5d2bf048616f8c4c2da53f097e6174520881916b74ebf63906097fbf733c4. If the account is ever shared, the fingerprint shows it is the same file. It cannot show that the events in it happened.
+The full session account is kept unchanged in my private archive. Its SHA-256 fingerprint is `fac5d2bf048616f8c4c2da53f097e6174520881916b74ebf63906097fbf733c4`. If the account is ever shared, the fingerprint shows it is the same file. It cannot show that the events in it happened.
 
 The 23 November follow-up draws on a saved request log and DNS verification for the 22 November visit. The 14 November ledger lists what the original account was missing, including the raw request records and the deployed code.
 

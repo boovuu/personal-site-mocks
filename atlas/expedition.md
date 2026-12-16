@@ -55,7 +55,7 @@ The Atlas / Live chart
 
 How the translation works
 
-The map gives a connected agent eight destinations. The agent chooses one and calls atlas_sail. For the hidden price, I’d expect aeo. It can also call atlas_zoom and atlas_sky. The helm lets you make the same move by hand.
+The map gives a connected agent eight destinations. The agent chooses one and calls `atlas_sail`. For the hidden price, I’d expect `aeo`. It can also call `atlas_zoom` and `atlas_sky`. The helm lets you make the same move by hand.
 
 The log pairs the sentence on this page with the move the map received. It can’t see your conversation with the agent.
 
