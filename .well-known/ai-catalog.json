@@ -42,6 +42,20 @@
       "description": "Search and read published portfolio pages using the read-only MCP server."
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-api",
+      "displayName": "Portfolio API",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://bogdanvuckovic.com/openapi.json",
+      "description": "List, search and read public pages using the OpenAPI description."
+    },
+    {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-cli",
+      "displayName": "Portfolio CLI and JavaScript client",
+      "type": "text/html",
+      "url": "https://bogdanvuckovic.com/cli/",
+      "description": "Download and run the read-only client in Node.js."
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-research",
       "displayName": "Portfolio Research",
       "type": "text/markdown",

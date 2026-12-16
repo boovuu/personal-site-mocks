@@ -29,4 +29,18 @@ To browse the whole collection, use `resources/list`. Read one of those URIs wit
 
 Connect to `https://bogdanvuckovic.com/sandbox/mcp` to test an integration against two fixed case studies. The [sandbox guide](https://bogdanvuckovic.com/sandbox/) includes a sample search, an expected result and a way to check error handling.
 
+## Search over HTTP
+
+Open [a search for hybrid publishing](https://bogdanvuckovic.com/api/v1/search?query=hybrid%20publishing&limit=1). The first result has the ID `work-hybrid-publishing`. Use that ID to [read the full case](https://bogdanvuckovic.com/api/v1/pages/work-hybrid-publishing) in JSON. The `text` field contains Markdown and `url` points to the original page.
+
+Start at [the page list](https://bogdanvuckovic.com/api/v1/pages) to browse all sources. Use `limit` to choose between 1 and 20 items. To continue, send the same request with `cursor` set to the previous `next_cursor`. Stop when it is null.
+
+See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal.
+
+## Errors and versioning
+
+If a request fails, read `code` and `hint` in the JSON response. For a 429 response, wait the number of seconds in `Retry-After`. The limit is 600 reads a minute per running instance, shared by callers.
+
+The current API is v1. Read the [versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) before building an integration.
+
 [Original page](https://bogdanvuckovic.com/docs/)
