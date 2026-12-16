@@ -3,3 +3,4 @@ Disallow: /cdn-cgi/l/email-protection
 Allow: /
 
 Sitemap: https://bogdanvuckovic.com/sitemap.xml
+Schemamap: https://bogdanvuckovic.com/schemamap.xml

@@ -11,6 +11,8 @@ const pages = {
   'atlas/index.html': ['/atlas/', 'page'],
   'dice.html': ['/dice.html', 'page'],
   'dice-story.html': ['/dice.html', 'location'],
+  'about/index.html': [],
+  'privacy/index.html': [],
   'workbench.html': [],
   'archive.html': [],
 };
