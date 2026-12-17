@@ -113,7 +113,7 @@ def main():
         title = head.title
         display = title.removesuffix(' · ' + NAME)
         if file == 'index.html':
-            display, subtitle = NAME, 'Website operations & marketing'
+            display, subtitle = title.split(' · ', 1)
         else:
             subtitle = 'Notes' if route.startswith('/notes/') else 'Digital Atlas' if route.startswith('/atlas/') else 'Work' if route.startswith('/work/') else NAME
             display = display.removesuffix(' · ' + subtitle).removesuffix(' · Digital Atlas')
@@ -147,7 +147,8 @@ def main():
             slug = 'home' if file == 'index.html' else file.removesuffix('.html').replace('/', '-')
             image_path = output / (slug + '.png')
             image.save(image_path, optimize=True)
-            alt = f'{display}. Blue compass with a red tip on a white background.'
+            label = title if file == 'index.html' else display
+            alt = f'{label}. Blue compass with a red tip on a white background.'
         image_url = 'https://bogdanvuckovic.com/assets/og/' + image_path.name
         metadata = {
             'og:site_name': NAME,

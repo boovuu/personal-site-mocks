@@ -1,13 +1,13 @@
 ---
-title: "Website Operations & Marketing · Bogdan Vučković"
-description: "I take responsibility for website delivery, from the marketing brief to Webflow implementation, measurement and ongoing improvement. Selected work by Bogdan Vučković."
+title: "Bogdan Vučković · Website Strategy & Operations"
+description: "I work with marketing teams to decide what their website needs to do, build the systems that make it possible, and take responsibility for what happens after launch."
 canonical: "https://bogdanvuckovic.com/"
 source: "https://bogdanvuckovic.com/"
 ---
 
 # The work behind the website.
 
-Marketing priorities need someone to carry them through. I take responsibility for the website work: shaping the brief, coordinating delivery and keeping the site working after launch.
+I work with marketing teams to decide what their website needs to do, build the systems that make it possible, and take responsibility for what happens after launch.
 
 [Perspective ↗](https://bogdanvuckovic.com/#approach) [View work ↗](https://bogdanvuckovic.com/#work)
 

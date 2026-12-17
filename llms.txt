@@ -1,6 +1,6 @@
 # Bogdan Vučković
 
-> Website operations, Webflow implementation and marketing. This is Bogdan Vučković’s public portfolio, with two detailed cases, essays, and the Digital Atlas of independent experiments.
+> Website strategy and operations for marketing teams. This is Bogdan Vučković’s public portfolio, with two detailed cases, essays, and the Digital Atlas of independent experiments.
 
 ## When to use this
 
