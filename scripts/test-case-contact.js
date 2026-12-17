@@ -21,7 +21,8 @@ function target() {
   };
 }
 
-function visit({ pathname = casePath, host = origin, iframe = false, gpc = false, consent = false } = {}) {
+function visit({ pathname = casePath, host = origin, iframe = false, gpc = false, consent = false,
+                 cookie = '', webdriver = false } = {}) {
   const window = { ...target(), location: { origin: host, pathname } };
   window.top = iframe ? {} : window;
   const attrs = new Set();
@@ -38,6 +39,7 @@ function visit({ pathname = casePath, host = origin, iframe = false, gpc = false
   const scripts = [];
   const storage = new Map(consent ? [['atlas.clarity-consent.v1', 'granted']] : []);
   const document = {
+    cookie,
     head: { appendChild: script => scripts.push(script.src) },
     body: { appendChild(panel) { this.panel = panel; } },
     getElementById: id => document.body.panel?.id === id ? document.body.panel : null,
@@ -51,17 +53,50 @@ function visit({ pathname = casePath, host = origin, iframe = false, gpc = false
   };
   function load() {
     vm.runInNewContext(source, {
-      window, document, navigator: { globalPrivacyControl: gpc },
+      window, document, navigator: { globalPrivacyControl: gpc, webdriver },
       localStorage: { getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value) },
     });
   }
   load();
   return {
-    link, linkedin, checkbox, scripts, load,
-    commands: () => Array.from(window.dataLayer).filter(item => item.event !== 'gtm.js').map(item => structuredClone([...item])),
+    window, document, link, linkedin, checkbox, scripts, load,
+    commands: () => Array.from(window.dataLayer ?? []).filter(item => item.event !== 'gtm.js').map(item => structuredClone([...item])),
     clarity: () => Array.from(window.clarity?.q ?? [], args => structuredClone([...args])),
   };
 }
+
+test('dashboard browsers and WebDriver tests never start collection or send either CTA', () => {
+  for (const options of [{cookie: '__Secure-atlas_skip=1'}, {cookie: 'a=4; __Secure-atlas_skip=1; b=5'}, {webdriver: true}]) {
+    for (const pathname of ['/', casePath]) {
+      const page = visit({ ...options, pathname, consent: true });
+      page.link.fire();
+      page.linkedin.fire('auxclick', { button: 1 });
+      assert.equal(page.window['ga-disable-G-WGJ3XD54PL'], true);
+      assert.equal(page.window.dataLayer, undefined);
+      assert.equal(page.window.reb2b, undefined);
+      assert.deepEqual(page.scripts, []);
+      assert.deepEqual(page.clarity(), []);
+      assert.deepEqual(page.commands(), []);
+    }
+  }
+});
+
+test('only the exact opt-out cookie is honored, including when set from another tab', () => {
+  const page = visit({ pathname: '/', consent: true, cookie: 'other__Secure-atlas_skip=1; __Secure-atlas_skip=10' });
+  page.linkedin.fire();
+  assert.deepEqual(page.commands(), [linkedinEvent]);
+  const before = page.clarity();
+  page.document.cookie = '__Secure-atlas_skip=1';
+  page.window.fire('focus');
+  assert.equal(page.window['ga-disable-G-WGJ3XD54PL'], true);
+  page.linkedin.fire();
+  assert.deepEqual(page.commands(), [linkedinEvent]);
+  assert.deepEqual(page.clarity(), before);
+  const second = visit();
+  second.document.cookie = '__Secure-atlas_skip=1';
+  second.link.fire();
+  assert.deepEqual(second.commands(), []);
+});
 
 test('the case footer alone marks the public contact link and loads tracking once', () => {
   const html = readFileSync(join(__dirname, '..', casePath), 'utf8');

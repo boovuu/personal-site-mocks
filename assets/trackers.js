@@ -32,6 +32,28 @@
     extra: []
   };
 
+  // The private analytics dashboard sets a single non-identifying preference.
+  // Skip the container itself so automatic outbound clicks are excluded too.
+  var excluded = navigator.webdriver === true;
+  function checkExclusion() {
+    if (!excluded) {
+      try { excluded = /(?:^|;\s*)__Secure-atlas_skip=1(?:;|$)/.test(document.cookie); }
+      catch (_) { /* Third-party frames can deny cookie access. */ }
+    }
+    if (excluded) {
+      var id = CONFIG.ga4 || CONFIG.gtmDestination;
+      if (id) window["ga-disable-" + id] = true;
+    }
+    return excluded;
+  }
+  if (checkExclusion()) return;
+
+  // The dashboard may be opened in another tab after this one loaded.
+  window.addEventListener("pageshow", checkExclusion);
+  window.addEventListener("focus", checkExclusion);
+  window.addEventListener("click", checkExclusion, true);
+  window.addEventListener("auxclick", checkExclusion, true);
+
   function inject(src) {
     var s = document.createElement("script");
     s.async = true;
@@ -42,7 +64,7 @@
   function onActivation(link, record) {
     function handle(event) {
       var button = event.type === "auxclick" ? 1 : 0;
-      if (event.isTrusted && !event.defaultPrevented && event.button === button) record();
+      if (event.isTrusted && !event.defaultPrevented && event.button === button && !checkExclusion()) record();
     }
     link.addEventListener("click", handle);
     link.addEventListener("auxclick", handle);
@@ -68,7 +90,7 @@
     (footer || document.body).appendChild(panel);
 
     function allowed() {
-      if (navigator.globalPrivacyControl === true) return false;
+      if (excluded || navigator.globalPrivacyControl === true) return false;
       try { return localStorage.getItem(key) === "granted"; } catch (_) { return false; }
     }
 
