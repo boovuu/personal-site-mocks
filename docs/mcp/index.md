@@ -1,17 +1,17 @@
 ---
-title: "Bogdan Vučković’s portfolio MCP server"
-description: "Connect a reader to my public portfolio, search for a case study and check a claim against the original text."
+title: "Portfolio MCP server setup · Bogdan Vučković"
+description: "Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required."
 canonical: "https://bogdanvuckovic.com/docs/mcp/"
 source: "https://bogdanvuckovic.com/docs/mcp/"
 ---
 
-Connection guide
+Model Context Protocol
 
 # Bogdan Vučković’s portfolio MCP server
 
-Connect a reader to my public portfolio, search for a case study and check a claim against the original text.
+Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required.
 
-## Connect a reader
+## Connect to the MCP server
 
 Choose Streamable HTTP in your Model Context Protocol (MCP) client. Paste this address into the server URL field.
 
@@ -28,14 +28,25 @@ In VS Code with the Copilot harness, run `MCP: Add Server`, choose HTTP and ente
 If you prefer a project file, this is a complete example for an empty `.mcp.json` at the workspace root. If you already have this file, merge the `portfolio` entry into your existing `mcpServers` object.
 
 ```json
-{"mcpServers": {"portfolio": {"type": "http", "url": "https://bogdanvuckovic.com/mcp", "tools": ["search_docs", "get_page"]}}}
+{
+  "mcpServers": {
+    "portfolio": {
+      "type": "http",
+      "url": "https://bogdanvuckovic.com/mcp",
+      "tools": [
+        "search_docs",
+        "get_page"
+      ]
+    }
+  }
+}
 ```
 
 Use `MCP: List Servers` to check the connection. The [VS Code configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) explains the settings for different environments.
 
 ## Check a claim
 
-Ask your reader, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”
+Ask your MCP client, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”
 
 To reproduce the search yourself, call `search_docs` with `{"query":"hybrid publishing","limit":1}`. The first result should be [One website, two publishing systems](https://bogdanvuckovic.com/work/hybrid-publishing.html).
 

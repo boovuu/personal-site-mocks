@@ -1,15 +1,15 @@
 ---
-title: "Bogdan Vučković’s portfolio API docs and MCP server"
-description: "Search my case studies and essays with the HTTP API, MCP server or Node.js client. Each result links to the original page."
+title: "Portfolio API documentation · Bogdan Vučković"
+description: "Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text."
 canonical: "https://bogdanvuckovic.com/docs/"
 source: "https://bogdanvuckovic.com/docs/"
 ---
 
-Read-only MCP server
+HTTP API documentation · v1
 
 # Bogdan Vučković’s portfolio API
 
-Search my case studies and essays with the HTTP API, MCP server or Node.js client. Each result links to the original page.
+Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.
 
 ## Try the API
 
@@ -19,7 +19,40 @@ To run a search in your terminal, copy this command.
 
 `curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1"`
 
-The first result should have the ID `work-hybrid-publishing`. Remove `/sandbox` from the URL to search all published pages. For a reusable client, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/).
+The sandbox returns two matches. With `limit=1` you get one case and a cursor for the next one.
+
+```json
+{
+  "items": [
+    {
+      "id": "work-hybrid-publishing",
+      "title": "One website, two publishing systems · Bogdan Vučković",
+      "url": "https://bogdanvuckovic.com/work/hybrid-publishing.html",
+      "markdown": "https://bogdanvuckovic.com/work/hybrid-publishing.md",
+      "summary": "Marketing and content work across a hybrid Sanity + Webflow platform, joined through Vercel document rewrites.",
+      "excerpt": "Furnished rentals · Hybrid publishing and content at scale"
+    }
+  ],
+  "total": 2,
+  "next_cursor": "1"
+}
+```
+
+Use the first ID to [read the case in JSON](https://bogdanvuckovic.com/sandbox/api/v1/pages/work-hybrid-publishing). To see the other match, repeat the search with [`cursor=1`](https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1&cursor=1). In your own code, pass the exact value of `next_cursor` and stop when it is null.
+
+Remove `/sandbox` from the URL to search all published pages. For a terminal or Node.js project, use the [portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/).
+
+## HTTP API reference
+
+The base URL for all three requests is `https://bogdanvuckovic.com/api/v1`.
+
+**`GET /search`** takes a `query` parameter. Try [a search for hybrid publishing](https://bogdanvuckovic.com/api/v1/search?query=hybrid%20publishing&limit=1). Each match includes an excerpt, a page ID and a link to the original.
+
+**`GET /pages/{id}`** returns one source. Use `work-hybrid-publishing` to [read the full case](https://bogdanvuckovic.com/api/v1/pages/work-hybrid-publishing). The `text` field contains Markdown and `url` is the address to cite.
+
+**`GET /pages`** lists the collection without a search term. Open the [page list](https://bogdanvuckovic.com/api/v1/pages) and use `limit` to choose between 1 and 20 items. Follow the cursor just as you would for a search.
+
+See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal. The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes TypeScript declarations.
 
 ## Connect to the MCP server
 
@@ -40,14 +73,6 @@ To browse the whole collection, use `resources/list`. Read one of those URIs wit
 ## Test in the sandbox
 
 Connect to `https://bogdanvuckovic.com/sandbox/mcp` to test an integration against two fixed case studies. The [sandbox guide](https://bogdanvuckovic.com/sandbox/) includes a sample search, an expected result and a way to check error handling.
-
-## Search over HTTP
-
-Open [a search for hybrid publishing](https://bogdanvuckovic.com/api/v1/search?query=hybrid%20publishing&limit=1). The first result has the ID `work-hybrid-publishing`. Use that ID to [read the full case](https://bogdanvuckovic.com/api/v1/pages/work-hybrid-publishing) in JSON. The `text` field contains Markdown and `url` points to the original page.
-
-Start at [the page list](https://bogdanvuckovic.com/api/v1/pages) to browse all sources. Use `limit` to choose between 1 and 20 items. To continue, send the same request with `cursor` set to the previous `next_cursor`. Stop when it is null.
-
-See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal. The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes TypeScript declarations.
 
 ## Errors and versioning
 

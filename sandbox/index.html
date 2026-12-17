@@ -83,11 +83,11 @@
 <p>Call <code>resources/list</code> to confirm the collection has two pages. Try a URL outside the collection with <code>get_page</code>. The result should flag an error and tell you how to find a published page.</p>
 </section>
 <section id="part-2"><h2>Read the full collection</h2>
-<p>Switch to the <a href="/docs/">public portfolio MCP server</a> to include the Digital Atlas and the essays in your search.</p>
+<p>Switch to the <a href="/docs/mcp/">public portfolio MCP server</a> to include the Digital Atlas and the essays in your search.</p>
 </section>
 <section id="http"><h2>Try the HTTP sandbox</h2>
 <p>Open the <a href="/sandbox/api/v1/pages">sandbox page list</a>. You should see two items. Run <a href="/sandbox/api/v1/search?query=hybrid%20publishing&amp;limit=1">the same search over HTTP</a> and compare the first result with the MCP result above.</p>
-<p>To test a missing page, request <code>/sandbox/api/v1/pages/home</code>. The sandbox returns 404 and the error code <code>page_not_found</code>. To switch to the full collection, remove <code>/sandbox</code> from the path.</p>
+<p>To test a missing page, request <code>/sandbox/api/v1/pages/home</code>. The sandbox returns 404 and the error code <code>page_not_found</code>. To switch to the full collection, remove <code>/sandbox</code> from the path. The <a href="/docs/#http">HTTP API reference</a> lists all three endpoints.</p>
 </section>
 </div>
 </div>

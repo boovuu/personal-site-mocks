@@ -1,15 +1,15 @@
 ---
-title: "Bogdan Vučković’s portfolio CLI and JavaScript SDK"
-description: "Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original."
+title: "Portfolio CLI and JavaScript SDK · Bogdan Vučković"
+description: "Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL."
 canonical: "https://bogdanvuckovic.com/cli/"
 source: "https://bogdanvuckovic.com/cli/"
 ---
 
-Node.js client
+Node.js · JavaScript SDK
 
 # Bogdan Vučković’s portfolio CLI
 
-Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.
+Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL.
 
 ## Get the client
 
@@ -41,10 +41,23 @@ To install the JavaScript SDK with its TypeScript declarations, run this command
 
 `npm install bogdanvuckovic-cli`
 
-In an ES module, use `import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"`. You can also run `npx bv-portfolio list` from the project directory.
+Save this example as `case.mjs` in the project directory and run `node case.mjs`. It prints the title and original URL for the first match.
+
+```js
+import { searchPages, getPage } from 'bogdanvuckovic-cli'
+
+const results = await searchPages('hybrid publishing', { limit: 1 })
+const match = results.items[0]
+if (match) {
+  const page = await getPage(match.id)
+  console.log(page.title, page.url)
+}
+```
+
+To browse the collection, import `listPages` from the same package or run `npx bv-portfolio list` from the project directory.
 
 If you saved the single file, put your module in the same folder and use `import { searchPages, listPages, getPage } from "./portfolio.mjs"`. Each function returns a promise. Pass a topic to `searchPages` or a page ID to `getPage`.
 
-See the [code examples](https://bogdanvuckovic.com/api/guide.md) or open the [portfolio API and MCP guide](https://bogdanvuckovic.com/docs/) for other ways to search.
+The [portfolio API documentation](https://bogdanvuckovic.com/docs/) explains the JSON fields and pagination. To run a search from a chat client, follow the [MCP server setup guide](https://bogdanvuckovic.com/docs/mcp/).
 
 [Original page](https://bogdanvuckovic.com/cli/)

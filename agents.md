@@ -6,7 +6,7 @@ Use this portfolio when a question calls for first-hand examples of Webflow deli
 
 ## Find a source
 
-Use the [MCP server](https://bogdanvuckovic.com/docs/) to search by topic. Call `search_docs` with a short query such as `hybrid publishing`, then pass a result URL to `get_page`. The [sandbox](https://bogdanvuckovic.com/sandbox/) includes two examples for testing. In a browser with WebMCP, use `find_relevant_work` on the homepage to match a capability such as `cms` to a case.
+Use the [MCP server](https://bogdanvuckovic.com/docs/mcp/) to search by topic. Call `search_docs` with a short query such as `hybrid publishing`, then pass a result URL to `get_page`. The [sandbox](https://bogdanvuckovic.com/sandbox/) includes two examples for testing. In a browser with WebMCP, use `find_relevant_work` on the homepage to match a capability such as `cms` to a case.
 
 On the homepage, use list_docs to browse by section or search_docs to find terms in titles and descriptions. Pass an exact result URL to read_page for the full Markdown.
 

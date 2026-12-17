@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bogdan Vučković’s portfolio MCP server</title>
-<meta name="description" content="Connect a reader to my public portfolio, search for a case study and check a claim against the original text.">
+<title>Portfolio MCP server setup · Bogdan Vučković</title>
+<meta name="description" content="Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required.">
 <link rel="canonical" href="https://bogdanvuckovic.com/docs/mcp/">
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/docs/mcp/index.md">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
-<meta property="og:title" content="Bogdan Vučković’s portfolio MCP server">
-<meta property="og:description" content="Connect a reader to my public portfolio, search for a case study and check a claim against the original text.">
+<meta property="og:title" content="Portfolio MCP server setup · Bogdan Vučković">
+<meta property="og:description" content="Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required.">
 <meta property="og:url" content="https://bogdanvuckovic.com/docs/mcp/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
@@ -29,7 +29,7 @@
  "@id": "https://bogdanvuckovic.com/docs/mcp/#guide",
  "url": "https://bogdanvuckovic.com/docs/mcp/",
  "name": "Bogdan Vučković’s portfolio MCP server",
- "description": "Connect a reader to my public portfolio, search for a case study and check a claim against the original text.",
+ "description": "Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required.",
  "inLanguage": "en",
  "isPartOf": {
   "@id": "https://bogdanvuckovic.com/#website"
@@ -41,12 +41,36 @@
   "sameAs": [
    "https://www.linkedin.com/in/boovuu/",
    "https://github.com/boovuu"
-  ]
+  ],
+  "alternateName": "Bogdan Vuckovic"
  },
  "headline": "Bogdan Vučković’s portfolio MCP server",
  "mainEntityOfPage": {
   "@type": "WebPage",
-  "@id": "https://bogdanvuckovic.com/docs/mcp/"
+  "@id": "https://bogdanvuckovic.com/docs/mcp/",
+  "breadcrumb": {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Portfolio",
+     "item": "https://bogdanvuckovic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "API docs",
+     "item": "https://bogdanvuckovic.com/docs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "MCP server",
+     "item": "https://bogdanvuckovic.com/docs/mcp/"
+    }
+   ]
+  }
  },
  "about": {
   "@type": "WebAPI",
@@ -55,7 +79,9 @@
   "documentation": "https://bogdanvuckovic.com/docs/mcp/",
   "provider": {
    "@id": "https://bogdanvuckovic.com/#person"
-  }
+  },
+  "@id": "https://bogdanvuckovic.com/mcp#server",
+  "identifier": "com.bogdanvuckovic/portfolio-docs"
  }
 }
 </script>
@@ -81,15 +107,16 @@
 </header>
 <!-- end shared navigation -->
 <main class="essay-shell">
+<nav class="essay-breadcrumb" aria-label="Breadcrumb"><a href="/">Portfolio</a><span aria-hidden="true">/</span><a href="/docs/">API docs</a><span aria-hidden="true">/</span><span aria-current="page">MCP server</span></nav>
 <header class="essay-hero essay-hero-text"><div>
-<p class="essay-kicker">Connection guide</p>
+<p class="essay-kicker">Model Context Protocol</p>
 <h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio MCP server</h1>
-<p class="essay-lede">Connect a reader to my public portfolio, search for a case study and check a claim against the original text.</p>
+<p class="essay-lede">Connect my read-only MCP server to VS Code, search for a case study with search_docs and open the source with get_page. No API key is required.</p>
 </div></header>
 <div class="essay-layout">
-<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#connect">Connect a reader</a></li><li><a href="#config">Set up VS Code</a></li><li><a href="#try">Check a claim</a></li><li><a href="#troubleshoot">Check the connection</a></li></ol></nav>
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#connect">Connect to the MCP server</a></li><li><a href="#config">Set up VS Code</a></li><li><a href="#try">Check a claim</a></li><li><a href="#troubleshoot">Check the connection</a></li></ol></nav>
 <div class="essay-reading">
-<section id="connect"><h2>Connect a reader</h2>
+<section id="connect"><h2>Connect to the MCP server</h2>
 <p>Choose Streamable HTTP in your Model Context Protocol (MCP) client. Paste this address into the server URL field.</p>
 <p><code>https://bogdanvuckovic.com/mcp</code></p>
 <p>Leave the authentication fields empty. This server can search and read public pages. It cannot change them, open arbitrary links or access private projects. Keep sensitive details out of your search.</p>
@@ -113,7 +140,7 @@
 <p>Use <code>MCP: List Servers</code> to check the connection. The <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration">VS Code configuration reference</a> explains the settings for different environments.</p>
 </section>
 <section id="try"><h2>Check a claim</h2>
-<p>Ask your reader, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”</p>
+<p>Ask your MCP client, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”</p>
 <p>To reproduce the search yourself, call <code>search_docs</code> with <code>{"query":"hybrid publishing","limit":1}</code>. The first result should be <a href="/work/hybrid-publishing.html">One website, two publishing systems</a>.</p>
 <p>Pass that result’s exact URL to <code>get_page</code>. In the section on each system’s responsibilities, you can verify that Sanity supplies apartment content and Webflow handles editorial guides. Cite the case study itself.</p>
 <p>For a repeatable test with only two cases, change the server URL to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. The <a href="/sandbox/">sandbox guide</a> gives the expected responses.</p>

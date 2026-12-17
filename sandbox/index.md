@@ -23,12 +23,12 @@ Call `resources/list` to confirm the collection has two pages. Try a URL outside
 
 ## Read the full collection
 
-Switch to the [public portfolio MCP server](https://bogdanvuckovic.com/docs/) to include the Digital Atlas and the essays in your search.
+Switch to the [public portfolio MCP server](https://bogdanvuckovic.com/docs/mcp/) to include the Digital Atlas and the essays in your search.
 
 ## Try the HTTP sandbox
 
 Open the [sandbox page list](https://bogdanvuckovic.com/sandbox/api/v1/pages). You should see two items. Run [the same search over HTTP](https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1) and compare the first result with the MCP result above.
 
-To test a missing page, request `/sandbox/api/v1/pages/home`. The sandbox returns 404 and the error code `page_not_found`. To switch to the full collection, remove `/sandbox` from the path.
+To test a missing page, request `/sandbox/api/v1/pages/home`. The sandbox returns 404 and the error code `page_not_found`. To switch to the full collection, remove `/sandbox` from the path. The [HTTP API reference](https://bogdanvuckovic.com/docs/#http) lists all three endpoints.
 
 [Original page](https://bogdanvuckovic.com/sandbox/)

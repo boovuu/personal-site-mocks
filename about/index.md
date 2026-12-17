@@ -23,6 +23,8 @@ The [website workspace](https://bogdanvuckovic.com/work/website-workspace.html) 
 
 The [Digital Atlas](https://bogdanvuckovic.com/atlas/) is where I keep my own experiments and the stories behind them. You can start with [the story of the map](https://bogdanvuckovic.com/atlas/guided-story.html) or read [the essays](https://bogdanvuckovic.com/notes/).
 
+I also built three ways to look up that work. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to retrieve a case study as JSON. You can run the same search from a terminal with the [CLI](https://bogdanvuckovic.com/cli/) or connect a reading tool to my [MCP server](https://bogdanvuckovic.com/docs/mcp/).
+
 ## Get in touch
 
 Tell me what’s changing on your website and where the work is getting stuck. You can [find me on LinkedIn](https://www.linkedin.com/in/boovuu/).

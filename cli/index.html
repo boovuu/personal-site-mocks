@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bogdan Vučković’s portfolio CLI and JavaScript SDK</title>
-<meta name="description" content="Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.">
+<title>Portfolio CLI and JavaScript SDK · Bogdan Vučković</title>
+<meta name="description" content="Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL.">
 <link rel="canonical" href="https://bogdanvuckovic.com/cli/">
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/cli/index.md">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
-<meta property="og:title" content="Bogdan Vučković’s portfolio CLI">
-<meta property="og:description" content="Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.">
+<meta property="og:title" content="Portfolio CLI and JavaScript SDK · Bogdan Vučković">
+<meta property="og:description" content="Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL.">
 <meta property="og:url" content="https://bogdanvuckovic.com/cli/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/assets/atlas-foundation.css?v=1">
 <link rel="stylesheet" href="/assets/notes-essay.css?v=5">
 <link rel="stylesheet" href="/assets/site-header.css?v=2">
-<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}</style>
+<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}.essay-reading pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;font-size:.94em}</style>
 <script defer src="/assets/site-header.js"></script>
 <script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
 <link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://bogdanvuckovic.com/openapi.json">
@@ -30,7 +30,7 @@
  "@id": "https://bogdanvuckovic.com/cli/#guide",
  "url": "https://bogdanvuckovic.com/cli/",
  "name": "Bogdan Vučković’s portfolio CLI",
- "description": "Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.",
+ "description": "Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL.",
  "inLanguage": "en",
  "isPartOf": {
   "@id": "https://bogdanvuckovic.com/#website"
@@ -42,12 +42,36 @@
   "sameAs": [
    "https://www.linkedin.com/in/boovuu/",
    "https://github.com/boovuu"
-  ]
+  ],
+  "alternateName": "Bogdan Vuckovic"
  },
  "headline": "Bogdan Vučković’s portfolio CLI",
  "mainEntityOfPage": {
   "@type": "WebPage",
-  "@id": "https://bogdanvuckovic.com/cli/"
+  "@id": "https://bogdanvuckovic.com/cli/",
+  "breadcrumb": {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Portfolio",
+     "item": "https://bogdanvuckovic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "API docs",
+     "item": "https://bogdanvuckovic.com/docs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "CLI and SDK",
+     "item": "https://bogdanvuckovic.com/cli/"
+    }
+   ]
+  }
  },
  "about": [
   {
@@ -94,10 +118,11 @@
 </header>
 <!-- end shared navigation -->
 <main class="essay-shell">
+<nav class="essay-breadcrumb" aria-label="Breadcrumb"><a href="/">Portfolio</a><span aria-hidden="true">/</span><a href="/docs/">API docs</a><span aria-hidden="true">/</span><span aria-current="page">CLI and SDK</span></nav>
 <header class="essay-hero essay-hero-text"><div>
-<p class="essay-kicker">Node.js client</p>
+<p class="essay-kicker">Node.js · JavaScript SDK</p>
 <h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio CLI</h1>
-<p class="essay-lede">Search case studies and essays from your terminal or a Node.js project. Read the full text in Markdown and get a link to the original.</p>
+<p class="essay-lede">Run bogdanvuckovic-cli from npm or use the JavaScript SDK in Node.js. Search the portfolio and read a case study in Markdown with its original URL.</p>
 </div></header>
 <div class="essay-layout">
 <nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#download">Get the client</a></li><li><a href="#search">Search the portfolio</a></li><li><a href="#read">Read a case</a></li><li><a href="#javascript">Use JavaScript</a></li></ol></nav>
@@ -120,9 +145,18 @@
 <section id="javascript"><h2>Use JavaScript</h2>
 <p>To install the JavaScript SDK with its TypeScript declarations, run this command inside your project.</p>
 <p><code>npm install bogdanvuckovic-cli</code></p>
-<p>In an ES module, use <code>import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"</code>. You can also run <code>npx bv-portfolio list</code> from the project directory.</p>
+<p>Save this example as <code>case.mjs</code> in the project directory and run <code>node case.mjs</code>. It prints the title and original URL for the first match.</p>
+<pre><code class="language-js">import { searchPages, getPage } from 'bogdanvuckovic-cli'
+
+const results = await searchPages('hybrid publishing', { limit: 1 })
+const match = results.items[0]
+if (match) {
+  const page = await getPage(match.id)
+  console.log(page.title, page.url)
+}</code></pre>
+<p>To browse the collection, import <code>listPages</code> from the same package or run <code>npx bv-portfolio list</code> from the project directory.</p>
 <p>If you saved the single file, put your module in the same folder and use <code>import { searchPages, listPages, getPage } from "./portfolio.mjs"</code>. Each function returns a promise. Pass a topic to <code>searchPages</code> or a page ID to <code>getPage</code>.</p>
-<p>See the <a href="/api/guide.md">code examples</a> or open the <a href="/docs/">portfolio API and MCP guide</a> for other ways to search.</p>
+<p>The <a href="/docs/">portfolio API documentation</a> explains the JSON fields and pagination. To run a search from a chat client, follow the <a href="/docs/mcp/">MCP server setup guide</a>.</p>
 </section>
 </div>
 </div>

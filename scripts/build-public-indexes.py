@@ -35,10 +35,13 @@ def render(node, url):
     text = body.strip()
     if not text:
         return ' '
-    if tag=='pre' and node.find('code', class_='language-json'):
-        # Keep the JSON example valid when the prose whitespace is normalized.
-        raw=json.loads(node.code.get_text())
-        return '\n\n```json\n'+json.dumps(raw, ensure_ascii=False)+'\n```\n\n'
+    if tag=='pre' and node.code:
+        # Preserve whitespace in copyable examples while normalizing the rest of the page.
+        lang = next((cls[9:] for cls in node.code.get('class',[]) if cls.startswith('language-')), '')
+        raw = node.code.get_text().strip('\n')
+        if lang == 'json':
+            json.loads(raw)
+        return '\n\n```'+lang+'\n'+raw+'\n```\n\n'
     if tag=='code':
         return chr(96)+text+chr(96)
     if tag=='a' and node.get('href'):
@@ -84,10 +87,13 @@ def build():
         data={'title':title, 'description':description, 'canonical':url, 'source':url}
         front=''.join(k+': '+json.dumps(v,ensure_ascii=False)+'\n' for k,v in data.items())
         text=render(soup.main,url)
-        text=re.sub(r'[ \t]+',' ',text)
-        text=re.sub(r' *\n *','\n',text)
-        text=re.sub(r'\n{3,}','\n\n',text).strip()
-        text=re.sub(r' +([.,!?])',r'\1',text)
+        chunks=re.split(r'(```[^\n]*\n.*?\n```)',text,flags=re.S)
+        for n in range(0,len(chunks),2):
+            prose=re.sub(r'[ \t]+',' ',chunks[n])
+            prose=re.sub(r' *\n *','\n',prose)
+            prose=re.sub(r'\n{3,}','\n\n',prose)
+            chunks[n]=re.sub(r' +([.,!?])',r'\1',prose)
+        text=''.join(chunks).strip()
         assert text.count('\n# ')+text.startswith('# ')==1 and len(text)>160,page
         target.write_text('---\n'+front+'---\n\n'+text+'\n\n[Original page]('+url+')\n')
         records.append({'@context':'https://schema.org','@id':url,'@type':'WebPage','name':title,
@@ -109,6 +115,7 @@ def build():
     entry('portfolio-docs:mcp','Portfolio documentation search','application/mcp-server-card+json','mcp/server-card','Search and read published portfolio pages using the read-only MCP server.')
     entry('portfolio-api','Portfolio API','application/vnd.oai.openapi+json','openapi.json','List, search and read public pages using the OpenAPI description.')
     entry('portfolio-guides','API and MCP documentation','text/html','docs/','Try the HTTP sandbox or connect to the MCP server without credentials.')
+    entry('portfolio-mcp-guide','MCP server setup','text/html','docs/mcp/','Connect a reader to the portfolio MCP server and verify a source with search_docs and get_page.')
     entry('portfolio-cli','Portfolio CLI and JavaScript SDK','text/html','cli/','Run the CLI or install the Node.js client with TypeScript declarations.')
     skills=[]
     for name in SKILLS:

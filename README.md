@@ -1,6 +1,22 @@
 # Bogdan Vučković’s portfolio
 
-The [public website](https://bogdanvuckovic.com/) collects my work and essays. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to search them over HTTP or connect to my read-only [MCP server](https://bogdanvuckovic.com/docs/mcp/). Try the [two-case sandbox](https://bogdanvuckovic.com/sandbox/) without credentials. For terminal access, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) and [source](cli/). The [npm package](https://www.npmjs.com/package/bogdanvuckovic-cli) includes the CLI and SDK.
+[Bogdan Vučković’s public portfolio](https://bogdanvuckovic.com/) collects my case studies and essays. This repository contains the site and the [Node.js client](cli/) that searches it.
+
+## Portfolio API documentation
+
+Use the [HTTP API reference](https://bogdanvuckovic.com/docs/#http) to list, search and read public pages. The [two-case sandbox](https://bogdanvuckovic.com/sandbox/) accepts the same requests without an API key.
+
+    curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1"
+
+Use the returned ID to [read the case as JSON](https://bogdanvuckovic.com/sandbox/api/v1/pages/work-hybrid-publishing). The [API guide](https://bogdanvuckovic.com/docs/) shows the response and how to continue to the next result.
+
+## MCP server, CLI and JavaScript SDK
+
+The [MCP server setup guide](https://bogdanvuckovic.com/docs/mcp/) includes a VS Code configuration. Connect to `https://bogdanvuckovic.com/mcp` over Streamable HTTP. Run `search_docs` with a topic, then call `get_page` with the exact URL of a result.
+
+With Node.js 22 or later, try the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) from [npm](https://www.npmjs.com/package/bogdanvuckovic-cli).
+
+    npx bogdanvuckovic-cli search "hybrid publishing"
 
 ## Site files
 

@@ -56,6 +56,13 @@
       "description": "Try the HTTP sandbox or connect to the MCP server without credentials."
     },
     {
+      "identifier": "urn:air:bogdanvuckovic.com:portfolio-mcp-guide",
+      "displayName": "MCP server setup",
+      "type": "text/html",
+      "url": "https://bogdanvuckovic.com/docs/mcp/",
+      "description": "Connect a reader to the portfolio MCP server and verify a source with search_docs and get_page."
+    },
+    {
       "identifier": "urn:air:bogdanvuckovic.com:portfolio-cli",
       "displayName": "Portfolio CLI and JavaScript SDK",
       "type": "text/html",
