@@ -25,6 +25,8 @@ The first result should have the ID `work-hybrid-publishing`. Remove `/sandbox` 
 
 Use `https://bogdanvuckovic.com/mcp` as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.
 
+Follow the [MCP server setup guide](https://bogdanvuckovic.com/docs/mcp/) for a VS Code configuration, a worked example and connection troubleshooting.
+
 Find `com.bogdanvuckovic/portfolio-docs` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.bogdanvuckovic) or open the [server card](https://bogdanvuckovic.com/mcp/server-card) for connection details. If your reader works with ordinary links, use the [site index](https://bogdanvuckovic.com/llms.txt) or [page feed](https://bogdanvuckovic.com/pages.jsonl) instead. Each page in the feed links to its HTML and Markdown versions.
 
 ## Search, then check the source
@@ -45,7 +47,7 @@ Open [a search for hybrid publishing](https://bogdanvuckovic.com/api/v1/search?q
 
 Start at [the page list](https://bogdanvuckovic.com/api/v1/pages) to browse all sources. Use `limit` to choose between 1 and 20 items. To continue, send the same request with `cursor` set to the previous `next_cursor`. Stop when it is null.
 
-See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal.
+See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal. The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes TypeScript declarations.
 
 ## Errors and versioning
 

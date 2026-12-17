@@ -1,5 +1,5 @@
 ---
-title: "Versioning and deprecation policy · Versioning and deprecation policy"
+title: "Portfolio API versioning and deprecation policy · Bogdan Vučković"
 description: "The portfolio API uses v1. No operation has a scheduled retirement date."
 canonical: "https://bogdanvuckovic.com/docs/versioning/"
 source: "https://bogdanvuckovic.com/docs/versioning/"

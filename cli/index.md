@@ -13,11 +13,13 @@ Search case studies and essays from your terminal or a Node.js project. Read the
 
 ## Get the client
 
-Use Node.js 22 or later. To try the CLI without a global install, run this command in your terminal. It downloads version 1.0.0 directly from this site.
+Use Node.js 22 or later. To try the [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) without a global install, run this command in your terminal.
 
-`npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"`
+`npx bogdanvuckovic-cli@1.0.0 search "hybrid publishing"`
 
-You can also download the [CLI and SDK archive](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) and check its [SHA-256 checksum](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256).
+For regular use, run `npm install --global bogdanvuckovic-cli` and check `bv-portfolio --version`. Use `bv-portfolio` in place of `node portfolio.mjs` in the examples below.
+
+You can also download the [CLI and SDK archive](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) and check its [SHA-256 checksum](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256). This copy includes the same code and types as the npm package, with a README for direct installation.
 
 For a single file, [download portfolio.mjs](https://bogdanvuckovic.com/api/portfolio.mjs) and check the [source on GitHub](https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs). The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.
 
@@ -37,7 +39,7 @@ Run `node portfolio.mjs get work-hybrid-publishing` to print the complete case. 
 
 To install the JavaScript SDK with its TypeScript declarations, run this command inside your project.
 
-`npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz`
+`npm install bogdanvuckovic-cli`
 
 In an ES module, use `import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"`. You can also run `npx bv-portfolio list` from the project directory.
 
