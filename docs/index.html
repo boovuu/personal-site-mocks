@@ -75,7 +75,9 @@
    },
    "author": {
     "@id": "https://bogdanvuckovic.com/#person"
-   }
+   },
+   "version": "1.0.0",
+   "sameAs": "https://www.npmjs.com/package/bogdanvuckovic-cli"
   }
  ]
 }
@@ -118,6 +120,7 @@
 </section>
 <section id="part-0"><h2>Connect to the MCP server</h2>
 <p>Use <code>https://bogdanvuckovic.com/mcp</code> as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.</p>
+<p>Follow the <a href="/docs/mcp/">MCP server setup guide</a> for a VS Code configuration, a worked example and connection troubleshooting.</p>
 <p>Find <code>com.bogdanvuckovic/portfolio-docs</code> in the <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=com.bogdanvuckovic">official MCP Registry</a> or open the <a href="/mcp/server-card">server card</a> for connection details. If your reader works with ordinary links, use the <a href="/llms.txt">site index</a> or <a href="/pages.jsonl">page feed</a> instead. Each page in the feed links to its HTML and Markdown versions.</p>
 </section>
 <section id="part-1"><h2>Search, then check the source</h2>
@@ -131,7 +134,7 @@
 <section id="http"><h2>Search over HTTP</h2>
 <p>Open <a href="/api/v1/search?query=hybrid%20publishing&amp;limit=1">a search for hybrid publishing</a>. The first result has the ID <code>work-hybrid-publishing</code>. Use that ID to <a href="/api/v1/pages/work-hybrid-publishing">read the full case</a> in JSON. The <code>text</code> field contains Markdown and <code>url</code> points to the original page.</p>
 <p>Start at <a href="/api/v1/pages">the page list</a> to browse all sources. Use <code>limit</code> to choose between 1 and 20 items. To continue, send the same request with <code>cursor</code> set to the previous <code>next_cursor</code>. Stop when it is null.</p>
-<p>See the <a href="/openapi.json">OpenAPI specification</a> for all three operations or use the <a href="/cli/">portfolio CLI and JavaScript client</a> to try them in a terminal.</p>
+<p>See the <a href="/openapi.json">OpenAPI specification</a> for all three operations or use the <a href="/cli/">portfolio CLI and JavaScript client</a> to try them in a terminal. The <a href="https://www.npmjs.com/package/bogdanvuckovic-cli">bogdanvuckovic-cli package on npm</a> includes TypeScript declarations.</p>
 </section>
 <section id="versioning"><h2>Errors and versioning</h2>
 <p>If a request fails, read <code>code</code> and <code>hint</code> in the JSON response. For a 429 response, wait the number of seconds in <code>Retry-After</code>. The limit is 600 reads a minute per running instance, shared by callers.</p>

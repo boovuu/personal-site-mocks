@@ -1,6 +1,6 @@
 # Bogdan Vučković’s portfolio
 
-The [public website](https://bogdanvuckovic.com/) collects my work and essays. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to search them over HTTP or connect to my read-only [MCP server](https://bogdanvuckovic.com/docs/#part-0). Try the [two-case sandbox](https://bogdanvuckovic.com/sandbox/) without credentials. For terminal access, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) and [source](cli/).
+The [public website](https://bogdanvuckovic.com/) collects my work and essays. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to search them over HTTP or connect to my read-only [MCP server](https://bogdanvuckovic.com/docs/mcp/). Try the [two-case sandbox](https://bogdanvuckovic.com/sandbox/) without credentials. For terminal access, see the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) and [source](cli/). The [npm package](https://www.npmjs.com/package/bogdanvuckovic-cli) includes the CLI and SDK.
 
 ## Site files
 

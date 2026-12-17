@@ -35,6 +35,10 @@ def render(node, url):
     text = body.strip()
     if not text:
         return ' '
+    if tag=='pre' and node.find('code', class_='language-json'):
+        # Keep the JSON example valid when the prose whitespace is normalized.
+        raw=json.loads(node.code.get_text())
+        return '\n\n```json\n'+json.dumps(raw, ensure_ascii=False)+'\n```\n\n'
     if tag=='code':
         return chr(96)+text+chr(96)
     if tag=='a' and node.get('href'):

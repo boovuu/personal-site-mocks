@@ -65,7 +65,9 @@
    },
    "author": {
     "@id": "https://bogdanvuckovic.com/#person"
-   }
+   },
+   "version": "1.0.0",
+   "sameAs": "https://www.npmjs.com/package/bogdanvuckovic-cli"
   }
  ]
 }
@@ -101,9 +103,10 @@
 <nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#download">Get the client</a></li><li><a href="#search">Search the portfolio</a></li><li><a href="#read">Read a case</a></li><li><a href="#javascript">Use JavaScript</a></li></ol></nav>
 <div class="essay-reading">
 <section id="download"><h2>Get the client</h2>
-<p>Use Node.js 22 or later. To try the CLI without a global install, run this command in your terminal. It downloads version 1.0.0 directly from this site.</p>
-<p><code>npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"</code></p>
-<p>You can also download the <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz">CLI and SDK archive</a> and check its <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256">SHA-256 checksum</a>.</p>
+<p>Use Node.js 22 or later. To try the <a href="https://www.npmjs.com/package/bogdanvuckovic-cli">bogdanvuckovic-cli package on npm</a> without a global install, run this command in your terminal.</p>
+<p><code>npx bogdanvuckovic-cli@1.0.0 search "hybrid publishing"</code></p>
+<p>For regular use, run <code>npm install --global bogdanvuckovic-cli</code> and check <code>bv-portfolio --version</code>. Use <code>bv-portfolio</code> in place of <code>node portfolio.mjs</code> in the examples below.</p>
+<p>You can also download the <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz">CLI and SDK archive</a> and check its <a href="/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256">SHA-256 checksum</a>. This copy includes the same code and types as the npm package, with a README for direct installation.</p>
 <p>For a single file, <a href="/api/portfolio.mjs" download="portfolio.mjs">download portfolio.mjs</a> and check the <a href="https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs">source on GitHub</a>. The client uses built-in Node modules and connects only to the public portfolio. It needs no account or API key.</p>
 <p>Open a terminal in the folder where you saved the file. Run <code>node portfolio.mjs --help</code> to see the available commands.</p>
 </section>
@@ -116,7 +119,7 @@
 </section>
 <section id="javascript"><h2>Use JavaScript</h2>
 <p>To install the JavaScript SDK with its TypeScript declarations, run this command inside your project.</p>
-<p><code>npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz</code></p>
+<p><code>npm install bogdanvuckovic-cli</code></p>
 <p>In an ES module, use <code>import { searchPages, listPages, getPage } from "bogdanvuckovic-cli"</code>. You can also run <code>npx bv-portfolio list</code> from the project directory.</p>
 <p>If you saved the single file, put your module in the same folder and use <code>import { searchPages, listPages, getPage } from "./portfolio.mjs"</code>. Each function returns a promise. Pass a topic to <code>searchPages</code> or a page ID to <code>getPage</code>.</p>
 <p>See the <a href="/api/guide.md">code examples</a> or open the <a href="/docs/">portfolio API and MCP guide</a> for other ways to search.</p>

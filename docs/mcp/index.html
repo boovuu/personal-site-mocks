@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bogdan Vučković’s portfolio MCP server</title>
+<meta name="description" content="Connect a reader to my public portfolio, search for a case study and check a claim against the original text.">
+<link rel="canonical" href="https://bogdanvuckovic.com/docs/mcp/">
+<link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/docs/mcp/index.md">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
+<meta property="og:title" content="Bogdan Vučković’s portfolio MCP server">
+<meta property="og:description" content="Connect a reader to my public portfolio, search for a case study and check a claim against the original text.">
+<meta property="og:url" content="https://bogdanvuckovic.com/docs/mcp/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/work-case.css">
+<link rel="stylesheet" href="/assets/atlas-foundation.css?v=1">
+<link rel="stylesheet" href="/assets/notes-essay.css?v=5">
+<link rel="stylesheet" href="/assets/site-header.css?v=2">
+<style>.essay-reading code{font-size:.9em;overflow-wrap:anywhere}.essay-reading pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;font-size:.94em}</style>
+<script defer src="/assets/site-header.js"></script>
+<script defer src="/assets/trackers.js?v=dad240b" data-clarity-only></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "@id": "https://bogdanvuckovic.com/docs/mcp/#guide",
+ "url": "https://bogdanvuckovic.com/docs/mcp/",
+ "name": "Bogdan Vučković’s portfolio MCP server",
+ "description": "Connect a reader to my public portfolio, search for a case study and check a claim against the original text.",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@id": "https://bogdanvuckovic.com/#website"
+ },
+ "author": {
+  "@type": "Person",
+  "@id": "https://bogdanvuckovic.com/#person",
+  "name": "Bogdan Vučković",
+  "sameAs": [
+   "https://www.linkedin.com/in/boovuu/",
+   "https://github.com/boovuu"
+  ]
+ },
+ "headline": "Bogdan Vučković’s portfolio MCP server",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://bogdanvuckovic.com/docs/mcp/"
+ },
+ "about": {
+  "@type": "WebAPI",
+  "name": "Bogdan Vučković’s portfolio MCP server",
+  "url": "https://bogdanvuckovic.com/mcp",
+  "documentation": "https://bogdanvuckovic.com/docs/mcp/",
+  "provider": {
+   "@id": "https://bogdanvuckovic.com/#person"
+  }
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#title">Skip to the text</a>
+<!-- shared navigation -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-home" href="/" aria-label="Bogdan Vučković, homepage">
+      <span class="site-name">Bogdan Vučković</span>
+      <span class="site-byline">Marketing · direction · systems</span>
+    </a>
+    <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-destinations" hidden>Menu</button>
+    <nav id="site-destinations" aria-label="Main navigation">
+      <a href="/#approach">Perspective</a>
+      <a href="/#work">Work</a>
+      <a href="/atlas/">Digital Atlas</a>
+      <a href="/dice.html">D.I.C.E.</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<!-- end shared navigation -->
+<main class="essay-shell">
+<header class="essay-hero essay-hero-text"><div>
+<p class="essay-kicker">Connection guide</p>
+<h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio MCP server</h1>
+<p class="essay-lede">Connect a reader to my public portfolio, search for a case study and check a claim against the original text.</p>
+</div></header>
+<div class="essay-layout">
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#connect">Connect a reader</a></li><li><a href="#config">Set up VS Code</a></li><li><a href="#try">Check a claim</a></li><li><a href="#troubleshoot">Check the connection</a></li></ol></nav>
+<div class="essay-reading">
+<section id="connect"><h2>Connect a reader</h2>
+<p>Choose Streamable HTTP in your Model Context Protocol (MCP) client. Paste this address into the server URL field.</p>
+<p><code>https://bogdanvuckovic.com/mcp</code></p>
+<p>Leave the authentication fields empty. This server can search and read public pages. It cannot change them, open arbitrary links or access private projects. Keep sensitive details out of your search.</p>
+<p>Check the endpoint against the <a href="/mcp/server-card">server card</a> or look up <code>com.bogdanvuckovic/portfolio-docs</code> in the <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=com.bogdanvuckovic">official MCP Registry</a>.</p>
+</section>
+<section id="config"><h2>Set up VS Code</h2>
+<p>In VS Code with the Copilot harness, run <code>MCP: Add Server</code>, choose HTTP and enter the server URL above. Give the connection a name such as <code>portfolio</code>.</p>
+<p>If you prefer a project file, this is a complete example for an empty <code>.mcp.json</code> at the workspace root. If you already have this file, merge the <code>portfolio</code> entry into your existing <code>mcpServers</code> object.</p>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "portfolio": {
+      "type": "http",
+      "url": "https://bogdanvuckovic.com/mcp",
+      "tools": [
+        "search_docs",
+        "get_page"
+      ]
+    }
+  }
+}</code></pre>
+<p>Use <code>MCP: List Servers</code> to check the connection. The <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration">VS Code configuration reference</a> explains the settings for different environments.</p>
+</section>
+<section id="try"><h2>Check a claim</h2>
+<p>Ask your reader, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”</p>
+<p>To reproduce the search yourself, call <code>search_docs</code> with <code>{"query":"hybrid publishing","limit":1}</code>. The first result should be <a href="/work/hybrid-publishing.html">One website, two publishing systems</a>.</p>
+<p>Pass that result’s exact URL to <code>get_page</code>. In the section on each system’s responsibilities, you can verify that Sanity supplies apartment content and Webflow handles editorial guides. Cite the case study itself.</p>
+<p>For a repeatable test with only two cases, change the server URL to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. The <a href="/sandbox/">sandbox guide</a> gives the expected responses.</p>
+</section>
+<section id="troubleshoot"><h2>Check the connection</h2>
+<p><strong>A browser shows 405.</strong> Opening the server address in a tab sends a GET request. The server accepts JSON-RPC requests over POST. Paste the URL into your MCP client, or try <a href="/api/v1/search?query=hybrid%20publishing&amp;limit=1">the same search in a browser</a>.</p>
+<p><strong>A search returns no results.</strong> Try a shorter phrase. If your client supports resources, use <code>resources/list</code> to browse titles and <code>resources/read</code> to open a listed URI.</p>
+<p><strong>A page is unknown.</strong> Copy the canonical URL from the result without adding a fragment or tracking parameters. The sandbox accepts only its two listed cases.</p>
+<p>See the <a href="/docs/">HTTP API documentation</a> or use the <a href="/cli/">CLI and JavaScript SDK</a> if your project does not use MCP.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="essay-footer essay-shell"><p>© Bogdan Vučković</p><a href="/">Home</a><a href="/about/">About</a></footer>
+</body>
+</html>

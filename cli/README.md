@@ -1,25 +1,29 @@
-# Bogdan Vučković’s portfolio CLI and JavaScript SDK
+# Bogdan Vučković’s portfolio CLI and JavaScript client
 
-Search public case studies and essays, then read a page in Markdown. The client runs on Node.js 22 or later, uses no third-party dependencies and makes read-only requests to bogdanvuckovic.com. No account or API key is required. Keep private details out of queries.
+Search public case studies and essays, then read a page in Markdown. This package uses Node.js 22 or later and has no runtime dependencies. It makes read-only requests to bogdanvuckovic.com. No account or API key is required. Use public topics and keep private details out of search queries.
 
-## Run a search
+## Use the command line
 
-Use the versioned download from the portfolio. Run this in a terminal to try it without a global installation.
+Run a search without a global install.
 
-    npx https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz search "hybrid publishing"
+    npx bogdanvuckovic-cli@1.0.0 search "hybrid publishing"
 
-To install the client in a project and read the first match, run these commands from the project directory.
+To install the command and read the case behind the first match, run the following commands.
 
-    npm install https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz
-    npx bv-portfolio list
-    npx bv-portfolio search "hybrid publishing"
-    npx bv-portfolio get work-hybrid-publishing
+    npm install --global bogdanvuckovic-cli
+    bv-portfolio list
+    bv-portfolio search "hybrid publishing"
+    bv-portfolio get work-hybrid-publishing
 
-List and search print JSON. To continue, pass the value of next_cursor as the last argument to the same command. Stop when next_cursor is null. The get command prints the full Markdown. Errors go to standard error and set a nonzero exit status.
+List and search print JSON. To continue, pass the value of next_cursor as the last argument to the same command. Stop when next_cursor is null. The get command takes a page ID and prints the full Markdown. Errors go to standard error and set a nonzero exit status.
 
-## Use the SDK
+## Use the JavaScript SDK
 
-The package includes TypeScript declarations. Import its functions in an ES module.
+Install the package in your Node.js project.
+
+    npm install bogdanvuckovic-cli
+
+Use an ES module to look up a source. The package includes TypeScript declarations.
 
     import { listPages, searchPages, getPage } from 'bogdanvuckovic-cli'
 
@@ -35,4 +39,8 @@ The package includes TypeScript declarations. Import its functions in an ES modu
       console.log(next.items)
     }
 
-The [CLI guide](https://bogdanvuckovic.com/cli/) also offers a [single-file download](https://bogdanvuckovic.com/api/portfolio.mjs). See the [API documentation](https://bogdanvuckovic.com/docs/) for HTTP and MCP examples or [test the API](https://bogdanvuckovic.com/sandbox/) with two case studies. Cite each page’s canonical URL.
+The functions reject invalid requests. Search returns an empty list for a valid topic with no matches. Cite the canonical page URL when quoting a source.
+
+## Read more
+
+The [CLI guide](https://bogdanvuckovic.com/cli/) includes a [single-file download](https://bogdanvuckovic.com/api/portfolio.mjs) that you can run with Node.js. The [API guide](https://bogdanvuckovic.com/docs/) describes the HTTP and MCP interfaces. See the [OpenAPI document](https://bogdanvuckovic.com/openapi.json) for response schemas and the [source on GitHub](https://github.com/boovuu/personal-site-mocks/tree/main/cli) for the implementation.

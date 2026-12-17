@@ -14,10 +14,11 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 
 - [CLI source on GitHub](https://github.com/boovuu/personal-site-mocks/tree/main/cli) contains the JavaScript client, commands and usage examples.
 
-- [Portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) for Node.js 22 or later. The [direct download](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) includes TypeScript declarations.
+- [Portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) for Node.js 22 or later. Install the [official npm package](https://www.npmjs.com/package/bogdanvuckovic-cli) with npm install bogdanvuckovic-cli. It includes TypeScript declarations.
 - [Versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) covers changes to the HTTP interface.
 
-- [MCP server and portfolio API documentation](https://bogdanvuckovic.com/docs/): Client setup, arguments and response fields.
+- [Portfolio API documentation](https://bogdanvuckovic.com/docs/) covers the first request, arguments and response fields.
+- [MCP server setup guide](https://bogdanvuckovic.com/docs/mcp/) includes a configuration example and a test query.
 - [Sandbox](https://bogdanvuckovic.com/sandbox/): Test the same tools against two fixed cases at https://bogdanvuckovic.com/sandbox/mcp.
 - [Portfolio documentation server](https://bogdanvuckovic.com/mcp/server-card): Connect to https://bogdanvuckovic.com/mcp with Streamable HTTP. The public server requires no login. Use search_docs with a topic, then get_page with the returned canonical URL. Use resources/list to browse all available sources.
 - [When to use each tool](https://bogdanvuckovic.com/llms.md): Examples and source guidance.
