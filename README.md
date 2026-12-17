@@ -1,6 +1,6 @@
 # Bogdan Vučković’s portfolio
 
-[Bogdan Vučković’s public portfolio](https://bogdanvuckovic.com/) collects my case studies and essays. This repository contains the site and the [Node.js client](cli/) that searches it.
+[Bogdan Vučković’s public portfolio](https://bogdanvuckovic.com/) collects my case studies and essays. The [portfolio API documentation](https://bogdanvuckovic.com/docs/) shows how to retrieve them. This repository contains the site and the [Node.js client](cli/), published as [bogdanvuckovic-cli on npm](https://www.npmjs.com/package/bogdanvuckovic-cli).
 
 ## Portfolio API documentation
 
@@ -8,13 +8,13 @@ Use the [HTTP API reference](https://bogdanvuckovic.com/docs/#http) to list, sea
 
     curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1"
 
-Use the returned ID to [read the case as JSON](https://bogdanvuckovic.com/sandbox/api/v1/pages/work-hybrid-publishing). The [API guide](https://bogdanvuckovic.com/docs/) shows the response and how to continue to the next result.
+Use the returned ID to [read the case as JSON](https://bogdanvuckovic.com/sandbox/api/v1/pages/work-hybrid-publishing). The [worked example](https://bogdanvuckovic.com/docs/#quickstart) shows the response and how to continue to the next result.
 
 ## MCP server, CLI and JavaScript SDK
 
 The [MCP server setup guide](https://bogdanvuckovic.com/docs/mcp/) includes a VS Code configuration. Connect to `https://bogdanvuckovic.com/mcp` over Streamable HTTP. Run `search_docs` with a topic, then call `get_page` with the exact URL of a result.
 
-With Node.js 22 or later, try the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) from [npm](https://www.npmjs.com/package/bogdanvuckovic-cli).
+With Node.js 22 or later, try the [CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/). The [Node.js section of the API docs](https://bogdanvuckovic.com/docs/#client) shows how to read the full case from the terminal.
 
     npx bogdanvuckovic-cli search "hybrid publishing"
 

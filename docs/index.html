@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Portfolio API documentation · Bogdan Vučković</title>
-<meta name="description" content="Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.">
+<title>Bogdan Vučković’s portfolio API documentation · HTTP v1</title>
+<meta name="description" content="Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown.">
 <link rel="canonical" href="https://bogdanvuckovic.com/docs/">
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/docs/index.md">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-compass.png">
-<meta property="og:title" content="Portfolio API documentation · Bogdan Vučković">
-<meta property="og:description" content="Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.">
+<meta property="og:title" content="Bogdan Vučković’s portfolio API documentation · HTTP v1">
+<meta property="og:description" content="Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown.">
 <meta property="og:url" content="https://bogdanvuckovic.com/docs/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bogdanvuckovic.com/assets/og/home.png">
@@ -29,8 +29,8 @@
  "@type": "TechArticle",
  "@id": "https://bogdanvuckovic.com/docs/#guide",
  "url": "https://bogdanvuckovic.com/docs/",
- "name": "Bogdan Vučković’s portfolio API",
- "description": "Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.",
+ "name": "Bogdan Vučković’s portfolio API docs",
+ "description": "Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown.",
  "inLanguage": "en",
  "isPartOf": {
   "@id": "https://bogdanvuckovic.com/#website"
@@ -45,7 +45,7 @@
   ],
   "alternateName": "Bogdan Vuckovic"
  },
- "headline": "Bogdan Vučković’s portfolio API",
+ "headline": "Bogdan Vučković’s portfolio API docs",
  "mainEntityOfPage": {
   "@type": "WebPage",
   "@id": "https://bogdanvuckovic.com/docs/",
@@ -105,16 +105,16 @@
 <main class="essay-shell">
 <nav class="essay-breadcrumb" aria-label="Breadcrumb"><a href="/">Portfolio</a><span aria-hidden="true">/</span><span aria-current="page">API docs</span></nav>
 <header class="essay-hero essay-hero-text"><div>
-<p class="essay-kicker">HTTP API documentation · v1</p>
-<h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio API</h1>
-<p class="essay-lede">Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.</p>
+<p class="essay-kicker">HTTP reference · v1</p>
+<h1 id="title" tabindex="-1">Bogdan Vučković’s portfolio API docs</h1>
+<p class="essay-lede">Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown.</p>
 </div></header>
 <div class="essay-layout">
-<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#quickstart">Try the API</a></li><li><a href="#http">HTTP API reference</a></li><li><a href="#part-0">Connect to the MCP server</a></li><li><a href="#part-1">Search, then check the source</a></li><li><a href="#part-2">Test in the sandbox</a></li><li><a href="#versioning">Errors and versioning</a></li></ol></nav>
+<nav class="essay-toc" aria-label="On this page"><p class="essay-toc-label">On this page</p><ol><li><a href="#quickstart">Try the API</a></li><li><a href="#http">HTTP API reference</a></li><li><a href="#client">Use the Node.js client</a></li><li><a href="#part-0">Connect to the MCP server</a></li><li><a href="#part-1">Search, then check the source</a></li><li><a href="#part-2">Test in the sandbox</a></li><li><a href="#versioning">Errors and versioning</a></li></ol></nav>
 <div class="essay-reading">
 <section id="quickstart"><h2>Try the API</h2>
-<p>Open the <a href="/sandbox/api/v1/pages">sandbox page list</a> in your browser. You should see two case studies and <code>"total": 2</code>. Both the sandbox and the full portfolio accept read-only requests without a login, token or API key.</p>
-<p>To run a search in your terminal, copy this command.</p>
+<p>To find <a href="/work/hybrid-publishing.html">One website, two publishing systems</a>, search for “hybrid publishing”. Start in the <a href="/sandbox/api/v1/pages">sandbox</a>, which contains two case studies. Both the sandbox and the full portfolio work without a login or API key.</p>
+<p>Open <a href="/sandbox/api/v1/search?query=hybrid%20publishing&amp;limit=1">the search result in your browser</a> or run the same request in a terminal.</p>
 <p><code>curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&amp;limit=1"</code></p>
 <p>The sandbox returns two matches. With <code>limit=1</code> you get one case and a cursor for the next one.</p>
 <pre><code class="language-json">{
@@ -132,14 +132,21 @@
   "next_cursor": "1"
 }</code></pre>
 <p>Use the first ID to <a href="/sandbox/api/v1/pages/work-hybrid-publishing">read the case in JSON</a>. To see the other match, repeat the search with <a href="/sandbox/api/v1/search?query=hybrid%20publishing&amp;limit=1&amp;cursor=1"><code>cursor=1</code></a>. In your own code, pass the exact value of <code>next_cursor</code> and stop when it is null.</p>
-<p>Remove <code>/sandbox</code> from the URL to search all published pages. For a terminal or Node.js project, use the <a href="/cli/">portfolio CLI and JavaScript SDK</a>.</p>
+<p>Remove <code>/sandbox</code> from the URL to search all published pages.</p>
 </section>
 <section id="http"><h2>HTTP API reference</h2>
 <p>The base URL for all three requests is <code>https://bogdanvuckovic.com/api/v1</code>.</p>
 <p><strong><code>GET /search</code></strong> takes a <code>query</code> parameter. Try <a href="/api/v1/search?query=hybrid%20publishing&amp;limit=1">a search for hybrid publishing</a>. Each match includes an excerpt, a page ID and a link to the original.</p>
 <p><strong><code>GET /pages/{id}</code></strong> returns one source. Use <code>work-hybrid-publishing</code> to <a href="/api/v1/pages/work-hybrid-publishing">read the full case</a>. The <code>text</code> field contains Markdown and <code>url</code> is the address to cite.</p>
 <p><strong><code>GET /pages</code></strong> lists the collection without a search term. Open the <a href="/api/v1/pages">page list</a> and use <code>limit</code> to choose between 1 and 20 items. Follow the cursor just as you would for a search.</p>
-<p>See the <a href="/openapi.json">OpenAPI specification</a> for all three operations or use the <a href="/cli/">portfolio CLI and JavaScript client</a> to try them in a terminal. The <a href="https://www.npmjs.com/package/bogdanvuckovic-cli">bogdanvuckovic-cli package on npm</a> includes TypeScript declarations.</p>
+<p>The <a href="/openapi.json">OpenAPI specification</a> lists the parameters, response fields and error codes for all three requests.</p>
+</section>
+<section id="client"><h2>Use the Node.js client</h2>
+<p>The <a href="https://www.npmjs.com/package/bogdanvuckovic-cli">bogdanvuckovic-cli package on npm</a> includes a command-line tool and a JavaScript SDK with TypeScript declarations. With Node.js 22 or later, search the full portfolio from your terminal.</p>
+<p><code>npx bogdanvuckovic-cli search "hybrid publishing"</code></p>
+<p>Find <code>work-hybrid-publishing</code> in the results. To print the case in Markdown, run the following command.</p>
+<p><code>npx bogdanvuckovic-cli get work-hybrid-publishing</code></p>
+<p>For installation instructions, see the <a href="/cli/">CLI and SDK guide</a>. To write a script, follow the <a href="/cli/#javascript">JavaScript example</a>. The <a href="https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs">client source on GitHub</a> shows how <code>searchPages</code>, <code>getPage</code> and <code>listPages</code> call the three HTTP endpoints.</p>
 </section>
 <section id="part-0"><h2>Connect to the MCP server</h2>
 <p>Use <code>https://bogdanvuckovic.com/mcp</code> as a Streamable HTTP endpoint in your MCP client. It reads the public portfolio without an account or an API key. Keep personal and confidential details out of search terms.</p>

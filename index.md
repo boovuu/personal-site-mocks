@@ -91,7 +91,7 @@ The content work spans hundreds of CMS records and two languages. I build and ch
 
 The architecture and the work at its boundaries
 
-[Read the hybrid publishing case →](https://bogdanvuckovic.com/work/hybrid-publishing.html)
+[Read the hybrid publishing case →](https://bogdanvuckovic.com/work/hybrid-publishing.html) [Find this case with the portfolio API →](https://bogdanvuckovic.com/docs/)
 
 03 / What I take responsibility for
 

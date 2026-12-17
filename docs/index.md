@@ -1,21 +1,21 @@
 ---
-title: "Portfolio API documentation · Bogdan Vučković"
-description: "Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text."
+title: "Bogdan Vučković’s portfolio API documentation · HTTP v1"
+description: "Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown."
 canonical: "https://bogdanvuckovic.com/docs/"
 source: "https://bogdanvuckovic.com/docs/"
 ---
 
-HTTP API documentation · v1
+HTTP reference · v1
 
-# Bogdan Vučković’s portfolio API
+# Bogdan Vučković’s portfolio API docs
 
-Search my case studies and essays over HTTP. Try the portfolio API without a key, inspect a JSON response and use a page ID to read the full text.
+Search my case studies and essays with a read-only HTTP API. Try a request without an API key, then use the page ID to read the full case in Markdown.
 
 ## Try the API
 
-Open the [sandbox page list](https://bogdanvuckovic.com/sandbox/api/v1/pages) in your browser. You should see two case studies and `"total": 2`. Both the sandbox and the full portfolio accept read-only requests without a login, token or API key.
+To find [One website, two publishing systems](https://bogdanvuckovic.com/work/hybrid-publishing.html), search for “hybrid publishing”. Start in the [sandbox](https://bogdanvuckovic.com/sandbox/api/v1/pages), which contains two case studies. Both the sandbox and the full portfolio work without a login or API key.
 
-To run a search in your terminal, copy this command.
+Open [the search result in your browser](https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1) or run the same request in a terminal.
 
 `curl "https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1"`
 
@@ -40,7 +40,7 @@ The sandbox returns two matches. With `limit=1` you get one case and a cursor fo
 
 Use the first ID to [read the case in JSON](https://bogdanvuckovic.com/sandbox/api/v1/pages/work-hybrid-publishing). To see the other match, repeat the search with [`cursor=1`](https://bogdanvuckovic.com/sandbox/api/v1/search?query=hybrid%20publishing&limit=1&cursor=1). In your own code, pass the exact value of `next_cursor` and stop when it is null.
 
-Remove `/sandbox` from the URL to search all published pages. For a terminal or Node.js project, use the [portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/).
+Remove `/sandbox` from the URL to search all published pages.
 
 ## HTTP API reference
 
@@ -52,7 +52,19 @@ The base URL for all three requests is `https://bogdanvuckovic.com/api/v1`.
 
 **`GET /pages`** lists the collection without a search term. Open the [page list](https://bogdanvuckovic.com/api/v1/pages) and use `limit` to choose between 1 and 20 items. Follow the cursor just as you would for a search.
 
-See the [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) for all three operations or use the [portfolio CLI and JavaScript client](https://bogdanvuckovic.com/cli/) to try them in a terminal. The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes TypeScript declarations.
+The [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) lists the parameters, response fields and error codes for all three requests.
+
+## Use the Node.js client
+
+The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes a command-line tool and a JavaScript SDK with TypeScript declarations. With Node.js 22 or later, search the full portfolio from your terminal.
+
+`npx bogdanvuckovic-cli search "hybrid publishing"`
+
+Find `work-hybrid-publishing` in the results. To print the case in Markdown, run the following command.
+
+`npx bogdanvuckovic-cli get work-hybrid-publishing`
+
+For installation instructions, see the [CLI and SDK guide](https://bogdanvuckovic.com/cli/). To write a script, follow the [JavaScript example](https://bogdanvuckovic.com/cli/#javascript). The [client source on GitHub](https://github.com/boovuu/personal-site-mocks/blob/main/cli/portfolio.mjs) shows how `searchPages`, `getPage` and `listPages` call the three HTTP endpoints.
 
 ## Connect to the MCP server
 
