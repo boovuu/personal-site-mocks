@@ -1,6 +1,6 @@
 ---
 title: "Essays & guides · Digital Atlas · Bogdan Vučković"
-description: "Three essays and a guide on websites, the buyers who use them, and the teams that run them. Each piece links its sources and says what they cannot prove."
+description: "Four essays and a guide on websites, the buyers who use them and the people who need to talk to each other when something goes wrong."
 canonical: "https://bogdanvuckovic.com/notes/"
 source: "https://bogdanvuckovic.com/notes/"
 ---
@@ -11,7 +11,7 @@ Digital Atlas · Essays & guides
 
 # Questions before answers.
 
-Three essays and a guide on websites, the buyers who use them, and the teams that run them. Each piece links its sources and says what they cannot prove.
+Four essays and a guide on websites, the buyers who use them and the people who need to talk to each other when something goes wrong.
 
 01 / Essay
 
@@ -45,6 +45,14 @@ Why a website may sell better when it announces less: the sources, the rules, an
 
 [Read the camouflage essay](https://bogdanvuckovic.com/notes/sell-by-camouflage.html)
 
-Each piece grows only as far as its evidence supports. The sources and editorial reasoning behind them are kept on [the workbench, Behind the site](https://bogdanvuckovic.com/workbench.html).
+05 / Essay
+
+## [Leads are down. Has anyone tried becoming one?](https://bogdanvuckovic.com/notes/leads-are-down.html)
+
+The website says thank you. Sales can’t find the request. How long does it take the bad news to reach the person paying for the ads?
+
+[Read the essay](https://bogdanvuckovic.com/notes/leads-are-down.html)
+
+For the sources and editorial decisions behind the site, visit [the workbench, Behind the site](https://bogdanvuckovic.com/workbench.html).
 
 [Original page](https://bogdanvuckovic.com/notes/)

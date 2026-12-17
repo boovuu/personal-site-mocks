@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 600" fill="none" stroke="#1b458e" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two coffees and a campaign report</title>
+  <defs>
+    <filter id="pencil" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency=".17" numOctaves="3" seed="41" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="7" height="19" patternTransform="rotate(39)">
+      <path d="M1 0v19M4 0l-.4 19" stroke-width=".85" opacity=".8"/>
+    </pattern>
+    <pattern id="cross" patternUnits="userSpaceOnUse" width="6" height="19" patternTransform="rotate(-45)">
+      <path d="M1 0v19M4 0l-.5 19" stroke-width="1.2"/>
+    </pattern>
+    <g id="coffee">
+      <path d="M-154 118q122-14 297-3m-276 9 202-2m-88 8 95-1" opacity=".38"/>
+      <path d="M-123-45C-59-189 170-93 123 55S-158 145-123-45Z" stroke-width="1" opacity=".5"/>
+      <ellipse cx="9" cy="12" rx="125" ry="118" fill="url(#shade)" opacity=".8"/>
+      <circle r="122" fill="#fff" stroke-width="2.6"/>
+      <ellipse rx="117" ry="116" stroke-width="1.1"/>
+      <path d="M-101-56C-57-148 124-123 114 21M-103 52C-74 100 8 138 77 84" opacity=".7"/>
+      <circle r="92" stroke-width="1" opacity=".52"/>
+      <ellipse cx="8" cy="10" rx="91" ry="84" fill="url(#shade)" stroke="none"/>
+      <ellipse cx="5" cy="5" rx="84" ry="81" fill="url(#cross)" opacity=".6" stroke="none"/>
+      <g transform="rotate(-24)">
+        <path d="M70-17C96-16 134-28 139-3 142 30 95 19 70 17L70 8Q129 17 128 1T70-9Z" fill="#fff" stroke-width="2.7"/>
+        <path d="M86 10Q132 19 134 0M82-12Q122-20 132-9" stroke-width="1.3"/>
+      </g>
+      <circle r="80" fill="#fff" stroke-width="3"/>
+      <circle r="75" stroke-width="1.6"/>
+      <ellipse cx="-.9" cy="1" rx="79" ry="78" opacity=".69"/>
+      <circle cy="3" r="68" fill="url(#shade)" stroke-width="2"/>
+      <circle cy="3" r="67" fill="url(#cross)" opacity=".77"/>
+      <path d="M-60-8Q-45-72 18-56M-56-26Q-42-55-11-59" stroke="#fff" stroke-width="4"/>
+      <path d="M-61 20Q-47 60-13 64M22 62Q51 56 65 19M39 45Q61 30 59 12" stroke-width="2.5"/>
+      <g stroke="#fff" stroke-width="1.5">
+        <circle cx="20" cy="-44" r="5"/><circle cx="31" cy="-47" r="2"/><circle cx="34" cy="-38" r="3"/>
+        <circle cx="-49" cy="22" r="3"/><circle cx="-45" cy="30" r="2"/>
+      </g>
+    </g>
+  </defs>
+  <g filter="url(#pencil)">
+    <g opacity=".36" stroke-width="1">
+      <path d="M55 175l787-4M181 43l-1 478M39 197l762-3M789 443 79 447M730 52l5 516M352 19 255 570M24 502l852-3M112 98l623 174"/>
+      <path d="M90 364C360 547 795 521 823 255M33 337Q328 585 735 439M59 371 24 346l45-6M584 402l260-5"/>
+    </g>
+    <g transform="rotate(10 450 300)">
+      <path d="M264 63l381-9-5 478-377 4Z" fill="url(#shade)" opacity=".7"/>
+      <path d="M255 49 635 51 630 520 259 517Z" fill="#fff" stroke-width="2.4"/>
+      <path d="M249 51l391-3m-385 17 4 463m-10-12 385 6 3-451M282 34l-2 505M224 153l436-2M616 65l-2 430" opacity=".56"/>
+      <path d="M302 88l131-1m-131 6 108-1m-108 16 180-2m-180 13 145-2m-146 13 72-1M543 98h44m-27 12 27-1" stroke-width="2.5"/>
+      <g opacity=".48">
+        <path d="M299 171v173m54-171v171m54-171v171m54-171v171m54-171v171m54-171v171M280 188h327m-327 31h327m-327 31h327m-327 31h327m-327 31h327"/>
+      </g>
+      <path d="M299 168l-1 170 297 1M302 202 354 183 408 214 459 197 514 276 571 310" stroke-width="3.5"/>
+      <path d="M280 211l73-26 56 32 51-22 55 84 78 39M535 320q21-54 74-11t-46 29q-51-13-6-44 29-19 53 17" stroke-width="1.5"/>
+      <path d="M300 202l54-19 54 31 51-17 55 79 57 34v27H300Z" fill="url(#shade)" opacity=".4"/>
+      <g fill="#1b458e">
+        <circle cx="300" cy="202" r="4"/><circle cx="354" cy="183" r="4"/><circle cx="408" cy="214" r="4"/><circle cx="459" cy="197" r="4"/><circle cx="514" cy="276" r="4"/><circle cx="571" cy="310" r="4"/>
+      </g>
+      <path d="M301 373h17v16h-17zM301 406h17v16h-17zM300 440h18v16h-18zM337 381l164-2m-164 34 140-3m-140 38 181-3" stroke-width="1.65"/>
+      <path d="M298 381l12 6 16-21m-27 43 12 11 15-24" stroke-width="3.6"/>
+    </g>
+    <use xlink:href="#coffee" transform="translate(178 192) rotate(185) scale(.96)"/>
+    <use xlink:href="#coffee" transform="translate(715 398) rotate(47)"/>
+    <g transform="translate(135 514) rotate(-35)" stroke-width="2.1">
+      <path d="M-8 9 233 8l47 8-47 7H-8z" fill="url(#shade)" opacity=".6"/>
+      <path d="M0-10H235L277 0 235 10H0Z" fill="#fff"/>
+      <path d="M0-5H234L243 0 234 5H0Z" fill="url(#shade)"/>
+      <path d="M0 5H234M20-10v20m4-20v20m5-20v20M229-10l7 5-6 5 6 5-5 5M264-3l11 3-11 3z"/>
+    </g>
+  </g>
+</svg>

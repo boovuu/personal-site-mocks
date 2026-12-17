@@ -109,7 +109,9 @@ I grouped launches by the attention they need. In this example, one page needs a
 
 The checkpoints also preserve the timing. A new page may be ready for a release check while it is still too early to judge its traffic. The report gives the person reviewing it that context before they decide what to change.
 
-I keep missing data visible and leave the decision with the team. A traffic change can prompt an investigation; understanding the effect of a release takes more context.
+I keep missing data visible and leave the decision with the team. A change in traffic gives us a reason to investigate. It takes more context to understand what happened.
+
+I wanted a new colleague to be able to pick up the work without having to know everyone I knew. In [Leads are down. Has anyone tried becoming one?](https://bogdanvuckovic.com/notes/leads-are-down.html) I follow a fictional demo request through Marketing and Sales to explain why that matters.
 
 ## What I took responsibility for.
 

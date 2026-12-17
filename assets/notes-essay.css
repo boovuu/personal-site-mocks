@@ -89,3 +89,11 @@ body{background:var(--cream);font-family:var(--sans)}
 .essay-index-heading a:hover .essay-index-title{text-decoration:underline;text-underline-offset:.15em}
 .essay-index-sketch{display:block;inline-size:100%;aspect-ratio:3/2;margin-block-end:1.5rem;mix-blend-mode:multiply}
 .essay-index-sketch img{display:block;inline-size:100%;block-size:auto;aspect-ratio:3/2}
+
+/* Give an unpaired essay the full row. */
+@media(min-width:751px){
+  .essay-index-entry:last-child:nth-child(odd){grid-column:1/-1;border-inline-end:0;padding-inline-end:0;position:relative;padding-inline-start:calc(50% + 3rem);min-block-size:calc(100cqi / 3 + 2rem);justify-content:center}
+  .essay-index{container-type:inline-size}
+  .essay-index-entry:last-child:nth-child(odd) .essay-index-sketch{position:absolute;inset-inline-start:0;inset-block-start:50%;transform:translateY(-50%);inline-size:calc(50% - 3rem);margin:0}
+  .essay-index-entry:last-child:nth-child(odd) .essay-index-read{margin-block-start:0}
+}

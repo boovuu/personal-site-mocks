@@ -2,11 +2,12 @@
 
 ## Reading list
 
-- [Essays & guides · Digital Atlas](https://bogdanvuckovic.com/notes/index.md): Three essays and a guide on websites, the buyers who use them, and the teams that run them. Each piece links its sources and says what they cannot prove.
+- [Essays & guides · Digital Atlas](https://bogdanvuckovic.com/notes/index.md): Four essays and a guide on websites, the buyers who use them and the people who need to talk to each other when something goes wrong.
 - [When does the brand sell? When does the website?](https://bogdanvuckovic.com/notes/brand-and-website.md): The distinction is useful when it changes a decision: what to invest in, what to ask the website to do, and what evidence would tell us it is working.
 - [The quartermaster’s place](https://bogdanvuckovic.com/notes/quartermaster.md): How pirate crews divided authority, as Leeson describes it, and what that suggests about decision rights, delegated judgement, and accountability in marketing work.
 - [Sell by camouflaging intent](https://bogdanvuckovic.com/notes/when-persuasion-becomes-noise.md): Why a website may sell better when it announces less: the professional sources, the six rules the copy obeys, and the fair-chase boundary.
 - [What the F do you want your website to do?](https://bogdanvuckovic.com/notes/website-purpose.md): Eight decisions to settle before anyone writes a website brief, and a one-page brief to record them.
+- [Leads are down. Has anyone tried becoming one?](https://bogdanvuckovic.com/notes/leads-are-down.md): A missing demo request, a CMO who was just curious and a CEO whose plan depends on two people having coffee. How long before the CRO hears the bad news?
 
 ## Related
 
