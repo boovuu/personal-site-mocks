@@ -15,9 +15,9 @@ Search case studies and essays from your terminal or a Node.js project. Read the
 
 Use Node.js 22 or later. To try the [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) without a global install, run this command in your terminal.
 
-`npx bogdanvuckovic-cli@1.0.0 search "hybrid publishing"`
+`npx bogdanvuckovic-cli search "hybrid publishing"`
 
-For regular use, run `npm install --global bogdanvuckovic-cli` and check `bv-portfolio --version`. Use `bv-portfolio` in place of `node portfolio.mjs` in the examples below.
+This example uses version 1.0.0. For regular use, run `npm install --global bogdanvuckovic-cli` and check `bv-portfolio --version`. Use `bv-portfolio` in place of `node portfolio.mjs` in the examples below.
 
 You can also download the [CLI and SDK archive](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) and check its [SHA-256 checksum](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz.sha256). This copy includes the same code and types as the npm package, with a README for direct installation.
 
