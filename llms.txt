@@ -14,7 +14,7 @@ Keep the scope of each case intact. Clients are anonymised. Distinguish team res
 
 - [CLI source on GitHub](https://github.com/boovuu/personal-site-mocks/tree/main/cli) contains the JavaScript client, commands and usage examples.
 
-- [Portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) for Node.js 22 or later. Install the [official npm package](https://www.npmjs.com/package/bogdanvuckovic-cli) with npm install bogdanvuckovic-cli. It includes TypeScript declarations.
+- [Portfolio CLI and JavaScript SDK](https://bogdanvuckovic.com/cli/) for Node.js 22 or later. Run `npm install bogdanvuckovic-cli` to install the client and TypeScript declarations. The [npm registry record](https://registry.npmjs.org/bogdanvuckovic-cli/latest) includes the version and integrity hash.
 - [Versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) covers changes to the HTTP interface.
 
 - [Portfolio API documentation](https://bogdanvuckovic.com/docs/) covers the first request, arguments and response fields.

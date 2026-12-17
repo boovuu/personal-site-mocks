@@ -12,7 +12,7 @@ Keep clients anonymous. Attribute the parts Bogdan built separately from work by
 
 ## HTTP API and command line
 
-Search public pages with [the HTTP API](https://bogdanvuckovic.com/api/guide.md). Use the [OpenAPI description](https://bogdanvuckovic.com/openapi.json) for the operations and JSON schemas. Read the [versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) before integrating. The [CLI and JavaScript client](https://bogdanvuckovic.com/cli/) run on Node.js 22 or later. Try the [npm package](https://www.npmjs.com/package/bogdanvuckovic-cli) with `npx bogdanvuckovic-cli@1.0.0 list` or [download the SDK](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) with TypeScript declarations.
+Search public pages with [the HTTP API](https://bogdanvuckovic.com/api/guide.md). Use the [OpenAPI description](https://bogdanvuckovic.com/openapi.json) for the operations and JSON schemas. Read the [versioning and deprecation policy](https://bogdanvuckovic.com/docs/versioning/) before integrating. The [CLI and JavaScript client](https://bogdanvuckovic.com/cli/) run on Node.js 22 or later. Check the [npm registry record](https://registry.npmjs.org/bogdanvuckovic-cli/latest). Try the CLI with `npx bogdanvuckovic-cli@1.0.0 list` or [download the SDK](https://bogdanvuckovic.com/cli/bogdanvuckovic-cli-1.0.0.tgz) with TypeScript declarations.
 
 ## Portfolio MCP server
 
