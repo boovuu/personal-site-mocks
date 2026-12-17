@@ -77,8 +77,6 @@
       window.clarity("upgrade", name);
       window.clarity("event", name);
     }
-    var linkedinCta = document.querySelector('#contact a[data-atlas-cta="linkedin"]');
-    if (linkedinCta) onActivation(linkedinCta, function () { recordClick("linkedin_cta_click"); });
 
     function applyChoice() {
       var granted = allowed();
@@ -145,22 +143,27 @@
     inject("https://www.googletagmanager.com/gtm.js?id=" + CONFIG.gtm);
   }
 
-  function installCaseContact() {
+  function installContactTracking(path, selector, target, name) {
     if (window.location.origin !== "https://bogdanvuckovic.com" || window.top !== window ||
-        window.location.pathname !== "/work/website-workspace.html") return;
-    var link = document.querySelector('footer a[data-atlas-cta="case-contact"]');
+        window.location.pathname !== path) return;
+    var link = document.querySelector(selector);
     if (!link || link.hasAttribute("data-atlas-tracked")) return;
     link.setAttribute("data-atlas-tracked", "");
     // GTM processes Google tag commands on its existing queue, even without a global gtag.
     function sendTag() { window.dataLayer.push(arguments); }
     onActivation(link, function () {
-      if (navigator.globalPrivacyControl === true || link.href !== window.location.origin + "/#contact") return;
+      if (navigator.globalPrivacyControl === true || link.href !== target) return;
       var destination = CONFIG.ga4 || (CONFIG.gtm && CONFIG.gtmDestination);
-      if (destination) sendTag("event", "case_contact_click", { send_to: destination });
-      if (recordClarityClick) recordClarityClick("case_contact_click");
+      if (destination) sendTag("event", name, { send_to: destination });
+      if (recordClarityClick) recordClarityClick(name);
     });
   }
-  installCaseContact();
+  installContactTracking("/work/website-workspace.html", 'footer a[data-atlas-cta="case-contact"]',
+    window.location.origin + "/#contact", "case_contact_click");
+  // A named event allows GA4 Realtime to isolate just this button.
+  // Daily totals continue to count only the standard outbound click.
+  installContactTracking("/", '#contact a[data-atlas-cta="linkedin"]',
+    "https://www.linkedin.com/in/boovuu/", "linkedin_cta_click");
 
   /* RB2B pixel: their official inline loader, wired verbatim from the
      dashboard. Identifies US-traffic visitors; alerts deliver via Slack. */

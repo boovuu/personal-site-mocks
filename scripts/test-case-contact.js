@@ -8,6 +8,7 @@ const source = readFileSync(join(__dirname, '../assets/trackers.js'), 'utf8');
 const origin = 'https://bogdanvuckovic.com';
 const casePath = '/work/website-workspace.html';
 const eventName = 'case_contact_click';
+const linkedinEvent = ['event', 'linkedin_cta_click', { send_to: 'G-WGJ3XD54PL' }];
 const tagEvent = ['event', eventName, { send_to: 'G-WGJ3XD54PL' }];
 
 function target() {
@@ -28,7 +29,11 @@ function visit({ pathname = casePath, host = origin, iframe = false, gpc = false
     ...target(), href: host + '/#contact',
     hasAttribute: key => attrs.has(key), setAttribute: key => attrs.add(key),
   };
-  const linkedin = target();
+  const linkedinAttrs = new Set();
+  const linkedin = {
+    ...target(), href: 'https://www.linkedin.com/in/boovuu/',
+    hasAttribute: key => linkedinAttrs.has(key), setAttribute: key => linkedinAttrs.add(key),
+  };
   const checkbox = target();
   const scripts = [];
   const storage = new Map(consent ? [['atlas.clarity-consent.v1', 'granted']] : []);
@@ -117,6 +122,26 @@ test('opting in starts Clarity and marks the case event while preserving LinkedI
   ]);
   const home = visit({ pathname: '/', consent: true });
   home.linkedin.fire();
-  assert.deepEqual(home.commands(), []);
+  assert.deepEqual(home.commands(), [linkedinEvent]);
   assert.deepEqual(home.clarity().slice(1), [['upgrade', 'linkedin_cta_click'], ['event', 'linkedin_cta_click']]);
+});
+
+test('only real homepage LinkedIn activations mark the realtime report once, independently of Clarity', () => {
+  const page = visit({ pathname: '/' });
+  page.linkedin.fire('click', { isTrusted: false });
+  page.linkedin.fire('click', { defaultPrevented: true });
+  page.linkedin.fire('auxclick', { button: 2 });
+  assert.deepEqual(page.commands(), []);
+  page.linkedin.fire();
+  page.load();
+  page.linkedin.fire('auxclick', { button: 1 });
+  page.linkedin.href = 'https://www.linkedin.com/';
+  page.linkedin.fire();
+  assert.deepEqual(page.commands(), [linkedinEvent, linkedinEvent]);
+  assert.deepEqual(page.clarity(), []);
+  for (const options of [{gpc: true}, {iframe: true}, {pathname: '/about/'}, {host: 'http://localhost'}]) {
+    const other = visit({pathname: '/', ...options});
+    other.linkedin.fire();
+    assert.deepEqual(other.commands(), []);
+  }
 });
