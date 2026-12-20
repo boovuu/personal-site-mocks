@@ -9,11 +9,11 @@ source: "https://bogdanvuckovic.com/"
 
 I work with marketing teams to decide what their website needs to do, build the systems that make it possible, and take responsibility for what happens after launch.
 
-[Perspective ↗](https://bogdanvuckovic.com/#approach) [View work ↗](https://bogdanvuckovic.com/#work)
+[Perspective](https://bogdanvuckovic.com/#approach) [View work](https://bogdanvuckovic.com/#work)
 
 “and a star to steer her by” John Masefield · Sea-Fever
 
-[Continue ↓](https://bogdanvuckovic.com/#approach)
+[Continue](https://bogdanvuckovic.com/#approach)
 
 01 / Perspective
 
@@ -47,7 +47,7 @@ I also built a separate account-based marketing prototype. It lets you follow tw
 
 Explore the workspace and the ABM prototype
 
-[Read the workspace case →](https://bogdanvuckovic.com/work/website-workspace.html) [Try the two-visit ABM demo →](https://bogdanvuckovic.com/atlas/#idea/abm-return?map=abm)
+[Read the workspace case](https://bogdanvuckovic.com/work/website-workspace.html) [Try the two-visit ABM demo](https://bogdanvuckovic.com/atlas/#idea/abm-return?map=abm)
 
 Contract management SaaS
 
@@ -75,7 +75,7 @@ The work spans the message on a landing page, the structure of a page family, an
 
 Related AEO research in the Atlas
 
-[How an AI answer can misread a website →](https://bogdanvuckovic.com/atlas/#idea/aeo)
+[How an AI answer can misread a website](https://bogdanvuckovic.com/atlas/#idea/aeo)
 
 Furnished rentals · hybrid platform
 
@@ -91,7 +91,7 @@ The content work spans hundreds of CMS records and two languages. I build and ch
 
 The architecture and the work at its boundaries
 
-[Read the hybrid publishing case →](https://bogdanvuckovic.com/work/hybrid-publishing.html) [Find this case with the portfolio API →](https://bogdanvuckovic.com/docs/)
+[Read the hybrid publishing case](https://bogdanvuckovic.com/work/hybrid-publishing.html) [Find this case with the portfolio API](https://bogdanvuckovic.com/docs/)
 
 03 / What I take responsibility for
 
@@ -113,9 +113,9 @@ I maintain templates and integrations, document the work and implement experimen
 
 ## Questions worth keeping open.
 
-[All notes ↗](https://bogdanvuckovic.com/notes/)
+[All notes](https://bogdanvuckovic.com/notes/)
 
-[01 ### The quartermaster’s place Clear decisions, a capable crew, and the organisation that lets people do their best work. Read the essay ↗](https://bogdanvuckovic.com/notes/quartermaster.html) [02 ### When does the brand sell? When does the website? The relationship between being remembered, being considered, and helping a buyer decide. Read the essay ↗](https://bogdanvuckovic.com/notes/brand-and-website.html) [03 ### What should your website actually do? A practical guide to the decisions that belong before the brief. Read the guide ↗](https://bogdanvuckovic.com/notes/website-purpose.html) [04 ### When persuasion becomes noise A closer look at restraint, trust, and the boundary between persuasion and pressure. Read the essay ↗](https://bogdanvuckovic.com/notes/sell-by-camouflage.html) [05 ### Leads are down. Has anyone tried becoming one? The CRO wants bad news early. The CMO was just curious. The CEO’s plan depends on two people having coffee. Read the essay](https://bogdanvuckovic.com/notes/leads-are-down.html)
+[01 ### The quartermaster’s place Clear decisions, a capable crew, and the organisation that lets people do their best work. Read the essay](https://bogdanvuckovic.com/notes/quartermaster.html) [02 ### When does the brand sell? When does the website? The relationship between being remembered, being considered, and helping a buyer decide. Read the essay](https://bogdanvuckovic.com/notes/brand-and-website.html) [03 ### What should your website actually do? A practical guide to the decisions that belong before the brief. Read the guide](https://bogdanvuckovic.com/notes/website-purpose.html) [04 ### When persuasion becomes noise A closer look at restraint, trust, and the boundary between persuasion and pressure. Read the essay](https://bogdanvuckovic.com/notes/sell-by-camouflage.html) [05 ### Leads are down. Has anyone tried becoming one? The CRO wants bad news early. The CMO was just curious. The CEO’s plan depends on two people having coffee. Read the essay](https://bogdanvuckovic.com/notes/leads-are-down.html)
 
 05 / An independent project
 
@@ -127,7 +127,7 @@ An object, a condition, a constraint. Five arbitrary words become one hash, and 
 
 Seed / Reading / Result
 
-[Explore D.I.C.E. ↗](https://bogdanvuckovic.com/dice.html)
+[Explore D.I.C.E.](https://bogdanvuckovic.com/dice.html)
 
 A good place to start
 
@@ -135,6 +135,6 @@ A good place to start
 
 A campaign to launch, a site to take over, or a question the numbers cannot yet answer. Tell me what is changing and where the work is getting stuck. That is enough to begin.
 
-[Find me on LinkedIn ↗](https://www.linkedin.com/in/boovuu/)
+[Find me on LinkedIn](https://www.linkedin.com/in/boovuu/)
 
 [Original page](https://bogdanvuckovic.com/)

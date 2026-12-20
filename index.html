@@ -170,8 +170,18 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
 .contact h2{grid-column:1/8;margin-top:20px;color:var(--cream)}
 .contact p{grid-column:1/6;margin-top:24px;color:color-mix(in srgb,var(--cream) 88%,transparent)}
 .contact .cta{grid-column:1/13;margin-top:36px}
-.foot{flex-wrap:wrap;gap:16px 24px;margin-top:72px;padding:24px 0;border-top:1px solid rgba(243,233,210,.3);display:flex;justify-content:space-between;color:var(--cream);background:var(--deep)}
-.foot a:hover{color:var(--white)}
+.foot{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:0 32px;margin-top:72px;padding:16px 0 24px;border-top:1px solid rgba(243,233,210,.3);background:var(--deep);color:var(--cream);font-size:14px}
+.foot-main,.foot-site{display:flex;flex-wrap:wrap;column-gap:20px}
+.foot-main{column-gap:28px}
+.foot a,.foot-credit,.foot summary{display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover,.foot summary:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px}
+.foot a:focus-visible,.foot summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.foot-dev{color:color-mix(in srgb,var(--cream) 76%,var(--deep));font-size:13px}
+.foot-dev summary{gap:8px;cursor:pointer;list-style:none}
+.foot-dev summary::-webkit-details-marker{display:none}
+.foot-dev .marker::before{content:"+"}
+.foot-dev[open] .marker::before{content:"−"}
+.foot-dev nav{display:grid;grid-template-columns:repeat(2,max-content);column-gap:20px}
 .story{position:relative;margin-top:-140px;aspect-ratio:1792/768;max-height:720px;width:100%}
 .story .dissolve{position:absolute;left:0;right:0;top:0;height:45%;z-index:2;pointer-events:none}
 .estar{position:absolute;z-index:3;left:60%;top:34%;width:42px;height:42px;background:var(--cream);clip-path:polygon(43% 0,57% 0,57% 43%,100% 43%,100% 57%,57% 57%,57% 100%,43% 100%,43% 57%,0 57%,0 43%,43% 43%);filter:drop-shadow(0 0 10px rgba(243,233,210,.6));animation:tw 3s steps(2) infinite}
@@ -230,7 +240,9 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
   .seq{font-size:14px}
   .contact{padding-top:128px}
   .contact h2,.contact p{grid-column:1/5}
-  .foot{flex-direction:column;gap:12px;margin-top:72px}
+  .foot{flex-direction:column}
+  .foot-main{display:block}
+  .foot-site{column-gap:16px}
   .story{aspect-ratio:4/3;margin-top:0}
   .story img{object-position:0% 100%}
   .estar{left:78%;top:24%;width:26px;height:26px}
@@ -377,12 +389,12 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
       <h1 id="h1">The work behind<br><em>the website.</em></h1>
       <p class="copy" id="heroCopy">I work with marketing teams to decide what their website needs to do, build the systems that make it possible, and take responsibility for what happens after launch.</p>
       <div class="ctas" id="heroCtas">
-        <a class="btn line" href="#approach">Perspective ↗</a>
-        <a class="btn ink" href="#work" data-role="primary-action">View work ↗</a>
+        <a class="btn line" href="#approach">Perspective</a>
+        <a class="btn ink" href="#work" data-role="primary-action">View work</a>
       </div>
     </div>
     <div class="quote" id="quote"><q>“and a star to steer her by”</q><span class="label" data-fine>John Masefield · <span class="nw">Sea-Fever</span></span></div>
-    <a class="continue label" href="#approach">Continue ↓</a>
+    <a class="continue label" href="#approach">Continue</a>
   </section>
 
   <!-- 01 PERSPECTIVE -->
@@ -393,7 +405,7 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
       <div class="body rv">
         <p>I work with marketing leaders to decide what a visitor needs to understand and which decision the site should help them make. That becomes a practical brief for the people writing, designing and building it.</p>
         <p>I carry that brief through implementation: the pages, the publishing structure, the forms and the measurement. I work across the team to resolve what is missing, check the release and keep the site moving as campaigns and priorities change.</p>
-        <a class="btn line" href="/atlas/">Explore Atlas <span aria-hidden="true">→</span></a>
+        <a class="btn line" href="/atlas/">Explore Atlas</a>
       </div>
     </div>
     <div class="wrap band rv">
@@ -420,8 +432,8 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
         <div class="chain"><b>Scope and evidence</b>Ongoing website delivery and workspace implementation within a wider team. The detailed case distinguishes implemented integrations from prototype work. The ABM example has yet to run as a client pilot.</div>
         <div class="work-reading">
           <p>Explore the workspace and the ABM prototype</p>
-          <a href="work/website-workspace.html">Read the workspace case →</a>
-          <a href="atlas/#idea/abm-return?map=abm">Try the two-visit ABM demo →</a>
+          <a href="work/website-workspace.html">Read the workspace case</a>
+          <a href="atlas/#idea/abm-return?map=abm">Try the two-visit ABM demo</a>
         </div>
       </article>
       <article class="poster side rv" id="audience-experiments" data-work-id="contract-management" data-work-goals="website-ownership analytics seo experimentation campaigns webflow b2b-saas" data-work-public-name="false">
@@ -442,7 +454,7 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
         <div class="chain"><b>Scope and evidence</b>The author’s account identifies experimentation across landing pages, programmatic content and AEO as the focus. Project records document page templates, direct-answer content and structured data. No conversion, ranking or AI-citation lift is claimed.</div>
         <div class="work-reading">
           <p>Related AEO research in the Atlas</p>
-          <a href="atlas/#idea/aeo">How an AI answer can misread a website →</a>
+          <a href="atlas/#idea/aeo">How an AI answer can misread a website</a>
         </div>
       </article>
       <article class="poster platform rv" id="hybrid-publishing" data-work-id="hybrid-rentals" data-work-goals="webflow cms integrations hybrid sanity content-at-scale localisation" data-work-public-name="false">
@@ -457,8 +469,8 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
           <div class="chain"><b>Scope and evidence</b>Shared platform architecture; my contribution covers Webflow implementation, content and CMS work, Sanity-backed components and verification. Document rewrite describes how pages are served under the main domain.</div>
           <div class="work-reading">
             <p>The architecture and the work at its boundaries</p>
-            <a href="work/hybrid-publishing.html">Read the hybrid publishing case →</a>
-            <a href="/docs/">Find this case with the portfolio API →</a>
+            <a href="work/hybrid-publishing.html">Read the hybrid publishing case</a>
+            <a href="/docs/">Find this case with the portfolio API</a>
           </div>
         </div>
       </article>
@@ -484,16 +496,16 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
       <div class="top">
         <div><p class="kicker label">04 / Notes on direction</p><h2 class="serif rv">Questions worth keeping open.</h2></div>
         <div class="notes-links">
-          <a class="btn line" href="notes/">All notes ↗</a>
+          <a class="btn line" href="notes/">All notes</a>
         </div>
       </div>
     </div>
     <div class="wrap list">
-      <a class="note rv" href="notes/quartermaster.html"><span class="n label">01</span><h3>The quartermaster’s place</h3><p>Clear decisions, a capable crew, and the organisation that lets people do their best work.</p><span class="go label">Read the essay ↗</span></a>
-      <a class="note rv" href="notes/brand-and-website.html"><span class="n label">02</span><h3>When does the brand sell? When does the website?</h3><p>The relationship between being remembered, being considered, and helping a buyer decide.</p><span class="go label">Read the essay ↗</span></a>
-      <a class="note rv" href="notes/website-purpose.html"><span class="n label">03</span><h3>What should your website actually do?</h3><p>A practical guide to the decisions that belong before the brief.</p><span class="go label">Read the guide ↗</span></a>
-      <a class="note rv" href="notes/sell-by-camouflage.html"><span class="n label">04</span><h3>When persuasion becomes noise</h3><p>A closer look at restraint, trust, and the boundary between persuasion and pressure.</p><span class="go label">Read the essay ↗</span></a>
-      <a class="note rv" href="notes/leads-are-down.html"><span class="n label">05</span><h3>Leads are down. Has anyone tried becoming one?</h3><p>The CRO wants bad news early. The CMO was just curious. The CEO’s plan depends on two people having coffee.</p><span class="go label">Read the essay <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+      <a class="note rv" href="notes/quartermaster.html"><span class="n label">01</span><h3>The quartermaster’s place</h3><p>Clear decisions, a capable crew, and the organisation that lets people do their best work.</p><span class="go label">Read the essay</span></a>
+      <a class="note rv" href="notes/brand-and-website.html"><span class="n label">02</span><h3>When does the brand sell? When does the website?</h3><p>The relationship between being remembered, being considered, and helping a buyer decide.</p><span class="go label">Read the essay</span></a>
+      <a class="note rv" href="notes/website-purpose.html"><span class="n label">03</span><h3>What should your website actually do?</h3><p>A practical guide to the decisions that belong before the brief.</p><span class="go label">Read the guide</span></a>
+      <a class="note rv" href="notes/sell-by-camouflage.html"><span class="n label">04</span><h3>When persuasion becomes noise</h3><p>A closer look at restraint, trust, and the boundary between persuasion and pressure.</p><span class="go label">Read the essay</span></a>
+      <a class="note rv" href="notes/leads-are-down.html"><span class="n label">05</span><h3>Leads are down. Has anyone tried becoming one?</h3><p>The CRO wants bad news early. The CMO was just curious. The CEO’s plan depends on two people having coffee.</p><span class="go label">Read the essay</span></a>
     </div>
   </section>
 
@@ -507,7 +519,7 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
         <p class="tag rv">Chance opens. The bearing is yours.</p>
         <p class="copy rv">An object, a condition, a constraint. Five arbitrary words become one hash, and the hash deals the same cards on every machine. What happens next is judgement.</p>
         <p class="seq rv" id="seq"><span>Seed</span>   /   <span>Reading</span>   /   <span>Result</span></p>
-        <a class="btn ink rv" href="dice.html">Explore D.I.C.E. ↗</a>
+        <a class="btn ink rv" href="dice.html">Explore D.I.C.E.</a>
       </div>
     </div>
   </section>
@@ -519,19 +531,28 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
       <p class="kicker label" style="grid-column:1/13">A good place to start</p>
       <h2 class="serif rv">What does the website need to do next?</h2>
       <p class="rv">A campaign to launch, a site to take over, or a question the numbers cannot yet answer. Tell me what is changing and where the work is getting stuck. That is enough to begin.</p>
-      <div class="cta rv"><a class="btn cream" data-atlas-cta="linkedin" href="https://www.linkedin.com/in/boovuu/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn ↗</a></div>
+      <div class="cta rv"><a class="btn cream" data-atlas-cta="linkedin" href="https://www.linkedin.com/in/boovuu/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a></div>
     </div>
     <footer class="wrap">
-      <div class="foot label">
-        <span>© Bogdan Vučković</span>
-        <a href="/about/">About</a>
-        <a href="/workbench.html">Behind the site</a>
-        <a href="/docs/">API docs</a>
-        <a href="/docs/mcp/">MCP server</a>
-        <a href="/cli/">CLI &amp; SDK</a>
-        <a href="https://github.com/boovuu/personal-site-mocks">GitHub</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="#top">Back to the top ↑</a>
+      <div class="foot">
+        <div class="foot-main">
+          <span class="foot-credit">© Bogdan Vučković</span>
+          <nav class="foot-site" aria-label="Footer">
+            <a href="/about/">About</a>
+            <a href="/workbench.html">Behind the site</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="#top">Back to top</a>
+          </nav>
+        </div>
+        <details class="foot-dev">
+          <summary>Developer resources <span class="marker" aria-hidden="true"></span></summary>
+          <nav aria-label="Developer resources">
+            <a href="/docs/">API docs</a>
+            <a href="/docs/mcp/">MCP server</a>
+            <a href="/cli/">CLI &amp; SDK</a>
+            <a href="https://github.com/boovuu/personal-site-mocks">GitHub</a>
+          </nav>
+        </details>
       </div>
     </footer>
     <div class="story"><canvas class="dissolve" id="sDis" aria-hidden="true"></canvas><span class="estar" aria-hidden="true"></span><img src="/assets/home/engraving-4ba8ce1800.jpg" alt="" width="1792" height="768" loading="lazy" decoding="async"></div>
@@ -1029,7 +1050,7 @@ if (modelContext?.registerTool) {
   <span class="label">Inside the work</span>
   <h2 id="qs-title">What happens after the launch?</h2>
   <p>A practical look at the workspace behind content, integrations and ongoing website delivery.</p>
-  <a href="/work/website-workspace.html?from=quiet-signals" class="qs-link">Explore the workspace case →</a>
+  <a href="/work/website-workspace.html?from=quiet-signals" class="qs-link">Explore the workspace case</a>
 </aside>
 </body>
 </html>
