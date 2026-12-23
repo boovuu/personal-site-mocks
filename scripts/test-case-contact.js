@@ -37,10 +37,11 @@ function visit({ pathname = casePath, host = origin, iframe = false, gpc = false
   };
   const checkbox = target();
   const scripts = [];
+  const elements = [];
   const storage = new Map(consent ? [['atlas.clarity-consent.v1', 'granted']] : []);
   const document = {
     cookie,
-    head: { appendChild: script => scripts.push(script.src) },
+    head: { appendChild: script => { scripts.push(script.src); elements.push(script); } },
     body: { appendChild(panel) { this.panel = panel; } },
     getElementById: id => document.body.panel?.id === id ? document.body.panel : null,
     getElementsByTagName: () => [{ parentNode: { insertBefore() {} } }],
@@ -59,7 +60,7 @@ function visit({ pathname = casePath, host = origin, iframe = false, gpc = false
   }
   load();
   return {
-    window, document, link, linkedin, checkbox, scripts, load,
+    window, document, link, linkedin, checkbox, scripts, elements, load,
     commands: () => Array.from(window.dataLayer ?? []).filter(item => item.event !== 'gtm.js').map(item => structuredClone([...item])),
     clarity: () => Array.from(window.clarity?.q ?? [], args => structuredClone([...args])),
   };
@@ -112,7 +113,7 @@ test('the case footer alone marks the public contact link and loads tracking onc
 test('each primary or middle activation queues one GA4 event through the existing GTM container', () => {
   const page = visit();
   assert.deepEqual(page.commands(), []);
-  assert.deepEqual(page.scripts, ['https://www.googletagmanager.com/gtm.js?id=GTM-MBGWTGHQ']);
+  assert.deepEqual(page.scripts, ['/tags/?id=GTM-MBGWTGHQ']);
   page.link.fire();
   assert.deepEqual(page.commands(), [tagEvent]);
   assert.deepEqual(page.clarity(), []);
@@ -179,4 +180,28 @@ test('only real homepage LinkedIn activations mark the realtime report once, ind
     other.linkedin.fire();
     assert.deepEqual(other.commands(), []);
   }
+});
+
+test('gateway on the apex only, one bootstrap, no extra tag on a repeated script', () => {
+  const page = visit({ consent: true });
+  page.load();
+  assert.deepEqual(page.scripts, ['https://www.clarity.ms/tag/zjxc30ib05', '/tags/?id=GTM-MBGWTGHQ']);
+  assert.equal(page.window.dataLayer.filter(e => e.event === 'gtm.js').length, 1);
+  for (const options of [{host: 'https://www.bogdanvuckovic.com'}, {iframe: true}]) {
+    assert.deepEqual(visit(options).scripts, ['https://www.googletagmanager.com/gtm.js?id=GTM-MBGWTGHQ']);
+  }
+});
+
+test('failed loader falls back once without a second data layer or Clarity tag', () => {
+  const page = visit({ consent: true });
+  page.link.fire();
+  page.elements[1].onerror();
+  assert.deepEqual(page.scripts, ['https://www.clarity.ms/tag/zjxc30ib05', '/tags/?id=GTM-MBGWTGHQ',
+    'https://www.googletagmanager.com/gtm.js?id=GTM-MBGWTGHQ']);
+  assert.deepEqual(page.commands(), [tagEvent]);
+  assert.equal(page.window.dataLayer.length, 2);
+  const late = visit();
+  late.document.cookie = '__Secure-atlas_skip=1';
+  late.elements[0].onerror();
+  assert.equal(late.scripts.length, 1);
 });

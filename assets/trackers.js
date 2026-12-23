@@ -54,9 +54,10 @@
   window.addEventListener("click", checkExclusion, true);
   window.addEventListener("auxclick", checkExclusion, true);
 
-  function inject(src) {
+  function inject(src, onError) {
     var s = document.createElement("script");
     s.async = true;
+    if (typeof onError === "function") s.onerror = onError;
     s.src = src;
     document.head.appendChild(s);
   }
@@ -161,8 +162,22 @@
      JS-disabled visitors, and analytics cannot run without JS anyway. */
   if (CONFIG.gtm) {
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
-    inject("https://www.googletagmanager.com/gtm.js?id=" + CONFIG.gtm);
+    // Only the public apex has a gateway. Keep one bootstrap and do not
+    // replay events if a measurement request fails after the script ran.
+    if (!window.__atlasGtmLoaded) {
+      window.__atlasGtmLoaded = true;
+      window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+      var direct = "https://www.googletagmanager.com/gtm.js?id=" + CONFIG.gtm;
+      if (window.location.origin === "https://bogdanvuckovic.com" && window.top === window) {
+        inject("/tags/?id=" + CONFIG.gtm, function () {
+          if (!checkExclusion() && !(window.google_tag_manager && window.google_tag_manager[CONFIG.gtm])) {
+            inject(direct);
+          }
+        });
+      } else {
+        inject(direct);
+      }
+    }
   }
 
   function installContactTracking(path, selector, target, name) {
