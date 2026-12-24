@@ -15,7 +15,7 @@ The distinction is useful when it changes a decision: what to invest in, what to
 
 An unfinished blue-pencil sketch of a bridge with two unequal arches sharing one crossing.
 
-By **Bogdan Vučković**
+By **[Bogdan Vučković](https://bogdanvuckovic.com/about/#website-strategy)**
 
 Essay · Sources linked in the text
 

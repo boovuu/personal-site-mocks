@@ -1,25 +1,35 @@
 ---
-title: "About Bogdan Vučković · Website delivery, Webflow and marketing operations"
-description: "I work with marketing teams on the decisions, implementation and upkeep behind a website."
+title: "About Bogdan Vučković · Website Strategy & Operations"
+description: "How I work with marketing teams on website strategy and website operations, from writing the brief to building in Webflow and checking the results after launch."
 canonical: "https://bogdanvuckovic.com/about/"
 source: "https://bogdanvuckovic.com/about/"
 ---
 
-Website delivery, Webflow and marketing operations
+Website strategy & operations
 
 # About Bogdan Vučković
 
-I work with marketing teams on the decisions, implementation and upkeep behind a website.
+I work with marketing teams on both sides of a launch. I help decide what a page should do, build it, then fill in the form to see where the enquiry goes.
 
-## Where I start
+## Website strategy
 
-A campaign needs a page. Before I build it, I want to know who will arrive, what they need to understand and what the next step should be. Those answers shape the brief for the people writing, designing and building the page.
+Imagine a buyer forwards your product page to a colleague and asks, “Could we use this?” What would the colleague need to see before they could answer?
 
-I work in Webflow, including sites that share content with Sanity or connect to a wider application. My work also covers forms, analytics, consent and the checks that follow a release.
+That question changes the brief. A buyer might need to know how the product fits into an existing system. The person signing off on it might want to see how another team made the switch. I work with marketing to decide whose question comes first, what evidence we have and what to ask the reader to do next.
 
-## Where to see the work
+For a contract management company, I took [three website rebrands through to launch](https://bogdanvuckovic.com/#audience-experiments). I built regional campaign pages and ran experiments to see how different audiences responded to the message.
 
-The [website workspace](https://bogdanvuckovic.com/work/website-workspace.html) grew out of a recurring question. When a page changes, how does the team know what happened next? The case shows how I connected publishing with search and traffic data. The [hybrid publishing case](https://bogdanvuckovic.com/work/hybrid-publishing.html) follows a different problem, keeping two publishing systems coherent on one domain.
+My essay [When does the brand sell? When does the website?](https://bogdanvuckovic.com/notes/brand-and-website.html) looks at the colleague who may never speak to sales. If you’re planning a page, my [guide to writing a website brief](https://bogdanvuckovic.com/notes/website-purpose.html) gives you eight decisions to work through with your team.
+
+## Website operations
+
+A thank-you page tells the visitor their request went through. I want to know whether it reached the right person and whether the report counted it once.
+
+Within an agency team, I look after an enterprise browser company’s Webflow site, including campaign pages, HubSpot forms, analytics and consent. I built [a workspace for the website team](https://bogdanvuckovic.com/work/website-workspace.html) so we can check what changed on a page, whether people can find it and what needs attention next.
+
+For a furnished rentals company, I work alongside the application team on [a site that combines Sanity and Webflow](https://bogdanvuckovic.com/work/hybrid-publishing.html). One of my checks starts with a neighbourhood guide in Spanish. Do the apartments belong to that neighbourhood? Does the next click keep the reader in Spanish?
+
+## Independent work
 
 The [Digital Atlas](https://bogdanvuckovic.com/atlas/) is where I keep my own experiments and the stories behind them. You can start with [the story of the map](https://bogdanvuckovic.com/atlas/guided-story.html) or read [the essays](https://bogdanvuckovic.com/notes/).
 
@@ -27,6 +37,6 @@ I also built three ways to look up that work. The [portfolio API documentation](
 
 ## Get in touch
 
-Tell me what’s changing on your website and where the work is getting stuck. You can [find me on LinkedIn](https://www.linkedin.com/in/boovuu/).
+[Send me a page on LinkedIn](https://www.linkedin.com/in/boovuu/) and tell me what you hoped someone would do after reading it. That’s a good place to start.
 
 [Original page](https://bogdanvuckovic.com/about/)

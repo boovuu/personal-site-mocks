@@ -29,7 +29,7 @@ Knowledge Hub search, integrations and page-level reporting with proposed next s
 
 I work across campaign and product pages, reusable Webflow templates, forms, measurement and consent. Within the wider agency and client team, I carry decisions from marketing, design, operations and security into the live website.
 
-That responsibility also means making the existing site work better. Content needs to be findable. New pages need to reach search engines. The team needs enough context to decide where to spend its time.
+Part of my job in [website operations](https://bogdanvuckovic.com/about/#website-operations) is finding out what happened after a release. Can people find the new page? If they reach it, where do they get stuck?
 
 The workspace brings those jobs together. I built the application features and integrations around the content and pages the team already works with. These three views show the work: a searchable Knowledge Hub, the systems connected around it and a Launch Report that turns page checks into follow-up.
 

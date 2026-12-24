@@ -15,7 +15,7 @@ Eight decisions to settle before anyone writes a website brief, and a one-page b
 
 An unfinished blue-pencil sketch of a drawing compass tracing a single arc.
 
-By **Bogdan Vučković**
+By **[Bogdan Vučković](https://bogdanvuckovic.com/about/#website-strategy)**
 
 Guide · Sources linked in the text
 

@@ -69,7 +69,7 @@ Images copied from another content system can bring unnecessary file weight into
 
 At this scale, preserving the content includes preserving its behaviour. A CMS edit can affect a list sorted by modification time. I compared the rendered card order, image references and localised text around bulk changes, with recovery material retained before the updates.
 
-That is the kind of work I take responsibility for: tracing a visible page back through its source content, rendering and publication path, then carrying the change through with the relevant teams.
+On a site like this, [website operations](https://bogdanvuckovic.com/about/#website-operations) often means working backwards. I trace what a reader sees back to the source content, then work with the people responsible for each system to make and check the change.
 
 ## My contribution within a shared platform.
 

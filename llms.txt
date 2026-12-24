@@ -43,7 +43,7 @@ On the [homepage](https://bogdanvuckovic.com/), use list_docs to browse sections
 
 ## Author and sources
 
-- [About Bogdan Vučković](https://bogdanvuckovic.com/about/): Website delivery and how to get in touch.
+- [About Bogdan Vučković](https://bogdanvuckovic.com/about/): Website strategy, website operations, examples of both and how to get in touch.
 - [Privacy](https://bogdanvuckovic.com/privacy/): Analytics and session recording controls.
 - [Public page index](https://bogdanvuckovic.com/sitemap.xml): Canonical pages for citations.
 - [Agent resources](https://bogdanvuckovic.com/.well-known/ard.json): Machine-readable directory.

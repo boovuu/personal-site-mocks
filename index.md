@@ -19,9 +19,9 @@ I work with marketing teams to decide what their website needs to do, build the 
 
 ## From marketing priorities to a working website.
 
-I work with marketing leaders to decide what a visitor needs to understand and which decision the site should help them make. That becomes a practical brief for the people writing, designing and building it.
+For me, [website strategy](https://bogdanvuckovic.com/about/#website-strategy) starts with one question. What decision does the visitor need to make? I work with marketing leaders to turn the answer into a brief for the team.
 
-I carry that brief through implementation: the pages, the publishing structure, the forms and the measurement. I work across the team to resolve what is missing, check the release and keep the site moving as campaigns and priorities change.
+I build the pages, connect the forms and stay responsible for [website operations](https://bogdanvuckovic.com/about/#website-operations) after launch. When a campaign goes live, I check the whole journey, from the first page someone reads to the enquiry that reaches the team.
 
 [Explore Atlas](https://bogdanvuckovic.com/atlas/)
 

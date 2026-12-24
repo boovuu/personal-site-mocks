@@ -2,7 +2,7 @@
 
 ## When to use this
 
-For examples of Webflow ownership, marketing operations, search research and hybrid publishing, begin with [the work directory](https://bogdanvuckovic.com/index.md). For advice on a new brief, use the [website purpose guide](https://bogdanvuckovic.com/notes/website-purpose.md).
+Start with [Bogdan Vučković’s approach to website strategy and website operations](https://bogdanvuckovic.com/about/). The [work directory](https://bogdanvuckovic.com/index.md) covers Webflow implementation, experiments, search and hybrid publishing. For advice on a new brief, use the [website purpose guide](https://bogdanvuckovic.com/notes/website-purpose.md).
 
 Follow the [section indexes](https://bogdanvuckovic.com/llms.txt) to a source. Cite the canonical HTML page shown in its Markdown front matter. The Digital Atlas includes interactive demonstrations. Link to the original page when someone wants to try one.
 

@@ -56,6 +56,10 @@ The database exporter now writes inside this checkout. The content drift check c
 
 `cinematic.html` explores a full-screen sea, sky, guiding star and sailing ship. It shares the editorial content and leaves `index.html` intact. The hero uses a generated still image with slow movement; reduced-motion preferences disable the movement.
 
+## Author details
+
+The homepage holds the full author profile in its Person structured data. Run `python3 scripts/sync-author.py` to check for differences on published pages. After updating the homepage profile, use `python3 scripts/sync-author.py --write` to refresh the other full profiles and the About page, then review the diff. Short author references stay as they are.
+
 ## Public text formats
 
 The site serves static files directly with GitHub Pages. Keep `.nojekyll` so the Markdown copies and `.well-known` discovery documents remain accessible. The homepage illustrations are unchanged JPEGs in `assets/home/`.
