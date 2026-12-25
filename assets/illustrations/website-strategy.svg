@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none" stroke="#1b458e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <title>A note tucked into an envelope, with a fountain pen</title>
+  <defs>
+    <filter id="grain" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".16" numOctaves="3" seed="12" result="paper"/>
+      <feDisplacementMap in="SourceGraphic" in2="paper" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="8" height="20" patternTransform="rotate(38)">
+      <path d="M1 0v20M4 0l-.5 20" stroke-width=".9"/>
+    </pattern>
+    <pattern id="dark" patternUnits="userSpaceOnUse" width="6" height="20" patternTransform="rotate(-51)">
+      <path d="M1 0v20M4 0l.5 20" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="line" patternUnits="userSpaceOnUse" width="20" height="6"><path d="M0 2h20" stroke-width=".9"/></pattern>
+  </defs>
+  <g filter="url(#grain)">
+
+    <g transform="translate(371 320) rotate(-11)">
+      <path d="M-294 169l605-3 42 35-616 18z" fill="url(#shade)" stroke="none" opacity=".64"/>
+      <path d="M-304-100L-32-261Q-6-276 17-261L300-99V193H-304Z" fill="white"/>
+      <path d="M-291-97L-18-252Q-5-258 10-251L287-97 13 69Z" fill="url(#line)" opacity=".64"/>
+      <path d="M-299-104L-5-270 298-103M-307-81l1 269 596 9" stroke-width="1" opacity=".68"/>
+      <g transform="rotate(6)">
+        <path d="M-235-209l444-7 38 39v301l-482 9z" fill="white"/>
+        <path d="M209-216l-1 43 39-4M-231-203l3 330m1-330 412-7" stroke-width="1.1"/>
+        <path d="M-165-153q27 4 73 0m14 0 23 1" stroke-width="4"/>
+        <path d="M-163-115l122-2m11-1 179-1m-315 18 69-1m12 0 85-1m11 0 158-2m-337 19 178-3m8 0 67-1M-163-28l211-3m5 0 100-1M-162-10l162-2m9 0 134-3m-304 21 235-5" stroke-width="2.2"/>
+        <path d="M-166-83q120-10 268-13m-258 19 216-8" stroke-width="1.3"/>
+        <path d="M-185-124q-13-1-15 9l2 34q1 7 12 6m358-53h12v40h-21" stroke-width="3"/>
+      </g>
+      <path d="M-304-100l288 189 316-188v292h-604z" fill="white"/>
+      <path d="M-304-100l291 201 313-198-295 215z" fill="url(#shade)"/>
+      <path d="M-303 192L-22 31Q-3 21 15 31l285 162z" fill="white"/>
+      <path d="M-293 182L-20 26m56 9 254 151m-596 15 622-2" opacity=".76" stroke-width="1.2"/>
+      <path d="M-159 116q68-48 109-60m-143 89 69-46m-130 82 45-34M19 42l186 106m-114-61 83 50" stroke-width="1.1" opacity=".55"/>
+    </g>
+    <g transform="translate(720 299) rotate(20)">
+      <path d="M-14-166Q18-218 36-159L42 149 8 233-9 155Z" fill="url(#shade)" opacity=".62" stroke="none"/>
+      <path d="M-21-168Q-20-199 0-201Q21-200 22-167L19 73l-6 69h-26l-6-71Z" fill="white" stroke-width="3.4"/>
+      <path d="M-12-192Q6-212 22-173l-5 244-7 69H-5L0 72 3-168q0-26-15-24" fill="url(#dark)" stroke-width="1.3"/>
+      <path d="M-21-151q22 6 43-1M-20-140q24 5 42-1M-19 63q20 6 38-1M-18 75q17 5 36-1M-15 129h29"/>
+      <path d="M-11 142l-8 39Q-6 203 0 230q7-31 19-49l-8-39Z" fill="white"/>
+      <path d="M1 228l-1-43m-14-5 7-28h14l6 28" stroke-width="1.6"/>
+      <circle cy="181" r="4" fill="#1b458e"/>
+      <path d="M-37-158q-7 124 0 217M31-108l1 184M-92 242q55-19 113 3" stroke-width="1" opacity=".45"/>
+    </g>
+  </g>
+</svg>

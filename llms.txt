@@ -37,6 +37,8 @@ On the [homepage](https://bogdanvuckovic.com/), use list_docs to browse sections
 
 - [Website purpose](https://bogdanvuckovic.com/notes/website-purpose.md): Eight decisions to make before writing a brief.
 - [Leads are down. Has anyone tried becoming one?](https://bogdanvuckovic.com/notes/leads-are-down.md) follows a fictional demo request through Marketing and Sales.
+- [What I mean by website strategy](https://bogdanvuckovic.com/notes/website-strategy.md): How I choose what belongs on a product page, what to keep through a rebrand and when one well-placed link is enough.
+- [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.md): How I check a bulk image update on a bilingual travel site, from the order of the guides to the apartment a reader reaches next.
 - [All essays](https://bogdanvuckovic.com/notes/llms.txt): Decision rights, brand, persuasion and measurement.
 - [Digital Atlas](https://bogdanvuckovic.com/atlas/llms.txt): The guided story, AI search research and interactive experiments.
 - [D.I.C.E.](https://bogdanvuckovic.com/dice.md): How five words determine a repeatable draw.
