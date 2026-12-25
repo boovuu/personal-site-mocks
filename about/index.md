@@ -19,7 +19,7 @@ That question changes the brief. A buyer might need to know how the product fits
 
 For a contract management company, I took [three website rebrands through to launch](https://bogdanvuckovic.com/#audience-experiments). I built regional campaign pages and ran experiments to see how different audiences responded to the message.
 
-My essay [When does the brand sell? When does the website?](https://bogdanvuckovic.com/notes/brand-and-website.html) looks at the colleague who may never speak to sales. If you’re planning a page, my [guide to writing a website brief](https://bogdanvuckovic.com/notes/website-purpose.html) gives you eight decisions to work through with your team.
+In [What I mean by website strategy](https://bogdanvuckovic.com/notes/website-strategy.html), I start with the email a salesperson writes around a link. My essay [When does the brand sell? When does the website?](https://bogdanvuckovic.com/notes/brand-and-website.html) looks at the colleague who may never speak to sales. If you’re planning a page, my [guide to writing a website brief](https://bogdanvuckovic.com/notes/website-purpose.html) gives you eight decisions to work through with your team.
 
 ## Website operations
 
@@ -28,6 +28,8 @@ A thank-you page tells the visitor their request went through. I want to know wh
 Within an agency team, I look after an enterprise browser company’s Webflow site, including campaign pages, HubSpot forms, analytics and consent. I built [a workspace for the website team](https://bogdanvuckovic.com/work/website-workspace.html) so we can check what changed on a page, whether people can find it and what needs attention next.
 
 For a furnished rentals company, I work alongside the application team on [a site that combines Sanity and Webflow](https://bogdanvuckovic.com/work/hybrid-publishing.html). One of my checks starts with a neighbourhood guide in Spanish. Do the apartments belong to that neighbourhood? Does the next click keep the reader in Spanish?
+
+I wrote about a smaller change that can rearrange a whole page in [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.html).
 
 ## Independent work
 

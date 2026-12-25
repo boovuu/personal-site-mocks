@@ -197,9 +197,9 @@ Petar’s version
 
 Petar, who designed the site with me, reworked the boat in dots and crosses. He drew on the graphics of Hermes Agent, by Nous Research. You can see those same marks in the sky above the headline.
 
-[The finished editorial homepage with a blue dotted sky around The work behind the website.](https://bogdanvuckovic.com/index.html#top)
+[The finished editorial homepage with a blue dotted sky around The work behind the website.](https://bogdanvuckovic.com/#top)
 
-06 The work behind the website. [Explore the homepage](https://bogdanvuckovic.com/index.html#top)
+06 The work behind the website. [Explore the homepage](https://bogdanvuckovic.com/#top)
 
 [See the drafts and the decisions behind them](https://bogdanvuckovic.com/atlas/index.html#map/personal-site) The original request for the sea image is missing from the archive.
 

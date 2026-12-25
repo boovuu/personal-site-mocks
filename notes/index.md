@@ -1,6 +1,6 @@
 ---
 title: "Essays & guides · Digital Atlas · Bogdan Vučković"
-description: "Four essays and a guide on websites, the buyers who use them and the people who need to talk to each other when something goes wrong."
+description: "Six essays and a guide on the decisions behind a website, the people who use it and the work that continues between launches."
 canonical: "https://bogdanvuckovic.com/notes/"
 source: "https://bogdanvuckovic.com/notes/"
 ---
@@ -11,7 +11,7 @@ Digital Atlas · Essays & guides
 
 # Questions before answers.
 
-Four essays and a guide on websites, the buyers who use them and the people who need to talk to each other when something goes wrong.
+Six essays and a guide on the decisions behind a website, the people who use it and the work that continues between launches.
 
 01 / Essay
 
@@ -52,6 +52,22 @@ Why a website may sell better when it announces less: the sources, the rules, an
 The website says thank you. Sales can’t find the request. How long does it take the bad news to reach the person paying for the ads?
 
 [Read the essay](https://bogdanvuckovic.com/notes/leads-are-down.html)
+
+06 / Essay
+
+## [What I mean by website strategy](https://bogdanvuckovic.com/notes/website-strategy.html)
+
+A buyer wants something to forward to a colleague. Which link would you send, and what would you write above it?
+
+[Read the essay](https://bogdanvuckovic.com/notes/website-strategy.html)
+
+07 / Essay
+
+## [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.html)
+
+A smaller photograph, a two-year-old article and an unexpected change to the front page of a travel site.
+
+[Read the essay](https://bogdanvuckovic.com/notes/website-operations.html)
 
 For the sources and editorial decisions behind the site, visit [the workbench, Behind the site](https://bogdanvuckovic.com/workbench.html).
 
