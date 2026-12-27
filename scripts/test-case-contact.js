@@ -192,6 +192,29 @@ test('gateway on the apex only, one bootstrap, no extra tag on a repeated script
   }
 });
 
+test('recording controls preserve the homepage Google tag and keep Expedition Clarity-only', () => {
+  const home = readFileSync(join(__dirname, '../index.html'), 'utf8');
+  const expedition = readFileSync(join(__dirname, '../atlas/expedition.html'), 'utf8');
+  const tags = html => html.match(/<script\b[^>]*src="\/assets\/trackers\.js[^"]*"[^>]*>/g) ?? [];
+  assert.equal(tags(home).length, 1);
+  assert.doesNotMatch(tags(home)[0], /data-clarity-only/);
+  assert.ok(home.indexOf(tags(home)[0]) < home.indexOf('/assets/recording-choice.js'));
+  assert.equal(tags(expedition).length, 1);
+  assert.match(tags(expedition)[0], /data-clarity-only/);
+  for (const decision of ['skip', 'denied', 'granted']) {
+    const page = visit({pathname: '/'});
+    assert.deepEqual(page.scripts, ['/tags/?id=GTM-MBGWTGHQ']);
+    if (decision !== 'skip') {
+      page.checkbox.checked = decision === 'granted';
+      page.checkbox.fire('change');
+    }
+    page.linkedin.fire();
+    assert.deepEqual(page.commands(), [linkedinEvent]);
+    assert.equal(page.window.dataLayer.filter(item => item.event === 'gtm.js').length, 1);
+    assert.equal(page.scripts.filter(url => url.includes('clarity.ms')).length, decision === 'granted' ? 1 : 0);
+  }
+});
+
 test('failed loader falls back once without a second data layer or Clarity tag', () => {
   const page = visit({ consent: true });
   page.link.fire();

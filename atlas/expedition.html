@@ -26,6 +26,7 @@
 <script defer src="sea-trial.js?v=landfall-1"></script>
 <script defer src="objects.js?v=qm-ead20a7"></script>
 <script defer src="sky.js"></script>
+<script defer data-clarity-only src="/assets/trackers.js?v=d9fbf2de6"></script>
 <script type="application/ld+json">
 [
  {
@@ -73,7 +74,7 @@
   </section>
   <section id="translation">
     <span class="overline">02 / One sentence at sea</span>
-    <h2 id="order" aria-live="polite"></h2>
+    <h2 id="order" aria-live="polite" data-clarity-mask="true"></h2>
     <p>I know where I want to go. I’ve left the island’s name out of the sentence. Will my agent put me on the right shore?</p>
     <div class="trial-tools" id="order-tools">
       <button class="primary" id="run-example" type="button" hidden>Sail this example →</button>
@@ -81,7 +82,7 @@
       <button class="plain" id="edit-order" type="button">Use my own words</button>
       <button class="plain" id="copy-order" type="button">Copy for an agent</button>
     </div>
-    <form id="custom-order" hidden>
+    <form id="custom-order" data-clarity-mask="true" hidden>
       <label for="own-words">What would you say to the navigator?</label>
       <textarea id="own-words" rows="2" maxlength="360" required></textarea>
       <div class="trial-tools"><button class="primary">Use this sentence</button><button type="button" id="cancel-order" class="plain">Cancel</button></div>
@@ -102,11 +103,11 @@
       </div>
       <div>
         <dl class="crossing-details">
-          <dt>Words</dt><dd id="review-words"></dd>
+          <dt>Words</dt><dd id="review-words" data-clarity-mask="true"></dd>
           <dt>Move</dt><dd id="review-move"></dd>
           <dt>Arrival</dt><dd><a id="review-place"></a></dd>
         </dl>
-        <p id="earlier" hidden></p>
+        <p id="earlier" data-clarity-mask="true" hidden></p>
         <div class="trial-tools">
           <!-- return action -->
           <a class="plain" href="#translation">Try again ↑</a>

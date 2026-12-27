@@ -19,7 +19,9 @@ On the homepage and selected pages, I use Google Tag Manager and Google Analytic
 
 ## Session recording
 
-Microsoft Clarity can record clicks and scrolling and use cookies to connect visits. On this site it starts only if you check **Allow session recording** under **Session recording** in the footer. The choice stays in this browser. Uncheck the box to stop recording. When the browser signals Global Privacy Control, the recording control stays off.
+I use Microsoft Clarity to understand how people use this site. It can record clicks and scrolling and use cookies to connect visits. Recording starts only if you select **Allow recording** on the homepage or check **Allow session recording** in the footer. If you choose **No thanks** or skip the question, recording stays off.
+
+This browser remembers your choice. To change it later, open **Session recording** in the footer. Uncheck the box to stop recording. When your browser signals Global Privacy Control, recording stays off.
 
 The recording setting applies to Clarity alone. You can also manage site data in your browser. See the [Microsoft privacy statement](https://privacy.microsoft.com/privacystatement) and [Google privacy policy](https://policies.google.com/privacy).
 
