@@ -117,17 +117,21 @@ I maintain templates and integrations, document the work and implement experimen
 
 [01 ### The quartermaster’s place Clear decisions, a capable crew, and the organisation that lets people do their best work. Read the essay](https://bogdanvuckovic.com/notes/quartermaster.html) [02 ### When does the brand sell? When does the website? The relationship between being remembered, being considered, and helping a buyer decide. Read the essay](https://bogdanvuckovic.com/notes/brand-and-website.html) [03 ### What should your website actually do? A practical guide to the decisions that belong before the brief. Read the guide](https://bogdanvuckovic.com/notes/website-purpose.html) [04 ### When persuasion becomes noise A closer look at restraint, trust, and the boundary between persuasion and pressure. Read the essay](https://bogdanvuckovic.com/notes/sell-by-camouflage.html) [05 ### Leads are down. Has anyone tried becoming one? The CRO wants bad news early. The CMO was just curious. The CEO’s plan depends on two people having coffee. Read the essay](https://bogdanvuckovic.com/notes/leads-are-down.html) [06 ### What I mean by website strategy A buyer wants something to forward to a colleague. Which link would you send, and what would you write above it? Read the essay](https://bogdanvuckovic.com/notes/website-strategy.html) [07 ### What website operations looks like between launches A smaller photograph, a two-year-old article and an unexpected change to the front page of a travel site. Read the essay](https://bogdanvuckovic.com/notes/website-operations.html)
 
-05 / An independent project
+05 / Independent projects
+
+## Thunder & Pepper
+
+What did the Slavs bring to the Balkans, and what did they find here? I look for clues in everyday life in Serbia, from a tale about a saint whose chariot makes thunder to the two words we use for pepper.
+
+[Can a plot of land come with a patron saint?](https://bogdanvuckovic.com/thunder-and-pepper/slava/)
+
+[Koja ti je slava po zemlji? (Srpski)](https://bogdanvuckovic.com/grom-i-biber/slava/)
 
 ## D.I.C.E.
 
-Chance opens. The bearing is yours.
+When I get stuck on a creative problem, I can ask AI for ten new ideas and get ten versions of the one I’m stuck on. I built D.I.C.E. to help me spot what I’ve missed and suggest one thing I can try right away.
 
-An object, a condition, a constraint. Five arbitrary words become one hash, and the hash deals the same cards on every machine. What happens next is judgement.
-
-Seed / Reading / Result
-
-[Explore D.I.C.E.](https://bogdanvuckovic.com/dice.html)
+[What should I change before I send this proposal?](https://bogdanvuckovic.com/dice.html#ai-prompt)
 
 A good place to start
 

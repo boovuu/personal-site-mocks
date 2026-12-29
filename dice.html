@@ -118,6 +118,11 @@
 ]
 </script>
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/dice.md">
+<style>
+#ai-prompt{scroll-margin-top:18px}
+#ai-prompt:not(:target) .proposal,#ai-prompt:target .regular-intro{display:none}
+#ai-prompt .proposal{max-width:44ch}
+</style>
 </head><body>
 <!-- shared navigation -->
 <header class="site-header">
@@ -181,8 +186,12 @@
   </symbol><symbol id="m-edge" viewBox="0 0 30 200">
     <rect x="6" y="5" width="18" height="190" rx="9" fill="none" stroke="currentColor" stroke-width="2"/>
     <line x1="15" y1="12" x2="15" y2="188" stroke="currentColor" stroke-width="12" stroke-dasharray="1 3.4"/>
-  </symbol></svg><div class="dice-head"><header><div class="kicker">An independent project / Direct Intuition Creative Engine</div><h1>D.I.C.E.</h1><p class="lede">Chance opens.<br><em>The bearing is yours.</em></p>
-<p>Bring a question and five words. Your chat runs the draw in its own code environment, then reads it with you.</p>
+  </symbol></svg><div class="dice-head"><header id="ai-prompt"><div class="kicker">An independent project / Direct Intuition Creative Engine</div><h1>D.I.C.E.</h1><div class="proposal">
+<p class="lede">What should I change before I send this proposal?</p>
+<p>Copy the command below into an AI chat that can open links and run code. When it asks how it can help, try the question above or use your own.</p>
+</div>
+<p class="lede regular-intro">Chance opens.<br><em>The bearing is yours.</em></p>
+<p class="regular-intro">Bring a question and five words. Your chat runs the draw in its own code environment, then reads it with you.</p>
 <button id="ritualBtn" type="button">Copy “run the dice”</button>
 <p class="copy-help" id="ritualHint" role="status">Paste the command into a chat that can run code.</p>
 <p class="protocol"><a id="ritualLink" href="https://gist.githubusercontent.com/boovuu/42303606f20a52a02cd5ff5b69520ffe/raw/RITUAL.md">Read the instructions (.md)</a></p>

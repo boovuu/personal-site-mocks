@@ -97,7 +97,7 @@ def build():
         assert text.count('\n# ')+text.startswith('# ')==1 and len(text)>160,page
         target.write_text('---\n'+front+'---\n\n'+text+'\n\n[Original page]('+url+')\n')
         records.append({'@context':'https://schema.org','@id':url,'@type':'WebPage','name':title,
-                        'description':description,'url':url,'inLanguage':'en','encoding':{
+                        'description':description,'url':url,'inLanguage':soup.html.get('lang','en'),'encoding':{
                         '@type':'MediaObject','encodingFormat':'text/markdown','contentUrl':alternate}})
         if page.parts[0] in sections:
             sections[page.parts[0]].append(f'- [{title.split(" · Bogdan")[0]}]({alternate}): {description}')

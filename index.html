@@ -151,19 +151,6 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
 .note .go{grid-column:11/13;justify-self:end;white-space:nowrap}
 .note:hover{background:var(--sky);padding-left:16px;padding-right:16px}
 
-/* 05 dice */
-.dice{padding:0 0 168px}
-.dice .slot{grid-column:1/7;aspect-ratio:1/1}
-.dice .deal{position:absolute;left:12%;right:12%;bottom:14%;height:34%;z-index:2}
-.dice .txt{grid-column:8/13;align-self:center}
-.dice h2{margin-top:20px}
-.dice .tag{font:italic 300 30px/1.2 "Newsreader";margin-top:16px}
-.dice p.copy{margin-top:20px;color:var(--muted)}
-.seq{margin-top:28px;font:500 15px/1 "Instrument Sans";letter-spacing:.06em;white-space:pre;color:var(--muted)}
-.seq span{transition:color .3s,background .3s;padding:6px 0}
-.seq span.on{color:var(--white);background:var(--bit);padding:6px 8px}
-.dice .btn{margin-top:36px}
-
 /* contact + footer: deep blue, the engraved story */
 .end{position:relative;background:var(--deep);color:var(--cream);overflow:hidden}
 .end canvas.edges{position:absolute;left:0;right:0;top:0;height:120px;pointer-events:none;z-index:2}
@@ -197,8 +184,6 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
   .continue{right:40px}
   .poster.lead{grid-column:1/13;grid-row:auto}.poster.side{grid-column:span 6}
   .pcol{grid-column:span 12;margin-bottom:40px}
-  .dice .slot{grid-column:1/13}
-  .dice .txt{grid-column:1/13;margin-top:56px}
 }
 @media (max-width:720px){
   :root{--grid-margin:20px;--grid-gutter:12px}
@@ -238,9 +223,6 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
   .note .n{grid-row:1/4}
   .note h3,.note p,.note .go{grid-column:2/3;justify-self:start}
   .note h3{font-size:26px}
-  .dice{padding-bottom:112px}
-  .dice .slot,.dice .txt{grid-column:1/5}
-  .seq{font-size:14px}
   .contact{padding-top:128px}
   .contact h2,.contact p{grid-column:1/5}
   .foot{flex-direction:column}
@@ -392,6 +374,7 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
 <link rel="stylesheet" href="/assets/quiet-signals.css?v=1">
 <script src="/assets/quiet-signals.js?v=linkedin-gate-2" defer></script>
 <link rel="alternate" type="text/markdown" href="https://bogdanvuckovic.com/index.md">
+<link rel="stylesheet" href="/assets/balkan/projects.css">
 </head>
 <body>
 <!-- shared navigation -->
@@ -562,20 +545,56 @@ body:has(.site-menu-toggle:not([hidden])) > .site-header { position: fixed; }
     </div>
   </section>
 
-  <!-- 05 D.I.C.E. -->
-  <section class="dice" id="dice">
-    <div class="wrap grid">
-      <figure class="slot rv"><canvas data-slot="slot-05" data-focus="0.3,0.5" aria-hidden="true"></canvas><div class="deal"><canvas data-gen="deal" aria-hidden="true"></canvas></div></figure>
-      <div class="txt">
-        <p class="kicker label">05 / An independent project</p>
-        <h2 class="serif rv">D.I.C.E.</h2>
-        <p class="tag rv">Chance opens. The bearing is yours.</p>
-        <p class="copy rv">An object, a condition, a constraint. Five arbitrary words become one hash, and the hash deals the same cards on every machine. What happens next is judgement.</p>
-        <p class="seq rv" id="seq"><span>Seed</span>   /   <span>Reading</span>   /   <span>Result</span></p>
-        <a class="btn ink rv" href="dice.html">Explore D.I.C.E.</a>
+  <!-- 05 Independent projects -->
+  <section id="projects" aria-labelledby="projects-label">
+    <div id="projekti">
+      <div class="sectionLine">
+      <p class="kicker label" id="projects-label">05 / <span lang="en">Independent projects</span><span lang="sr-Latn" hidden>Lični projekti</span></p>
+      <div class="languages" hidden role="group" aria-label="Language">
+      <button type="button" data-language="en" lang="en" aria-pressed="true">English</button><button type="button" data-language="sr" lang="sr-Latn" aria-pressed="false">Srpski</button>
+      </div>
+      </div>
+      <div class="pair">
+      <a class="project" id="history" href="/thunder-and-pepper/slava/" data-sr="/grom-i-biber/slava/">
+      <figure class="leaf">
+      <svg viewBox="124 330 1080 520" aria-hidden="true">
+      <image href="/assets/balkan/map.svg" x="0" y="0" width="1800" height="1394" preserveAspectRatio="none"/>
+      <g class="water"><text x="230" y="598" transform="rotate(34 230 598)"><tspan class="en">Adriatic Sea</tspan><tspan class="sr">Jadransko more</tspan></text></g>
+      <text x="757" y="606" class="region"><tspan class="en">THE BALKANS</tspan><tspan class="sr">BALKAN</tspan></text>
+      <g class="city">
+      <circle cx="604" cy="483" r="6"/><text x="622" y="489"><tspan class="en">Belgrade</tspan><tspan class="sr">Beograd</tspan></text>
+      <circle cx="462" cy="661" r="6"/><text x="480" y="686">Dubrovnik</text>
+      <circle cx="1115" cy="795" r="6"/><text x="1101" y="784" text-anchor="end">Istanbul</text>
+      <circle cx="752" cy="826" r="6"/><text x="772" y="820"><tspan class="en">Thessaloniki</tspan><tspan class="sr">Solun</tspan></text>
+      </g>
+      <g class="focus">
+      <circle cx="469.62" cy="474.37" r="19" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <circle cx="469.62" cy="474.37" r="10"/>
+      <text x="469" y="439" text-anchor="middle">Vranjak</text>
+      </g>
+      <g transform="translate(1026 436)" fill="#192c50" stroke="#192c50" stroke-width="1.6">
+      <text y="-56" stroke="none" text-anchor="middle" font-size="23"><tspan class="en">N</tspan><tspan class="sr">S</tspan></text>
+      <circle r="29" fill="none"/><path d="M0 -46 7 -7 38 0 7 7 0 46 -7 7 -38 0 -7 -7Z" fill="#f8f2dd"/>
+      <path d="M0 -46 7 -7 0 0ZM0 0 38 0 7 7ZM0 0 0 46 -7 7ZM0 0 -38 0 -7 -7Z"/>
+      </g>
+      </svg>
+      </figure>
+      <div class="category"><span lang="en">Balkan history in stories and maps</span><span lang="sr-Latn" hidden>Istorija Balkana kroz priče i mape</span></div>
+      <h2 class="serif"><span lang="en">Thunder &amp; Pepper</span><span lang="sr-Latn" hidden>Grom i biber</span></h2>
+      <p><span lang="en">What did the Slavs bring to the Balkans, and what did they find here? I look for clues in everyday life in Serbia, from a tale about a saint whose chariot makes thunder to the two words we use for pepper.</span><span lang="sr-Latn" hidden>Šta smo doneli na Balkan, a šta smo nasledili od ljudi koje smo ovde zatekli? Tražim tragove u priči o Svetom Iliji koji tera kola po nebu i u tome što za isti začin kažemo i papar i biber.</span></p>
+      <div class="entry"><span class="smallLabel"><span lang="en">First story</span><span lang="sr-Latn" hidden>Prva priča</span></span><span class="linkName"><span lang="en">Can a plot of land come with a patron saint?</span><span lang="sr-Latn" hidden>Koja ti je slava po zemlji?</span> <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a class="project" id="dice" href="/dice.html#ai-prompt">
+      <figure class="slot"><canvas data-slot="slot-05" data-focus="0.3,0.5" aria-hidden="true"></canvas><div class="deal"><canvas data-gen="deal" aria-hidden="true"></canvas></div></figure>
+      <div class="category"><span lang="en">A creative exercise for your AI chat</span><span lang="sr-Latn" hidden>Kreativna vežba uz AI</span></div>
+      <h2 class="serif">D.I.C.E.</h2>
+      <p><span lang="en">When I get stuck on a creative problem, I can ask AI for ten new ideas and get ten versions of the one I’m stuck on. I built D.I.C.E. to help me spot what I’ve missed and suggest one thing I can try right away.</span><span lang="sr-Latn" hidden>Kad se vrtim ukrug oko neke ideje, tražim od AI-ja deset novih. Ponekad dobijem svoju u deset varijanti. Napravio sam D.I.C.E. da mi skrene pažnju na ono što mi je promaklo i predloži šta odmah mogu da probam.</span></p>
+      <div class="entry"><span class="smallLabel"><span lang="en">Try D.I.C.E. with this question</span><span lang="sr-Latn" hidden>Isprobaj D.I.C.E. na ovom pitanju</span></span><span class="linkName"><span lang="en">What should I change before I send this proposal?</span><span lang="sr-Latn" hidden>Šta da promenim pre nego što pošaljem ponudu?</span> <span aria-hidden="true">↗</span></span></div>
+      </a>
       </div>
     </div>
   </section>
+  <script src="/assets/balkan/projects.js"></script>
 
   <!-- CONTACT + FOOTER on the engraved story -->
   <section class="end" id="contact">
@@ -882,10 +901,6 @@ window.SLOTS = {"slot-01": "/assets/home/perspective-ed3d1dc87d.jpg", "slot-02":
   document.querySelectorAll('canvas[data-gen]').forEach(cv => new Bitmap(cv, {
     gen: gens[cv.dataset.gen], set: 'block', fg: cv.dataset.gen === 'deal' ? '--white' : '--bit',
     cs: s => cv.dataset.gen === 'deal' ? (s ? 6 : 8) : 6, mouseR: 0 }));
-
-  /* ---------- D.I.C.E. sequence ---------- */
-  const seq = [...document.querySelectorAll('#seq span')];
-  if (!RM) setInterval(() => { const k = Math.floor((performance.now() / 7000 % 1) * 3.2); seq.forEach((s, i) => s.classList.toggle('on', i === Math.min(2, k))); }, 300);
 
   /* ---------- reasons toggle ---------- */
   const rb = document.getElementById('reasons'), rs = document.getElementById('reasonsState');
