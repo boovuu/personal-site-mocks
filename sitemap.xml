@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bogdanvuckovic.com/</loc><lastmod>2026-12-27</lastmod><priority>1.0</priority></url>
+  <url><loc>https://bogdanvuckovic.com/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://bogdanvuckovic.com/work/website-workspace.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://bogdanvuckovic.com/work/hybrid-publishing.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://bogdanvuckovic.com/atlas/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -10,7 +10,7 @@
   <url><loc>https://bogdanvuckovic.com/notes/quartermaster.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://bogdanvuckovic.com/notes/sell-by-camouflage.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://bogdanvuckovic.com/notes/website-purpose.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bogdanvuckovic.com/dice.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bogdanvuckovic.com/dice.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://bogdanvuckovic.com/dice-story.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://bogdanvuckovic.com/workbench.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://bogdanvuckovic.com/archive.html</loc><lastmod>2026-12-24</lastmod><priority>0.4</priority></url>
@@ -26,4 +26,6 @@
   <url><loc>https://bogdanvuckovic.com/notes/leads-are-down.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://bogdanvuckovic.com/notes/website-operations.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bogdanvuckovic.com/notes/website-strategy.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://bogdanvuckovic.com/grom-i-biber/slava/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bogdanvuckovic.com/thunder-and-pepper/slava/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
