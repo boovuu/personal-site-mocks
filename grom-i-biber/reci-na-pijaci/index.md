@@ -56,7 +56,7 @@ Sremac opisuje jutro u romanu. Iz tog prizora znamo kada se trgovac zahvaljuje. 
 
 Dubrovnik · 1394.
 
-Šta je pisar zabeležio uz haljinu, a preskočio uz začin?
+Šta je pisar zabeležio uz tuniku, a preskočio uz začin?
 
 Četiri košulje, malo bibera u ubrusu, pa jastuk. Tim redom.
 
@@ -64,17 +64,17 @@ Dubrovkinja Maruša se na povratku iz Svete zemlje teško razbolela. Na galiji s
 
 Uz njen testament sačuvan je popis stvari koje je imala na brodu. Tu sam našao i onaj ubrus.
 
-Koliko li je vredelo to malo bibera? Za Marušin ne znam. U jednoj fusnoti našao sam koliko su Dubrovčani četrdeset četiri godine kasnije izdvojili za biber koji su poklonili poslanicima vojvode Radoslava Pavlovića. Deset perpera.
+Koliko li je vredelo to malo bibera? Za Marušin ne znam. U jednoj fusnoti našao sam podatak o drugom biberu. Četrdeset četiri godine kasnije Dubrovčani su poslanicima vojvode Radoslava Pavlovića poklonili biber vredan deset perpera.
 
 A kako ga je Maruša zvala? U popisu piše *de pipere modicum in una tobalea*. Malo bibera u jednom ubrusu. Mogao sam isto tako da prevedem i „malo papra“.
 
 Naš *papar* potiče od latinskog *piper*. Reč *biber* stigla nam je preko turskog. Ako bih sudio samo po onom *pipere*, rekao bih da je Maruša tražila papar. Ali na latinskom su u popisu i košulje i jastuk.
 
-Malo dalje u popisu vidi se koliko je malo nedostajalo da čujemo još nekoga osim pisara. Uz jednu haljinu stoji *tunica que dicitur codmaniça*. Haljina koju zovu *codmaniça*.
+Malo dalje u popisu vidi se koliko je malo nedostajalo da čujemo još nekoga osim pisara. Uz jednu tuniku stoji *tunica que dicitur codmaniça*. Tunika koju zovu *codmaniça*.
 
 Za biber mi je zafalilo samo ono „koji zovu“.
 
-[Vuk Karadžić, Srpski rječnik (1852), str. 69 i 675. Digitalna NBS, Narodna biblioteka Srbije](https://digitalna.nb.rs/view/URN:NB:RS:SD_9DEC1C3600EED0C622AE737B757C2503)
+[Vuk Karadžić, Srpski rječnik (1852), str. 61 i 675. Digitalna NBS, Narodna biblioteka Srbije](https://digitalna.nb.rs/view/URN:NB:RS:SD_9DEC1C3600EED0C622AE737B757C2503)
 
 Kod Vuka se s jedne reči lepo prelazi na drugu. Uz biber kaže da uporediš s paprom, a s papra te vraća na biber. U današnjem turskom rečniku tražio sam *biber* i našao papriku. Za crni biber trebalo je da potražim *karabiber*.
 
@@ -82,13 +82,13 @@ Vratio sam se na početak Marušinog popisa. Pre četiri košulje, u jednom kov�
 
 ### Beleška i izvori
 
-Nella Lonza je objavila latinski prepis testamenta. U njemu je navedeno nekoliko ubrusa. Ne znamo gde je Maruša nabavila začin niti je li htela da ga proda. Poklon iz 1438. govori koliko je vredela ta pošiljka. Današnja turska značenja ne govore kojim se imenom začin prodavao 1394.
+Nella Lonza je objavila latinski prepis testamenta. U njemu je navedeno nekoliko ubrusa. Reč *capitale* Lonza prevodi kao „jastuk“, uz ogradu u belešci 60. Nedoumicu izazivaju dve reči koje slede, *cum dimidio*, „i po“. Ne znamo gde je Maruša nabavila začin niti je li htela da ga proda. Poklon iz 1438. govori koliko je vredela ta pošiljka. Današnja turska značenja ne govore kojim se imenom začin prodavao 1394.
 
 - [Nella Lonza, Dubrovnik Annals 23, str. 61–63, svedočenje, testament i popis](https://hrcak.srce.hr/file/327699#page=25)
-- [Ista studija na hrvatskom, str. 105, beleške 59–67, haljina, pamuk i dar poslanicima](https://hrcak.srce.hr/file/285317#page=11)
+- [Ista studija na hrvatskom, str. 105, beleške 59–67, tunika, pamuk i dar poslanicima](https://hrcak.srce.hr/file/285317#page=11)
 - [Hrvatski jezični portal, papar](https://hjp.znanje.hr/index.php?id=eFZiXxI%3D&show=search_by_id)
 - [Hrvatski jezični portal, biber](https://hjp.znanje.hr/index.php?id=dlxgXA%3D%3D&show=search_by_id)
-- [Vuk Karadžić, Srpski rječnik (1852), str. 69 i 675, Digitalna NBS, Narodna biblioteka Srbije](https://digitalna.nb.rs/view/URN:NB:RS:SD_9DEC1C3600EED0C622AE737B757C2503)
+- [Vuk Karadžić, Srpski rječnik (1852), str. 61 i 675, Digitalna NBS, Narodna biblioteka Srbije](https://digitalna.nb.rs/view/URN:NB:RS:SD_9DEC1C3600EED0C622AE737B757C2503)
 - [Türk Dil Kurumu, biber, Capsicum annuum](https://sozluk.gov.tr/gts?ara=biber)
 - [Isti rečnik, karabiber, Piper nigrum](https://sozluk.gov.tr/gts?ara=karabiber)
 
@@ -118,7 +118,7 @@ Baš tih godina u pismima sarajevske trgovačke porodice Budimlić može se prat
 
 ### Beleška i izvori
 
-Za majčin inventar i poreklo pamuka u dubrovačkoj trgovini oslonac je Lonzina studija. Za Skoplje i Sarajevo čitamo pregled Vasilja Popovića. Pisma o robi koja je išla u dva smera potiču iz različitih godina. Nema podatka da je pamuk iz tih pošiljki završio u pamuklijama u Mačvi ili Jadru.
+Jakuša je konac i platno pomenula u oporuci. O njoj i o poreklu pamuka kojim su Dubrovčani trgovali piše Nella Lonza. Za Skoplje i Sarajevo čitamo pregled Vasilja Popovića. Pisma o robi koja je išla u dva smera potiču iz različitih godina. Nema podatka da je pamuk iz tih pošiljki završio u pamuklijama u Mačvi ili Jadru.
 
 - [Nella Lonza, str. 105 i beleške 65–66, tri libre i trgovina pamukom](https://hrcak.srce.hr/file/285317#page=11)
 - [Vuk Karadžić, Srpski rječnik iz 1852, pamuk, pamuklija i pamučar, str. 673](https://digitalna.nb.rs/attach/NBS/RukopisiIKnjige/SD_9DEC1C3600EED0C622AE737B757C2503/output.pdf#page=673)
