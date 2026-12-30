@@ -140,6 +140,8 @@
 <p><strong><code>GET /pages/{id}</code></strong> returns one source. Use <code>work-hybrid-publishing</code> to <a href="/api/v1/pages/work-hybrid-publishing">read the full case</a>. The <code>text</code> field contains Markdown and <code>url</code> is the address to cite.</p>
 <p><strong><code>GET /pages</code></strong> lists the collection without a search term. Open the <a href="/api/v1/pages">page list</a> and use <code>limit</code> to choose between 1 and 20 items. Follow the cursor just as you would for a search.</p>
 <p>The <a href="/openapi.json">OpenAPI specification</a> lists the parameters, response fields and error codes for all three requests.</p>
+<p><strong>Find an essay by title.</strong> Say you remember the piece about the email a salesperson writes around a link. A <a href="/api/v1/search?query=website%20strategy&amp;limit=3">search for website strategy</a> brings up several pages. Look for <a href="/notes/website-strategy.html">What I mean by website strategy</a> in the results.</p>
+<p>Now <a href="/api/v1/search?query=What%20I%20mean%20by%20website%20strategy&amp;limit=1">search for the full title</a>. Compare the first <code>id</code> from each request. You can use <code>notes-website-strategy</code> to <a href="/api/v1/pages/notes-website-strategy">read the essay directly</a>.</p>
 </section>
 <section id="client"><h2>Use the Node.js client</h2>
 <p>The <a href="https://www.npmjs.com/package/bogdanvuckovic-cli">bogdanvuckovic-cli package on npm</a> includes a command-line tool and a JavaScript SDK with TypeScript declarations. With Node.js 22 or later, search the full portfolio from your terminal.</p>

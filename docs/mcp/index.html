@@ -143,7 +143,9 @@
 <p>Ask your MCP client, “Which system supplies apartment data and which one publishes the city guides? Show me the source.”</p>
 <p>To reproduce the search yourself, call <code>search_docs</code> with <code>{"query":"hybrid publishing","limit":1}</code>. The first result should be <a href="/work/hybrid-publishing.html">One website, two publishing systems</a>.</p>
 <p>Pass that result’s exact URL to <code>get_page</code>. In the section on each system’s responsibilities, you can verify that Sanity supplies apartment content and Webflow handles editorial guides. Cite the case study itself.</p>
-<p>For a repeatable test with only two cases, change the server URL to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. The <a href="/sandbox/">sandbox guide</a> gives the expected responses.</p>
+<p>Try a second question on the public server. “Did a story about a railway station really take the place of a story about a market? Quote the sentence that settles it.”</p>
+<p>Call <code>search_docs</code> with <code>{"query":"website operations","limit":1}</code>. Pass the URL of <a href="/notes/website-operations.html">What website operations looks like between launches</a> to <code>get_page</code>. Under “The thing I save before I start”, I explain that I made up the market and the station. The <a href="/work/hybrid-publishing.html#bulk-changes">image audit and the checks on card order</a> were real.</p>
+<p>To repeat the first question with just two case studies, change the server URL to <code>https://bogdanvuckovic.com/sandbox/mcp</code>. The <a href="/sandbox/">sandbox guide</a> gives the expected responses. The essay is only available on the public server.</p>
 </section>
 <section id="troubleshoot"><h2>Check the connection</h2>
 <p><strong>A browser shows 405.</strong> Opening the server address in a tab sends a GET request. The server accepts JSON-RPC requests over POST. Paste the URL into your MCP client, or try <a href="/api/v1/search?query=hybrid%20publishing&amp;limit=1">the same search in a browser</a>.</p>

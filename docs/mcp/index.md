@@ -52,7 +52,11 @@ To reproduce the search yourself, call `search_docs` with `{"query":"hybrid publ
 
 Pass that result’s exact URL to `get_page`. In the section on each system’s responsibilities, you can verify that Sanity supplies apartment content and Webflow handles editorial guides. Cite the case study itself.
 
-For a repeatable test with only two cases, change the server URL to `https://bogdanvuckovic.com/sandbox/mcp`. The [sandbox guide](https://bogdanvuckovic.com/sandbox/) gives the expected responses.
+Try a second question on the public server. “Did a story about a railway station really take the place of a story about a market? Quote the sentence that settles it.”
+
+Call `search_docs` with `{"query":"website operations","limit":1}`. Pass the URL of [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.html) to `get_page`. Under “The thing I save before I start”, I explain that I made up the market and the station. The [image audit and the checks on card order](https://bogdanvuckovic.com/work/hybrid-publishing.html#bulk-changes) were real.
+
+To repeat the first question with just two case studies, change the server URL to `https://bogdanvuckovic.com/sandbox/mcp`. The [sandbox guide](https://bogdanvuckovic.com/sandbox/) gives the expected responses. The essay is only available on the public server.
 
 ## Check the connection
 

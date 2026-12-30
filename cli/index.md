@@ -29,6 +29,10 @@ Open a terminal in the folder where you saved the file. Run `node portfolio.mjs 
 
 Run `node portfolio.mjs search "hybrid publishing"`. The first result should describe a website running two publishing systems. Look for its `id` in the JSON.
 
+How could replacing one photograph change the order of a list of city guides? Run `node portfolio.mjs search "website operations"` and look for [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.html).
+
+Copy the essay’s `id` into the next command. Run `node portfolio.mjs get notes-website-operations` to read what I save before I touch the first image.
+
 To browse by page, run `node portfolio.mjs list`. If the response contains a `next_cursor` value, add it to the end of the command to get the next set of results. Leave private information out of searches.
 
 ## Read a case

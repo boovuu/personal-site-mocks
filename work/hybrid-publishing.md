@@ -69,6 +69,8 @@ Images copied from another content system can bring unnecessary file weight into
 
 At this scale, preserving the content includes preserving its behaviour. A CMS edit can affect a list sorted by modification time. I compared the rendered card order, image references and localised text around bulk changes, with recovery material retained before the updates.
 
+In [What website operations looks like between launches](https://bogdanvuckovic.com/notes/website-operations.html), I use two imaginary city guides to show how replacing a photograph can put a two-year-old story back at the top of the page.
+
 On a site like this, [website operations](https://bogdanvuckovic.com/about/#website-operations) often means working backwards. I trace what a reader sees back to the source content, then work with the people responsible for each system to make and check the change.
 
 ## My contribution within a shared platform.

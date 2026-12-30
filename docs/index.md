@@ -54,6 +54,10 @@ The base URL for all three requests is `https://bogdanvuckovic.com/api/v1`.
 
 The [OpenAPI specification](https://bogdanvuckovic.com/openapi.json) lists the parameters, response fields and error codes for all three requests.
 
+**Find an essay by title.** Say you remember the piece about the email a salesperson writes around a link. A [search for website strategy](https://bogdanvuckovic.com/api/v1/search?query=website%20strategy&limit=3) brings up several pages. Look for [What I mean by website strategy](https://bogdanvuckovic.com/notes/website-strategy.html) in the results.
+
+Now [search for the full title](https://bogdanvuckovic.com/api/v1/search?query=What%20I%20mean%20by%20website%20strategy&limit=1). Compare the first `id` from each request. You can use `notes-website-strategy` to [read the essay directly](https://bogdanvuckovic.com/api/v1/pages/notes-website-strategy).
+
 ## Use the Node.js client
 
 The [bogdanvuckovic-cli package on npm](https://www.npmjs.com/package/bogdanvuckovic-cli) includes a command-line tool and a JavaScript SDK with TypeScript declarations. With Node.js 22 or later, search the full portfolio from your terminal.
