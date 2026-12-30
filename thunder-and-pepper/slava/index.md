@@ -1,6 +1,6 @@
 ---
 title: "Who inherits the slava? · Thunder & Pepper"
-description: "Slavko Ristić inherited one slava from his father. A second followed when he bought land. Fourteen stories about family, property and the patron saints of the Balkans."
+description: "Slavko Ristić inherited his first slava from his father. He began celebrating a second when he bought land. Sixteen stories about family, property and slava, with a map and sources."
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/slava/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/slava/"
 ---
@@ -31,6 +31,8 @@ When a son inherits both the house and the slava from his father, it’s hard to
 12. [Who keeps the accounts on St George’s Day?](https://bogdanvuckovic.com/thunder-and-pepper/slava/#juraj)
 13. [What the priest had to pay](https://bogdanvuckovic.com/thunder-and-pepper/slava/#novo-brdo)
 14. [The east side of the house](https://bogdanvuckovic.com/thunder-and-pepper/slava/#temelj)
+15. [What did the “pop” take home?](https://bogdanvuckovic.com/thunder-and-pepper/slava/#pop)
+16. [Well, kume, now we’re kumovi](https://bogdanvuckovic.com/thunder-and-pepper/slava/#kum)
 
 ## 01. Can a plot of land come with a slava?
 
@@ -469,6 +471,128 @@ Filipović gives separate accounts for Kožuhe and Vranjak. He records uninvited
 - [Filipović · Rade’s fourth slava in Vranjak, p. 101](https://bastina.anubih.ba/server/api/core/bitstreams/a0c4641a-d641-45c7-9f2e-98584beb0da4/content#page=104)
 - [Milićević · The account from Temnić, p. 97](https://pretraziva.rs/show/godisnjica-nikole-cupica/1877-01-01/121)
 - [D. Demić · Viminacium 12 (2001), pp. 255, 260–261 and note 8](https://www.paundurlic.com/radovi/slava_u_mlavi.htm)
+
+## 15. What did the “pop” take home?
+
+Luka near Bor and Dejan near Vlasotince · 1906 and 2018
+
+I still don’t know whether Petar came to Slavko’s slava, the annual celebration of his family’s patron saint. But when I started reading about what guests do at a slava, I found myself turning back a page. I thought the priest had already cut the ritual bread. How did the knife end up in a guest’s hands?
+
+In Luka, a village near Bor, the oldest guest takes home a whole quarter of the ritual bread. We even know how the host sees him off. He comes out with a bottle of wine and offers everyone one last glass in the yard. There’s one more sentence I wish I could find in that account. What does the guest do with the bread when he gets home?
+
+Nikola Kasapić, a schoolteacher, described how the villagers bake two loaves for the slava. The host takes one to the priest at church. When he gets back, the family sets the other at the head of the table. The oldest guest scores it, pours wine over it and breaks it with the host. They share three pieces among the guests. The fourth he keeps for himself.
+
+And what do they call that guest? Pop. The same word they use for a priest.
+
+Well into lunch, the same man stands up and asks God to help both the host and his guests. He remembers the sheep, the other livestock, even the people away from home on the road that day. All that in a single toast. As for the bread, all we know is that he takes it home.
+
+### Who gives the better blessing?
+
+More than a century after the teacher’s account appeared in print, the ethnologist Dejan Krstić sat down with Tihomir Stanojević, a retired dyer in the village of Dejan near Vlasotince. He was known locally as Dika Dejanac. When Dika described a slava, he mostly spoke of how his own family celebrated it.
+
+In Dika’s family they call the man who cuts the bread the kolačar. He might be the oldest guest, or the first to arrive. Sometimes the host asks one man and he points to another.
+
+> “Go on, he’s older than I am, and he’s got a way with words.”
+
+He’s the one who can give a better blessing. He hollows out two spots in the loaf, one for a lit candle, the other for a glass of wine. He wishes the host’s children joy and prays that his livestock will multiply. When they lift the bread, the candle flame leaves a mark on the ceiling.
+
+If he’s forgotten his knife, the host lends him his own and warns him, with a straight face, that next time he’ll have to pay.
+
+He needs three more men to break the bread. Neither the host nor anyone in the household can help. All four have to be guests. First the kolačar and the man opposite him break the loaf in two. Then each of them breaks his half with another guest. Now each man holds a quarter. Their places around the table form a cross.
+
+At the end the kolačar sets one piece aside for himself.
+
+> “I’ll take this with me when I go home.”
+
+So who’s paying whom? As Dika puts it, the kolačar wants to “get paid for the job”. Krstić says the quarter is his reward.
+
+### How did the four guests divide the loaf?
+
+The kolačar and the guest opposite him break the loaf in two. Each holds one half.
+
+Each man breaks his half with another guest. Now everyone holds a quarter. In pairs, they offer each other the bread to kiss.
+
+The kolačar sets one quarter aside to take home. He cuts the other three into smaller pieces and everyone present takes one.
+
+### For someone who didn’t come
+
+In the villages of Dragačevo, hosts would sometimes send a departing guest off with something from the table for someone who’d stayed at home. The account doesn’t say what food they sent. In Divič, on the Romanian bank of the Danube, we even know how many slices of slava bread they cut for people to take home. One slice for every plate they packed for a guest to take home.
+
+Maybe someone in Luka was waiting at home for a taste of the bread too. The teacher doesn’t say. But while I was looking for the person that quarter might have been meant for, I came across a toast that blesses both houses and even the road between them.
+
+The toast is given at a slava. And who brought the bread the blessing is said over? A guest.
+
+### A note on the sources
+
+1. Tihomir R. Đorđević, Kroz naše Rumune, VIII, Srpski književni glasnik XVI, no. 9, 1 May 1906. [Page 693](https://archive.org/details/SrpskiKnjizevniGlasnik.V.16/page/n712/mode/1up) introduces the teacher and the two loaves. [Page 694](https://archive.org/details/SrpskiKnjizevniGlasnik.V.16/page/n713/mode/1up) tells us who takes a quarter home, whom he prays for and how the host sees the guests off. The original reads “u Lukama”.
+
+2. Dejan Krstić, Običaji na slavama i zavetinama u selu Dejan kod Vlasotinca, Folkloristika 8/1–2 (2023). See [p. 213](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=3) for the interview on 30 June 2018 and the limits of this account. The choice of guest and his words appear on [pp. 216–217](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=6). Accent marks have been omitted in the quotations.
+
+3. The same article, [pp. 218–219](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=8). Krstić describes exactly how four guests break the loaf. Dika’s remark about getting paid explains why the kolačar takes a piece. What he does with it at home remains an open question.
+
+4. Snežana Šaponjić-Ašanin, [Gostoprimstvo u čačanskom i dragačevskom kraju](https://zbornik.cacakmuzej.org.rs/files/nmcacak_zbornik_33.pdf#page=141), 2003, pp. 116–117. Nina V. Aksić, [Terminologija ishrane u obrednoj praksi vezanoj za krsnu slavu kod Srba u Dunavskoj klisuri (Rumunija)](https://izdanja.filfak.ni.ac.rs/casopisi/2021/download/3589_79c34aabf9b103a4abc3fb50229bc22f#page=5), 2021, p. 13. The account from Divič describes slices for the guests. In Belobreška pieces are kept in the house.
+
+## 16. Well, kume, now we’re kumovi
+
+Velika Hoča and the villages around Doboj · Accounts published in 1941 and 2021
+
+A slava is the day a family celebrates its patron saint. With the house full of guests, how do you spot the kum, the family’s sponsor at a wedding or baptism? In Velika Hoča you only had to look at where everyone sat.
+
+In Nikola Dolašević’s house in Velika Hoča, the children were allowed into the guest room for the ritual known as dizanje slave, when those at the table lifted a plate of boiled wheat. His granddaughter Olivera Radić remembered who sat at the head of the table on St Nicholas’s Day. Always the kum.
+
+Grandfather breaks the ritual bread with him. He gives each guest a piece. Grandmother puts a quarter in a sieve and carries it to the naćve, the wooden trough where the bread dough is kneaded.
+
+Towards the end of supper the kum is served wine. Three times he drinks, three times they top up his glass. When he drains it, he holds it high and follows it with his eyes, a wish for plenty and prosperity. His toast asks God to repay the host for everything he’s spent on the slava.
+
+In Prizren, Petar Kostić noted who gives the first toast. He writes, “the kum or the oldest guest”. Around Čačak and in Dragačevo the host breaks the bread with his kum or a good neighbour. If a neighbour can break the bread too, what makes a kum a kum?
+
+### Whose kum will you be?
+
+In the villages around Doboj, families settled an important part of the wedding arrangements at a slava. A man had already agreed to be the couple’s sponsor at their wedding. Now they had to say in front of everyone who else would take on the obligations of kumstvo, this bond of kinship. Vukašin Sirovina’s account of the custom appeared in 1941.
+
+The man asking him to be kum brings a special loaf to his slava. On top sits a flask of rakija, a fruit brandy, decked with immortelle and basil. When it’s time to bring the loaf out to the guests, everyone stands.
+
+Suppose a father is asking on behalf of his son. The first time he names his son. The second time he includes everyone in the host’s household. The third time he takes in the host’s whole extended family. Each time the host puts his right hand to his chest, bows and accepts.
+
+A neighbour takes the loaf, or perhaps someone invited especially for his way with words. Slowly turning it in his hands, he first wishes good health, a good harvest and good fortune to the house where the dough was kneaded.
+
+> “Along the road this loaf has travelled, may all manner of herbs grow, above all basil and immortelle.”
+
+Then he wishes the same good things for the house the bread has come to. Immortelle and basil. The very herbs someone tied to the flask before setting out.
+
+The two kumovi kiss and break the bread into four pieces. They lay them out in a cross on a low table called a sinija. The man who gave the toast asks for one piece. When his third glass comes round, he sets a little cup of rakija on that piece, calls the hostess over and spreads his arms to show her how big a loaf he expects.
+
+That’s her cue to prepare a gift in return. When the visiting kum leaves, he’ll find a whole loaf in his bag alongside the other gifts, just like the one he brought.
+
+Now it’s the host’s turn to take a loaf to the other house for the slava there. They take turns, three visits apiece. Only on the first visit does anyone ask the question. When the bread comes to the table for the sixth time, the men greet each other with the words you’d have expected to hear on the very first day.
+
+> “Well, kume, now we’re kumovi…”
+
+### What was passed down with the kumstvo?
+
+In Sirovina’s account the wedding sponsor would also be godfather to the couple’s children. When he died, even his brother could carry on the bond in that part of the country. Around Čačak we meet a man who was the parents’ wedding sponsor, then their son’s godfather. When the son marries, they ask him to be his wedding sponsor too.
+
+There was also šišano kumstvo, a bond formed when the kum cut a child’s hair for the first time. Vuk Karadžić records that in Bosnia and Herzegovina this could make people of different faiths kumovi. His dictionary entry ends with the words “Šišano kumstvo is possible even without a pop.” Here pop means a priest.
+
+### How far does the blessing travel?
+
+Sirovina noticed how easily an outsider describing a slava could confuse two loaves. One came from the host’s oven. The other came with the kum. The toast we’ve just heard is spoken over that second loaf.
+
+Near Doboj we have the words spoken over the kum’s loaf, and we know which way the gift travels in return. In Luka we know the guest took a quarter home. Whether he said a blessing and shared it with his family, saved it or ate it for supper, we still don’t know.
+
+What I love most about that toast is that someone thought to wish for flowers along the road the kum takes to get there.
+
+### A note on the sources
+
+5. Olivera Radić, [memories of St Nicholas’s Day at her grandfather’s house in Velika Hoča](https://srpska.pravoslavie.ru/141259.html), published on 21 August 2021. In this family the children called their grandmother “majka”.
+
+6. Petar Kostić, [Svetoga — krsno ime — slava u Prizrenu](https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-6-godina-19311.pdf#page=50), 1931, p. 32, on the first toast. Šaponjić-Ašanin, [p. 115](https://zbornik.cacakmuzej.org.rs/files/nmcacak_zbornik_33.pdf#page=140), on the kum and the neighbour.
+
+7. Vukašin Sirovina, [Krsno ime u okolini Doboja](https://srbiubih.com/krsno-ime-u-okolini-doboja/), Etnologija II/1, Skopje, 1941, pp. 27–40. This account follows the 2017 transcription. The final greeting omits the alternative wording for a prijatelj, a relative by marriage, given in parentheses. For the custom in the villages west and southwest of Doboj, search the text for “кумовски крух”. For the return gift, search for “комадић за колачић”. The publication date tells us nothing about the age of the custom.
+
+8. Sirovina, in the same account, on the wedding sponsor. Snežana Šaponjić-Ašanin, [Svadba u službi obreda prelaza](https://zbornik.cacakmuzej.org.rs/files/zbornik/38/ZRNMC_38_16.pdf#page=23), section “Kum”. In a separate custom, a quarter of the loaf passes to the person taking responsibility for the [church’s next annual slava](https://www.spc-linz.at/verski-obicaji/krsna-slava/). These instructions say he shares it with his household.
+
+9. Vuk Stefanović Karadžić, [“Šišano kumstvo”](https://slavistik-portal.de/dicthub/dict-sgl.html?data=kardz_0869999), Srpski rječnik, third edition, Belgrade, 1898, digital transcription.
 
 An account from Temnić published in 1877 says explicitly that an heir takes on the slava of the person who left them the property. The older documents tell us who had to commemorate a parent or a founder. What I’m still looking for is a medieval deed that tells us whose slava the new owner had to celebrate.
 

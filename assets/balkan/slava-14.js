@@ -19,7 +19,7 @@
     let dest=location.hash
     if(!current && book.getBoundingClientRect().top<=113){
       const chapter=readerPosition()
-      const index=many(':scope > p',chapter).reduce((k,p,i)=>p.getBoundingClientRect().top<=112?i:k,-1)
+      const index=many(':scope > p,:scope > .narrative > p',chapter).reduce((k,p,i)=>p.getBoundingClientRect().top<=112?i:k,-1)
       dest='#read/'+chapter.id+(index<0?'':'/'+index)
       progress.hidden=false
       progress.value=Math.min(1,Math.max(0,(75-book.getBoundingClientRect().top)/Math.max(1,book.offsetHeight-innerHeight+75)))
@@ -44,7 +44,7 @@
     let target=selected?panel:at==='contents'?one('#contents'):null
     if(at==='read'){
       const chapter=pages.find(p=>p.id===id)||pages[0]
-      target=many(':scope > p',chapter)[Number(index)]||chapter
+      target=many(':scope > p,:scope > .narrative > p',chapter)[Number(index)]||chapter
     }
     if(current&&current===pages[0])one('details',current).open=true
     const hash=route()
@@ -90,4 +90,24 @@
     }
   })
   show(true)
+})();
+(()=>{
+ const diagram=document.querySelector('.lom')
+ if(!diagram)return
+ const controls=diagram.querySelector('.koraci')
+ const steps=[...controls.querySelectorAll('button')]
+ controls.hidden=false
+ steps.forEach((b,i)=>b.addEventListener('click',()=>{
+   diagram.dataset.korak=i
+   diagram.querySelector('#podela').textContent=b.dataset.caption
+   steps.forEach(step=>step.setAttribute('aria-pressed',String(step===b)))
+ }))
+ for(const trigger of document.querySelectorAll('.guest .ref')){
+   trigger.addEventListener('click',()=>{
+     const note=document.getElementById(trigger.getAttribute('aria-controls'))
+     note.closest('details').open=true
+     note.focus({preventScroll:true})
+     note.scrollIntoView({block:'center'})
+   })
+ }
 })()

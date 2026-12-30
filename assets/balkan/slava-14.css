@@ -188,3 +188,32 @@ main:not(.single) .ends,main:not(.single) .return,.single .finish,.single .shelf
 .sequence .finish a{padding:10px 0}
 @media(max-width:760px){.eyebrow{font-size:12px}.shelf .editor a,.shelf .editor p{grid-column:1}#read,article,article>p,.sequence .story-title{scroll-margin-top:65px}}
 @media(max-width:374px){.sequence .story-title{font-size:39px}.sequence .finish{font-size:14px}}
+.lom{margin-top:1.25rem;text-align:center;background:#f2ebdc;padding:1.2rem .6rem .6rem}.lom svg{width:100%;max-width:349px;margin:1rem auto;display:block}
+.lom svg text{font:500 13px var(--sans),Arial,sans-serif} .koraci{display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem}
+.koraci button{color:var(--red);border:1px solid #b68c70;border-radius:5px;padding:.62rem .85rem;cursor:pointer;background:transparent;min-height:44px}
+.koraci [aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}.lom p{font:470 1rem/1.57 var(--sans),Arial,sans-serif;margin:1rem auto .5rem;max-width:470px;text-align:left}
+#hleb path{transition:transform .3s ease,fill .3s ease;transform-origin:155px 129px}
+.lom[data-korak="0"] path:nth-child(1),.lom[data-korak="0"] path:nth-child(4){transform:translateY(-6px)}
+.lom[data-korak="0"] path:nth-child(2),.lom[data-korak="0"] path:nth-child(3){transform:translateY(6px)}
+.lom[data-korak="0"] path{stroke-width:0}
+.lom:not([data-korak="0"]) path:nth-child(1){transform:translate(4px,-4px)}
+.lom:not([data-korak="0"]) path:nth-child(2){transform:translate(4px,4px)}
+.lom:not([data-korak="0"]) path:nth-child(3){transform:translate(-4px,4px)}
+.lom:not([data-korak="0"]) path:nth-child(4){transform:translate(-4px,-4px)}
+.lom[data-korak="2"] #hleb path:nth-child(3){transform:translate(-12px,17px);fill:var(--red)}
+@media(max-width:480px){.koraci button{padding:.54rem .42rem;font-size:.79rem}.lom small{font-size:.63rem}.lom p{padding-inline:.32rem}}
+@media(prefers-reduced-motion:reduce){#hleb path{transition:none}}
+.guest .narrative > p{margin:0 0 .95em;scroll-margin-top:80px;text-wrap:pretty}
+.guest h3{font:400 clamp(30px,3vw,41px)/1.08 var(--serif);letter-spacing:-.03em;margin:1.3em 0 .58em;text-wrap:balance}
+.guest blockquote{font-style:italic;margin:.85em 0}
+.guest .extra{margin:1.6em 0;border-block:1px solid var(--rule)}
+.guest .extra summary,.guest .sources summary{padding:16px 0;font:550 16px/1.35 var(--sans);color:var(--red)}
+.guest .extra p:not(#podela){font:400 clamp(19px,1.55vw,22px)/1.45 var(--serif);margin:.85em 0}
+.guest .sources p{margin:0 0 1.18em;scroll-margin-top:85px;overflow-wrap:anywhere}
+.guest .sources p:focus{outline:1px solid var(--red);outline-offset:6px}
+.guest .sources a{display:inline;margin:0;text-underline-offset:2px}
+.guest .ref{color:var(--red);font:600 13px var(--sans);background:none;border:0;cursor:pointer;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}
+.guest sup{vertical-align:super;line-height:0}
+.lom .koraci[hidden]{display:none}
+.lom svg text{font:500 13px var(--sans)}
+.guest .koraci button{font-family:var(--sans)}

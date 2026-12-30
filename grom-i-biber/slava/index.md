@@ -1,6 +1,6 @@
 ---
 title: "Ko nasleđuje slavu? · Grom i biber"
-description: "Slavko Ristić je prvu slavu nasledio od oca. Drugu je počeo da slavi kad je kupio zemlju. Četrnaest priča o porodici, imanju i slavi, sa mapom i izvorima."
+description: "Slavko Ristić je prvu slavu nasledio od oca. Drugu je počeo da slavi kad je kupio zemlju. Šesnaest priča o porodici, imanju i slavi, sa mapom i izvorima."
 canonical: "https://bogdanvuckovic.com/grom-i-biber/slava/"
 source: "https://bogdanvuckovic.com/grom-i-biber/slava/"
 ---
@@ -31,6 +31,8 @@ Kad sin nasledi od oca i kuću i slavu, teško je razabrati šta je s čim došl
 12. [Ko polaže račune na Jurjevo?](https://bogdanvuckovic.com/grom-i-biber/slava/#juraj)
 13. [Šta je pop Bogdan morao da plati](https://bogdanvuckovic.com/grom-i-biber/slava/#novo-brdo)
 14. [S istočne strane kuće](https://bogdanvuckovic.com/grom-i-biber/slava/#temelj)
+15. [Šta je „pop“ odneo kući?](https://bogdanvuckovic.com/grom-i-biber/slava/#pop)
+16. [Kume, sad smo kumovi](https://bogdanvuckovic.com/grom-i-biber/slava/#kum)
 
 ## 01. Koja ti je slava po zemlji?
 
@@ -471,6 +473,128 @@ Filipović odvojeno opisuje Kožuhe i Vranjak. U Vranjaku beleži dolazak nezvan
 - [Filipović · Rade Mrkonjić i Gornji Skugrić, str. 101](https://bastina.anubih.ba/server/api/core/bitstreams/a0c4641a-d641-45c7-9f2e-98584beb0da4/content#page=104)
 - [Milićević · Beleške iz Temnića, str. 97](https://pretraziva.rs/show/godisnjica-nikole-cupica/1877-01-01/121)
 - [D. Demić · Viminacium 12 (2001), str. 255, 260–261 i nap. 8](https://www.paundurlic.com/radovi/slava_u_mlavi.htm)
+
+## 15. Šta je „pop“ odneo kući?
+
+Luka kod Bora i Dejan kod Vlasotinca · 1906. i 2018.
+
+Je li Petar došao Slavku na slavu, još ne znam. Ali kad sam počeo da čitam šta sve gost radi na slavi, na jednom mestu sam morao da se vratim stranicu unazad. Učinilo mi se da je sveštenik već prerezao kolač. Otkud sad nož u rukama gosta?
+
+Sa slave u selu Luka kod Bora najstariji gost ponese kući čitavu četvrtinu kolača. Znamo čak i kako ga domaćin ispraća. Izađe s bocom vina i ponudi goste da u dvorištu popiju još po jednu. Tu mi u zapisu nedostaje još jedna rečenica. Šta gost uradi s hlebom kad stigne kući?
+
+Učitelj Nikola Kasapić opisao je kako se u tom selu mese dva slavska kolača. Jedan domaćin nosi svešteniku u crkvu. Kad se vrati, na čelo sofre stave drugi. Njega zaseče najstariji gost, prelije ga vinom i prelomi s domaćinom. Tri komada podele gostima. Četvrti zadrži za sebe.
+
+Kako zovu tog gosta? Pop.
+
+Kad ručak odmakne, taj isti čovek ustane i zamoli Boga da pomogne i domaćinu i gostima. Pomene ovce, drugu stoku, pa i ljude koje je slava zatekla na putu. Toliko je stalo u jednu zdravicu. Za hleb znamo samo da ga nosi kući.
+
+### Ko bolje ume da blagosilja
+
+Više od jednog veka pošto je učiteljev opis izašao iz štampe, etnolog Dejan Krstić razgovarao je u selu Dejan kod Vlasotinca s penzionisanim bojadžijom Tihomirom Stanojevićem. U selu su ga zvali Dika Dejanac. Kad je opisivao slavu, uglavnom je pričao kako se slavilo kod njega u kući.
+
+Kod njih onoga ko reže kolač zovu kolačar. Može biti najstariji gost, može i onaj koji je prvi stigao. Domaćin ponekad zamoli jednog, a ovaj pokaže na drugog.
+
+> „Ajde, ovaj je postar od mene, ima i govor.“
+
+Taj ume bolje da izgovori blagoslov. Na kolaču izdubi dva mesta, jedno za upaljenu sveću, drugo za čašu vina. Poželi domaćinu da mu se deca raduju i da mu se množi stoka. Kad podignu kolač, plamen sveće ostavi trag na tavanici.
+
+Ako je zaboravio da ponese nož, domaćin mu pozajmi svoj i zapreti, tobože ozbiljno, da će drugi put morati da plati.
+
+Da bi prelomio kolač, potrebna su mu još trojica. Ne može da mu pomogne ni domaćin ni iko od ukućana. Sva četvorica moraju biti gosti. Prvo kolačar i čovek preko puta njega prelome hleb napola. Onda svaki od njih s još po jednim gostom prelomi svoju polovinu. Sad četvorica drže po četvrtinu. Raspoređeni su oko stola u obliku krsta.
+
+Na kraju kolačar odvoji jedan komad za sebe.
+
+> „Ovo kad si pođem kući, ću si ponesem.“
+
+I ko sad kome plaća? Po rečima kazivača, kolačar hoće da „naplati poso“. Krstić piše da mu ta četvrtina pripada kao nagrada.
+
+### Kako su četvorica podelila kolač?
+
+Kolačar i gost preko puta njega prelome kolač napola. Obojica drže po jednu polovinu.
+
+Svaki od njih s još po jednim gostom prelomi svoju polovinu. Sad svako drži četvrtinu. U parovima jedan drugom prinose hleb da ga poljube.
+
+Kolačar izdvaja jednu četvrtinu za kuću. Ostale tri iseče na manje komade i svako od prisutnih uzme po jedan.
+
+### Za nekoga ko nije došao
+
+U selima Dragačeva domaćini su na polasku znali da po gostu pošalju nešto sa stola onome ko je ostao kod kuće. Koja hrana, u zapisu ne piše. U Diviču, na rumunskoj obali Dunava, znamo i koliko se kriški slavskog kolača seklo za poneti. Koliko tanjira spreme gostima, toliko i kriški.
+
+Možda je i u selu Luka neko kod kuće čekao da proba kolač. Učitelj nam to nije ostavio u zapisu. Ali sam tražeći kome je ta četvrtina mogla biti namenjena naišao na zdravicu u kojoj se blagosiljaju obe kuće, čak i put između njih.
+
+Izgovara se na slavi. A hleb za koji se govori doneo je gost.
+
+### Beleška i izvori
+
+1. Tihomir R. Đorđević, Kroz naše Rumune, VIII, Srpski književni glasnik XVI, 9, 1. maj 1906. [Str. 693](https://archive.org/details/SrpskiKnjizevniGlasnik.V.16/page/n712/mode/1up) o učitelju i dva kolača. Na [str. 694](https://archive.org/details/SrpskiKnjizevniGlasnik.V.16/page/n713/mode/1up) piše ko nosi četvrtinu, za koga se moli i kako domaćin ispraća goste. U izvorniku stoji „u Lukama“.
+
+2. Dejan Krstić, Običaji na slavama i zavetinama u selu Dejan kod Vlasotinca, Folkloristika 8/1–2 (2023). O razgovoru od 30. juna 2018. i granicama svedočenja vidi [str. 213](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=3). Izbor gosta i njegove reči na [str. 216–217](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=6). U priči su izostavljeni znaci za naglasak.
+
+3. Isti rad, [str. 218–219](https://folkloristics.org/pdf/2023/2.%202.%20Krstic%20Folkloristika%208_1-2_2023.pdf#page=8). Krstić precizno opisuje kako četiri gosta lome kolač. Izraz o naplati objašnjava zašto ga kolačar uzima. Šta zatim čini kod kuće ostaje otvoreno.
+
+4. Snežana Šaponjić-Ašanin, [Gostoprimstvo u čačanskom i dragačevskom kraju](https://zbornik.cacakmuzej.org.rs/files/nmcacak_zbornik_33.pdf#page=141), 2003, str. 116–117. Nina V. Aksić, [Terminologija ishrane u obrednoj praksi vezanoj za krsnu slavu kod Srba u Dunavskoj klisuri (Rumunija)](https://izdanja.filfak.ni.ac.rs/casopisi/2021/download/3589_79c34aabf9b103a4abc3fb50229bc22f#page=5), 2021, str. 13. U Diviču se govori o kriškama za goste, u Belobreški o komadićima koje čuvaju u kući.
+
+## 16. Kume, sad smo kumovi
+
+Velika Hoča i okolina Doboja · Zapisi objavljeni 1941. i 2021.
+
+Kako se prepozna kum kad se na slavi okupi puna kuća gostiju? U Velikoj Hoči bilo je dovoljno da pogledaš gde ko sedi.
+
+U kući Nikole Dolaševića u Velikoj Hoči decu su puštali u gostinsku sobu kad se dizala slava. Njegova unuka Olivera Radić zapamtila je ko je na Nikoljdan sedeo u vrhu sofre. Uvek kum.
+
+Deda s njim prelomi kolač. Svakom gostu da po parče. A četvrtinu baka stavi u sito i odnese u naćve, drveno korito u kojem se mesi hleb.
+
+Pred kraj večere kum dobije vino. Triput pije, triput mu dolivaju. Kad isprazni čašu, digne je uvis i pogleda za njom, za berićet i napredak. U zdravici želi da Bog domaćinu nadoknadi sve što je za slavu potrošio.
+
+U Prizrenu je Petar Kostić zabeležio i ko drži prvu zdravicu. Piše „kum ili najstariji gost“. U čačanskom i dragačevskom kraju domaćin lomi kolač s kumom ili s dobrim komšijom. Ako i komšija može da prelomi kolač, šta onda kuma čini kumom?
+
+### Čiji ćeš biti kum?
+
+U selima oko Doboja jedan važan deo svadbenog dogovora obavljao se na slavi. Čovek je već pristao da bude venčani kum. Sad treba da se pred svima kaže koga će sve to kumstvo sutra obavezivati. Vukašin Sirovina ostavio nam je opis iz tog kraja, objavljen 1941. godine.
+
+Onaj ko traži kuma dođe mu na slavu s posebnim hlebom. Na njemu ploska rakije okićena smiljem i bosiljkom. Kad dođe red da se hleb iznese pred goste, svi ustanu.
+
+Otac, recimo, traži kuma za sina. Prvi put kaže sinovljevo ime. Drugi put kumstvom obuhvati svu čeljad u kući, treći put celu familiju. Domaćin svaki put stavi desnu ruku na grudi, pokloni se i prihvati.
+
+Hleb potom uzme komšija ili neko koga su naročito pozvali jer ume lepo da govori. Dok ga polako okreće, najpre poželi zdravlje, rod i sreću kući u kojoj je hleb umešen.
+
+> „Kojijem putem ovaj ljebac došo, tijem putem raslo svakovrsno bilje, a najviše bosilje i smilje.“
+
+A onda isto dobro poželi kući u koju je hleb stigao. I baš tim biljem, smiljem i bosiljkom, neko je pre polaska okitio plosku.
+
+Kumovi se poljube i prelome hleb na četiri dela. Slože ih na siniju u obliku krsta. Čovek koji je govorio zatraži jedan deo. Kad mu dođe treća čaša, na taj komad stavi fildžan rakije, pozove domaćicu i raširi ruke da joj pokaže koliki hleb očekuje.
+
+Domaćici je to poruka da spremi uzdarje. Kad kum pođe, u torbi će ga uz ostale darove čekati čitav hleb, isti takav kakav je doneo.
+
+Sad je na domaćinu red da o slavi ode u drugu kuću i tamo donese svoj kumovski hleb. Tako naizmenično, po tri puta svaki. Samo prvi put pitaju za kumstvo. Kad se hleb šesti put nađe na stolu, kumovi se pozdrave rečima koje bi čovek očekivao da čuje još prvog dana.
+
+> „E, kume, sad smo kumovi…“
+
+### Šta se nasleđivalo s kumstvom?
+
+Po Sirovininom zapisu, venčani kum krstiće i decu tog para. Kad umre, veza se u tom kraju mogla nastaviti i preko njegovog brata. U čačanskom kraju opet srećemo čoveka koji je kumovao roditeljima na venčanju, pa krstio sina, a zatim ga zovu da kumuje i na sinovljevoj svadbi.
+
+Postojalo je i šišano kumstvo. Kum detetu prvi put odseče kosu. Vuk beleži da su u Bosni i Hercegovini na taj način mogli da se okume i ljudi različitih vera. Odrednicu završava rečima „Šišano kumstvo može biti i bez popa“. Tu pop znači sveštenik.
+
+### Dokle stiže blagoslov?
+
+Sirovina je primetio koliko se lako dva hleba pomešaju kad neko sa strane opisuje slavu. Jedan je iz domaćinove peći. Drugi je došao s kumom. Zdravica koju smo upravo čuli govori se nad ovim drugim.
+
+Za kumovski hleb kod Doboja imamo i reči i put kojim se vraća uzdarje. Za četvrtinu iz Luke znamo da ju je gost poneo kući. Da li ju je tamo razdelio svojima uz blagoslov, sačuvao ili pojeo za večeru, još ne znamo.
+
+U celoj toj zdravici najviše mi se dopada što se čovek setio da i duž puta kojim kum dolazi nešto treba da procveta.
+
+### Beleška i izvori
+
+5. Olivera Radić, [sećanje na Nikoljdan kod dede u Velikoj Hoči](https://srpska.pravoslavie.ru/141259.html), objavljeno 21. avgusta 2021. U ovoj porodici deca su baku zvala „majka“.
+
+6. Petar Kostić, [Svetoga — krsno ime — slava u Prizrenu](https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-6-godina-19311.pdf#page=50), 1931, str. 32, o prvoj zdravici. Šaponjić-Ašanin, [str. 115](https://zbornik.cacakmuzej.org.rs/files/nmcacak_zbornik_33.pdf#page=140), o kumu i komšiji.
+
+7. Vukašin Sirovina, [Krsno ime u okolini Doboja](https://srbiubih.com/krsno-ime-u-okolini-doboja/), Etnologija II/1, Skoplje, 1941, str. 27–40. Korišćen je prepis iz 2017. U završnom pozdravu izostavljena je zagrada s oblikom za prijatelja. Za običaj u selima zapadno i jugozapadno od Doboja u tekstu potraži „кумовски крух“. Za uzdarje potraži „комадић за колачић“. Godina objave ne govori koliko je običaj star.
+
+8. Sirovina, isti tekst, o venčanom kumu. Snežana Šaponjić-Ašanin, [Svadba u službi obreda prelaza](https://zbornik.cacakmuzej.org.rs/files/zbornik/38/ZRNMC_38_16.pdf#page=23), odeljak „Kum“. Druga je prilika kada se četvrtinom kolača novom domaćinu predaje briga za narednu [hramovnu slavu](https://www.spc-linz.at/verski-obicaji/krsna-slava/). U tom uputstvu piše da je deli s ukućanima.
+
+9. Vuk Stefanović Karadžić, [„Šišano kumstvo“](https://slavistik-portal.de/dicthub/dict-sgl.html?data=kardz_0869999), Srpski rječnik, treće izdanje, Beograd, 1898, digitalni prepis.
 
 U belešci iz Temnića objavljenoj 1877. izričito piše da se s imanjem prima i krsno ime. Iz starijih isprava znamo ko je dužan da pominje roditelja ili ktitora. Još tražim srednjovekovnu ispravu u kojoj piše čiju slavu novi domaćin preuzima s kućom.
 
