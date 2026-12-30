@@ -11,7 +11,7 @@ I od koga? Slavko Ristić je prvu slavu nasledio od oca. Drugu je počeo da slav
 
 Bogdan Vučković · Grom i biber
 
-[English](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/slava/) · [PDF](https://bogdanvuckovic.com/grom-i-biber/slava/ko-nasledjuje-slavu.pdf)
+[English](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/slava/) · [PDF](https://bogdanvuckovic.com/grom-i-biber/slava/ko-nasledjuje-slavu.pdf?v=413212d)
 
 Kad sin nasledi od oca i kuću i slavu, teško je razabrati šta je s čim došlo. Zato su me najviše zanimale kuće u koje se uselio neko ko već ima svoju slavu.
 

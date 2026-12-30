@@ -11,7 +11,7 @@ And from whom? Slavko Ristić inherited his father’s slava, the family’s ann
 
 Bogdan Vučković · Thunder & Pepper
 
-[English](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/slava/) · [PDF](https://bogdanvuckovic.com/thunder-and-pepper/slava/who-inherits-the-slava.pdf)
+[English](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/slava/) · [PDF](https://bogdanvuckovic.com/thunder-and-pepper/slava/who-inherits-the-slava.pdf?v=413212d)
 
 When a son inherits both the house and the slava from his father, it’s hard to tell what goes with what. What happens when someone who already has a slava moves in?
 
