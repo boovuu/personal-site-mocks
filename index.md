@@ -131,6 +131,10 @@ What did the Slavs bring to the Balkans, and what did they find here? I look for
 
 [Ko prvi ulazi za Božić? (6 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/polozajnik/)
 
+[How did Maruša ask for pepper? (6 stories)](https://bogdanvuckovic.com/thunder-and-pepper/market-words/)
+
+[Kako je Maruša tražila biber? (6 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
+
 ## D.I.C.E.
 
 When I get stuck on a creative problem, I can ask AI for ten new ideas and get ten versions of the one I’m stuck on. I built D.I.C.E. to help me spot what I’ve missed and suggest one thing I can try right away.

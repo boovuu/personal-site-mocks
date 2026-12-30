@@ -13,6 +13,8 @@ Bogdan Vučković · Thunder & Pepper · Series two
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/polozajnik/)
 
+[Series three · How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/)
+
 ## Six stories about the first Christmas visitor
 
 1. [On the third day](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/#treci-dan)

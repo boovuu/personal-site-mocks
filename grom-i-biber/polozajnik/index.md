@@ -13,6 +13,8 @@ Bogdan Vučković · Grom i biber · Drugi serijal
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/polozajnik/)
 
+[Treći serijal · Kako je Maruša tražila biber?](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
+
 ## Šest priča o položajniku
 
 1. [Trećeg dana](https://bogdanvuckovic.com/grom-i-biber/polozajnik/#treci-dan)

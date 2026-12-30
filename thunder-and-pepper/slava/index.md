@@ -13,6 +13,8 @@ Bogdan Vučković · Thunder & Pepper
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/slava/) · [PDF](https://bogdanvuckovic.com/thunder-and-pepper/slava/who-inherits-the-slava.pdf?v=413212d)
 
+[Series three · How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/)
+
 [Series two · Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/)
 
 When a son inherits both the house and the slava from his father, it’s hard to tell what goes with what. What happens when someone who already has a slava moves in?

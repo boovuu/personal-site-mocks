@@ -11,6 +11,8 @@ U popisu prtljaga jedne Dubrovkinje iz 1394. piše čak i u šta je bio zavijen 
 
 Bogdan Vučković · Grom i biber · Treći serijal
 
+[English](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
+
 ## Od prve mušterije do Jakušine kuće
 
 1. [Od tebe sefte](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/#sefte)
