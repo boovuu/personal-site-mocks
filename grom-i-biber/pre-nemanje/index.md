@@ -1,13 +1,314 @@
 ---
-title: "Ko je Bodinu dao Rašku? · Grom i biber"
-description: "Kralj je u Skadru naredio da uhvate trojicu rođaka za njegovim stolom. Kad je došlo vreme da se bira naslednik, po vojsku se išlo u Rašku."
+title: "Odakle je došao Stefan Vojislav? · Grom i biber"
+description: "Gojislav je po glasu prepoznao oca koga je upravo oborio s konja. Ako je taj čovek rođen tek 1018, kako je već 1042. mogao da ima pet sinova u vojsci?"
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Ko je Bodinu dao Rašku?
+# Odakle je došao Stefan Vojislav?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
+
+Šta se dogodilo u Duklji između smrti Jovana Vladimira i pobede nad vojskom iz Drača?
+
+[Prošireni rodoslov](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-tree-sr.svg)
+
+Kad je Gojislav prepoznao oca po glasu, već ga je bio oborio s konja.
+
+Gonili su vizantijsku vojsku kroz Prapratnu, između Bara i Ulcinja. Kod potoka, na ulazu u šumu, otac i sin su naleteli jedan na drugog. Od krvi i blata nisu se prepoznali. Tek kad je čovek na zemlji povikao „Bože pomiluj, Bože pomiluj!“, Gojislav je sjahao i uhvatio ga za nogu da moli za oproštaj.[^sv1]
+
+U *Letopisu popa Dukljanina*, gde sam našao ovu priču, otac se zove Dobroslav.
+
+A čoveka koji je potukao tu vojsku vizantijski pisci znaju pod drugim imenom. Bio je to Stefan Vojislav, knez koji se izborio da Dukljom upravlja bez carevih činovnika. Po njemu danas celu porodicu zovemo Vojislavljevićima.
+
+Na rodoslovu koji sam crtao za priču o Bodinu i Vukanu stavio sam ga na sam vrh. Njegov sin Mihailo postao je kralj Duklje. Unuk Bodin je, po Letopisu, preko planina poveo vojsku u Rašku i tamo postavio dvojicu župana. Hteo sam da dodam još jedan red iznad njih. Od koga je Vojislav nasledio Duklju?
+
+Letopisac zna i ko je bio Dobroslavov otac i kuda je njegova majka putovala kad ga je rodila. Zna čak i ime mesta u kom se porodila. Da bih sve to upisao u rodoslov, morao bih nekako da objasnim koliko je godina imao onaj čovek u blatu kad ga je sin oborio s konja.
+
+## Kome je smetao knez Vladimir
+
+Kad od Vojislava krenem unazad, prvi dukljanski knez koga mogu da nađem i u Letopisu i kod Vizantinaca zove se Vladimir. Danas ga znamo kao Svetog Jovana Vladimira.[^sv2]
+
+Njegova zemlja je izlazila na Jadran i zahvatala ravnicu oko Skadarskog jezera. Ako od Bara kreneš obalom na jug, stići ćeš do Drača, velike vizantijske luke u današnjoj Albaniji. Jovan Skilica, vizantijski istoričar iz XI veka, pominje Vladimira dok objašnjava zašto se caru Vasiliju II toliko žurilo u Drač.
+
+Dok je Vladimir bio živ, piše Skilica, u Draču je bilo mirno.
+
+Vladimir je za ženu imao ćerku čoveka koji je sa Vizantijom ratovao decenijama. Bio je to bugarski car Samuilo. Kako je knez iz susedstva postao njegov zet, Skilica ne kaže.[^sv3]
+
+![Od Stona i Travunije na severozapadu, preko Boke kotorske i Duklje, do Drača i Prespanskih jezera na jugoistoku.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-region-sr.svg)
+
+Travunija, Duklja i susedni krajevi. Imena oblasti su orijentiri. Na karti su današnji obrisi obale i jezera.
+
+Po Letopisu, Samuilo je s vojskom ušao u Vladimirovu zemlju. Vladimir se sa svojim ljudima povukao na brdo Oblik, a Samuilo je ostavio deo vojske pod brdom i s ostatkom otišao da opseda Ulcinj. Kad se Vladimir predao, odveli su ga u okovima na Prespu, gde je bio carev dvor.
+
+Tamo je jednog dana careva kći zatražila od oca da sa sluškinjama siđe među zatvorenike da im opere glave i noge. Kod jednog se zadržala u razgovoru. Kad se vratila ocu, tražila je da joj baš tog sužnja da za muža.
+
+Letopisac je zove Kosara. Piše da su se njih dvoje zajedno vratili u zemlju kojom je Vladimir ranije vladao. Samuilo je poslao glasnike i Vladimirovom rođaku Dragimiru. Neka okupi ljude i ponovo preuzme Travuniju, kraj oko Trebinja, u zaleđu Dubrovnika.[^sv4]
+
+Kad je Samuilo umro 1014. godine, novi car je postao Kosarin brat Gavrilo Radomir.
+
+Godinama pre toga Samuilo je dao da se pogube njegov brat Aron i čitava Aronova porodica. Gavrilo je uspeo da izbavi jednog od njih, Aronovog sina Jovana Vladislava.
+
+U jesen 1015. godine, nepunu godinu pošto je postao car, Gavrilo Radomir je otišao u lov. Ubio ga je taj isti brat od strica i zauzeo presto.[^sv5]
+
+### Kosarin brat i brat od strica
+
+![Braća Samuilo i Aron. Gavrilo Radomir i Kosara su Samuilova deca, a Jovan Vladislav je Aronov sin. Kosara je Vladimirova žena.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-court-sr.svg)
+
+Plavo su označene ličnosti poznate i iz vizantijskih izvora. Za brak znamo i od Skilice. Ime Kosara nalazimo u Letopisu.
+
+Sad je Jovan Vladislav pozvao Vladimira da dođe na njegov dvor.
+
+Kosara je već izgubila brata. U Letopisu ona moli muža da je pusti da prva ode na dvor. Čovek koji joj je ubio brata dočekao ju je sa svim počastima. Po njenog muža poslao je glasnike sa zlatnim krstom, kao jemstvom da mu se ništa neće dogoditi.
+
+Vladimir je tražio drveni. Na takvom je, odgovorio je, stradao Hristos.
+
+Drveni krst su mu donela dvojica episkopa i jedan pustinjak. Vladimir je otišao na Prespu. Prema Letopisu, kad je izašao iz crkve, pred vratima su mu odrubili glavu. Bilo je to 22. maja, po uobičajenom datovanju 1016. godine.[^sv6]
+
+Skilica zna za zakletve, za crkvenog velikodostojnika koji je posredovao i za pogubljenje. O dva krsta ne piše. Njegova se priča nastavlja kod Drača. Jovan Vladislav je sada mogao da šalje vojsku na grad. Na kraju je i sam došao pod zidine i tu je 1018. poginuo.
+
+Te godine je vizantijski car Vasilije II dovršio osvajanje Bugarskog carstva. U Duklji već dve godine nije bilo Vladimira. Ne znamo ko je za to vreme upravljao njegovom zemljom. Ne znamo ni kako je car posle pobede uredio vlast u samoj Duklji.[^sv7]
+
+## Vojska je ostala na obali
+
+Na vest da je Jovan Vladislav mrtav, Dragimir je, po Letopisu, okupio vojsku i pošao da preuzme zemlju svojih predaka. Stigao je do Boke kotorske. Da bi prešao zaliv, bile su mu potrebne lađe.
+
+Kotorani su pripremili lađe. Poneli su i vino i hranu i pozvali ga na ručak na ostrvo Svetog Gavrila.
+
+U priči o Bodinu već sam jednom stigao do ručka na kojem su gosti završili u okovima. Ovde je domaćinima bilo važno koliko je ljudi s Dragimirom ušlo u čamac. Pošlo ih je svega nekoliko. Ostali sa obale nisu mogli da mu pomognu.
+
+Letopisac Kotoranima pripisuje vrlo određen račun. Dok je Dragimir živ, nad njima će opet vladati ista porodica. Ako ga ubiju, neće ostati niko od njegovih.
+
+Dragimir je uspeo da se skloni u crkvu. Isukao je mač i niko se nije usuđivao da uđe. Nekolicina se onda popela na krov, razvalila ga i odozgo ga ubila kamenjem i cepanicama. Vojska se razišla.
+
+Na spisku dukljanskih vladara lako bih mu našao mesto između Vladimira i Vojislava. U samom Letopisu nije uspeo ni da prebaci vojsku preko zaliva.[^sv8]
+
+## Stric ili brat
+
+Da vidim otkud Dragimiru uopšte pravo da traži Vladimirovu zemlju, vratio sam se na deobu koju pisac opisuje nekoliko glava ranije. Hvalimir je najstarijem sinu Petrislavu dao Zetu, Dragimiru Travuniju i Hum, a najmlađem Miroslavu Podgorje. Petrislav je zatim dobio sina Vladimira.
+
+Po tom računu Dragimir je Vladimiru stric. Tako ga pisac i zove kad opisuje kako ga je Samuilo pozvao da se vrati. U sledećoj glavi, čim Dragimir povede vojsku prema Kotoru, postaje Vladimirov brat.
+
+Proverio sam i latinski tekst. Na jednoj strani stoji *patruum*, na drugoj *frater*. Isti čovek, osam stranica razmaka.[^sv9]
+
+### Šta je Dragimir bio Vladimiru?
+
+**Stric · glava XXXVI**
+
+![Dragimir je Vladimiru stric, Dobroslav brat od strica.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-uncle-sr.svg)
+
+Ako je Dragimir stric, njegov sin Dobroslav je Vladimiru brat od strica.
+
+**Brat · glava XXXVII**
+
+![Ako je Dragimir Vladimiru brat, Dobroslav mu je sinovac.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-brother-sr.svg)
+
+Ako je Dragimir brat, njegov sin Dobroslav je Vladimiru sinovac. To se ne slaže sa ranijim stablom iz Letopisa.
+
+Za Petrislava postoji još jedan trag. Na olovnom pečatu je na grčkom ispisano ime Petra, arhonta Duklje. Neki istoričari su u tom Petru prepoznali Petrislava, Vladimirovog oca.
+
+Ali ni oko starosti pečata nema saglasnosti. Po jednom datovanju od Vladimira ga dele čitavi vekovi. A na njemu, uz Petrovo ime i zvanje, nema ni reči o sinu.[^sv10]
+
+## Dve ćerke i dete na putu
+
+Ako je verovati letopiscu, Kotorani su u računu izostavili jednu ženu.
+
+Dragimirova udovica se sa dve ćerke zaputila kući. Bila je trudna. Otac joj je bio veliki župan Raške, Ljutomir. Kad se vratila u svoj kraj, ni on više nije bio živ. Odatle je sa majkom pošla u Bosnu, kod svojih ujaka.
+
+Na tom putu, u mestu koje pisac zove Brusno, u Drinskoj župi, rodila je sina. Dala mu je ime Dobroslav.[^sv11]
+
+Odrastao je u Bosni. Rodbina ga je potom odvela u Dubrovnik. Tu se, prema istoj priči, oženio Samuilovom unukom i dobio pet sinova. Znam kako se zvao svaki od petorice. Kako se zvala žena koja je sa dve ćerke prešla toliki put, pisac mi nije rekao.
+
+Kad Dobroslav sledeći put stupa u priču, već jaše od mesta do mesta uz vizantijske službenike. Njima nasamo savetuje da budu što suroviji prema ljudima kojima sude. Čim ostane sa meštanima, pita ih dokle će to da trpe i podseća ih kako su nekad vladali njegovi preci.
+
+U času kad ga pobunjenici pozovu da preuzme zemlju, svih pet sinova već su vojnici.[^sv12]
+
+### Petorica u Letopisu
+
+![Dobroslavu Letopis pripisuje sinove Gojislava, Mihaila, Saganeka, Radoslava i Predimira. Samo Mihaila kao Stefanovog sina imenuje Skilica.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-sons-sr.svg)
+
+Letopisac svih pet pripisuje Dobroslavu. Skilica potvrđuje da je Mihailo sin Stefana Vojislava. U velikom rodoslovu te dve priče spaja upitnik.
+
+Sad možemo da se vratimo onom potoku.
+
+Dragimir je, po Letopisu, krenuo u Boku tek pošto je čuo da je bugarski car poginuo. To nas dovodi u 1018. godinu. Ako je udovica rodila Dobroslava još iste godine, on bi u vreme velikog vizantijskog pohoda na Duklju 1042. godine imao najviše dvadeset četiri godine.
+
+Koliko bi onda imao Gojislav? A koliko najmlađi od petorice?
+
+### Koliko bi godina imao Dobroslav?
+
+| Godina | Događaj | Uzrast |
+|---|---|---:|
+| 1018. | Rođenje na putu u Bosnu | 0 |
+| 1034. | Smrt Romana III | 16 |
+| 1040. | Prvi vizantijski pohod | 22 |
+| 1042. | Vojska kreće iz Drača | 24 |
+
+Brojevi daju najveći mogući uzrast po ovoj računici. Letopis ne navodi godinu rođenja.
+
+Istoričar Tibor Živković pokušao je da reši tu zagonetku. Šta ako je Dragimir imao dva sina? Stariji, Stefan Vojislav, bio bi iz ranijeg braka. Mlađi, Dobroslav, bio bi ono dete rođeno na putu za Bosnu. U Letopisu bi se njihove sudbine spojile.[^sv13]
+
+Tako bi godine mogle da se slože. Ali sad bih iznad Vojislava morao da nacrtam i jedan Dragimirov brak za koji mi pisac uopšte nije rekao da ga je bilo.
+
+## Otkud onda Vojislav
+
+Prvi put kad ga Jovan Skilica pomene po imenu, Stefan Vojislav je već begunac.
+
+Malo ranije Skilica beleži da se posle smrti cara Romana III, 1034. godine, Srbija odmetnula, pa se opet pokorila. U toj kratkoj vesti nema imena vođe. Istoričari je obično povezuju sa Stefanom Vojislavom.
+
+Iz nastavka saznajemo da je Stefan Vojislav, koga Skilica zove arhontom Srba, pobegao iz Carigrada. Vratio se iz zatočeništva, preuzeo vlast u zemlji Srba i odatle proterao carevog čoveka Teofila Erotika. To je bilo oko 1039. ili 1040. godine.[^sv14]
+
+Kuda se tačno vratio? Po komentaru uz srpski prevod Skilice, u Duklju. Predrag Komatina je, međutim, uporedio mesta na kojima Skilica pominje Srbiju sa onima na kojima govori o Duklji. Po njegovom čitanju, Vojislav je najpre zbacio carsku vlast u unutrašnjosti, u Srbiji, pa tek onda zavladao Dukljom.[^sv15]
+
+Ako je u pravu, u prethodnoj priči sam pratio unuka kako s primorja ide da osvoji Rašku, a njegov deda je do vlasti na primorju mogao doći s druge strane planina.
+
+O poreklu mi je najviše pomogao jedan pisac koji budućim vojskovođama objašnjava gde da ne uvode vojsku. Kekaumen navodi šta je u Duklji zapovedniku Drača uradio „Travunjanin Srbin“. U tom primeru ne piše kako se čovek zvao. Malo dalje, u priči o dubrovačkom zapovedniku koji je hteo da se okumi s njim, pominje Vojislava Dukljanina, gospodara u Zeti i Stonu.[^sv16]
+
+Kad se ta dva odlomka čitaju zajedno, ima razloga da Vojislavljevo poreklo tražimo oko Trebinja. Moguće je i da ga pisac povezuje s tim krajem zato što je tamo vladao. Nijedan pisac iz tog vremena ne kaže u kom se mestu rodio, ni ko mu je bio otac.
+
+## Šta je ostalo sinu
+
+Kad je do cara Mihaila IV u Solun stigla vest da je Stefan Vojislav uzeo zlato s jednog razbijenog broda, car je prvo pokušao da ga dobije natrag pismom. Vojislav mu nije ni odgovorio.
+
+Prva vojska koju je car poslao protiv njega oko 1040. stradala je u gudurama. Dve godine kasnije iz Drača je krenula druga vojska. Skilica kaže da je na pojedinim mestima put bio toliko uzan da dva konjanika nisu mogla da jašu uporedo.[^sv17]
+
+Na ulasku im se Vojislavljevi ljudi nisu isprečili. Pustili su ih da prođu. Dok su vojnici iz Drača palili polja i skupljali plen, za leđima su im zatvorili prolaze. Kad se vojska vraćala istim putem, sad još i sa zarobljenicima, na nju su sa visova počeli da valjaju stene.
+
+Letopisac opisuje drugačiju zamku. U njegovoj priči prvo se čuju rogovi i trube. Dobroslav je trojicu sinova poslao u brda, svakog sa po deset ljudi. Trebalo je da se rašire po vrhovima da se vojnicima u logoru učini da su opkoljeni. Dvojicu je zadržao kraj sebe. Jedan od njih bio je Gojislav.[^sv18]
+
+U zoru je počela potera. Kod potoka se Gojislav zaleteo na oca. Pošto ga je prepoznao, molio ga je da mu oprosti. Otac je ustao i mestu na kojem je zamalo poginuo od ruke svog sina dao ime Božja milost. Tako letopisac objašnjava otkud taj naziv u Prapratni.
+
+Kod Skilice nema ni Gojislava ni potoka. On mi je za rodoslov ostavio četiri reči. „Tada Mihailo, Stefanov sin…“
+
+Tu sam mogao da povučem punu liniju. I tu se vidi koliko je Vojislav postigao. Kad je pobegao iz Carigrada, morao je da protera carevog čoveka iz zemlje. Kad je umro, vlast je preuzeo njegov sin. Car je s Mihailom sklopio ugovor, dao mu počasno zvanje protospatara i ubrojao ga među prijatelje i saveznike Vizantije.[^sv19]
+
+Dvadesetak godina kasnije, 1072. godine, iz Skoplja su tom istom savezniku stigli glasnici. Ustanici su ga molili da im pošalje jednog od svojih sinova za cara.
+
+Mihailo im je poslao Bodina.[^sv20]
+
+## Izvori i beleške
+
+[^sv1]: **Kako je Gojislav prepoznao oca**
+
+    *Gesta regum Sclavorum* I, priredila i prevela Dragana Kunčer, 2009, glava XXXVIII. Ime mesta pisac objašnjava pričom o susretu kod potoka. Reči oca su iz prevoda. Ne postoji zapis razgovora iz vremena bitke. Dva sačuvana latinska rukopisa potiču iz XVII veka. O vremenu sastavljanja dela vodi se spor. Ovde se ime Dobroslav najpre odnosi na lik iz tog teksta.
+
+    [Letopis, str. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167) · [Dragana Kunčer o rukopisima, str. 8](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=2) · [Srpska enciklopedija o Vojislavljevićima](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici) · [Prethodna priča o Bodinu i Vukanu](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#bodin-i-vukan)
+
+[^sv2]: **Knez koga znamo kao Jovana Vladimira**
+
+    Skilica i latinski Letopis zovu ga Vladimir. U ovoj priči „pre Vojislava“ označava poznatog ranijeg vladara. Redosled na prestolu posle Vladimirove smrti ne umemo pouzdano da popunimo. Predanje o njegovom ocu i dedi izdvojeno je na crtežu.
+
+    [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Skilica, Vizantijski izvori III, str. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Duklja u Srpskoj enciklopediji](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^sv3]: **Drač i Samuilov zet**
+
+    Skilica vezuje mir u Draču za Vladimirovu vlast i izričito ga navodi kao Samuilovog zeta po kćeri. Prevod na str. 117 beleži Trimaliju i obližnje oblasti Srbije. Za razlike u čitanju geografskih imena videti Komatinu. Na karti su današnja obala i jezera. Oblasti su ispisane bez rekonstruisanih granica. Prespa označava kraj oko jezera.
+
+    [Skilica, str. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Nastavak odlomka, str. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Komatina, Srbija i Duklja u delu Jovana Skilice, str. 159–186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=1) · [Natural Earth, obala](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Natural Earth, jezera](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^sv4]: **Kosara u tamnici**
+
+    Letopis, glava XXXVI. Ime Kosara, pranje zatvorenika i razgovor s ocem potiču iz povesti sa obeležjima žitija. Pirivatrić navodi sličnosti sa drugom pričom, o Ašotu Taronitu i Samuilovoj ćerki Miroslavi, i razmatra varijante imena. Ni godina Samuilovog pohoda ovde nije uzeta kao izvesna.
+
+    [Oblik i Ulcinj, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Predaja, str. 127](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=143) · [Kosara, str. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145) · [Povratak, str. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Pirivatrić o paraleli](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^sv5]: **Dvojica braće od strica**
+
+    Kod Skilice se ime Gavrila Radomira javlja u više oblika, uključujući Radomir Roman. Spasavanje Aronovog sina prethodi ubistvu u lovu. Godine smrti Samuila i Gavrila Radomira i srodstvo provereni su i u odrednici o Gavrilu Radomiru.
+
+    [Skilica, Aronov sin, str. 76–77](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=48) · [Promena vlasti, str. 108–109](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=64) · [Gavrilo Radomir, Srpska enciklopedija](https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilo-radomir)
+
+[^sv6]: **Drveni krst i datum pogubljenja**
+
+    Zlatni i drveni krst, Kosarin raniji odlazak i dvojica episkopa sa pustinjakom pripadaju Letopisu. On daje dan i mesec. Za 1016. sledim Pirivatrića. Skilica beleži prekršenu zakletvu i posredovanje bugarskog arhiepiskopa. U rukopisima se njegovo ime razlikuje.
+
+    [Letopis, str. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149) · [Prespa, str. 135](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=151) · [Dan smrti, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Skilica, str. 118 i nap. 134–135](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Pirivatrić o datumu](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^sv7]: **Posle smrti dvojice vladara**
+
+    Za smrt Jovana Vladislava pred Dračem videti Skilicu i napomene 155–156. Izvori se razilaze oko toga kako je poginuo. Slom Bugarskog carstva 1018. daje vremenski okvir. Način na koji je vizantijska vlast uređena u unutrašnjosti i u Duklji ne može se izjednačiti bez dodatnog dokaza.
+
+    [Skilica, str. 123](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=71) · [Vasilije II, Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/bazilije-ii) · [Komatina, zaključak, str. 186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=28)
+
+[^sv8]: **Ručak na ostrvu Svetog Gavrila**
+
+    Letopis, glava XXXVII. Dragimir polazi da preuzme zemlju svojih predaka. Na ostrvu pogine dok mu je vojska još na obali. U ovoj verziji nema čina kojim je uveden u vlast u Duklji. I motiv napadača znamo iz reči koje im je pripisao pisac.
+
+    [Dolazak u zaliv, str. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [Ručak i smrt, str. 141](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=157)
+
+[^sv9]: **Isti Dragimir u dve glave**
+
+    Po glavama XXXIV i XXXV Hvalimirovi sinovi su Petrislav, Dragimir i Miroslav. Vladimir je Petrislavov sin. U glavi XXXVI stoji *patruum regis Vladimiri*, u XXXVII *frater beati Vladimiri*. Dve mogućnosti u crtežu prikazuju kako se menja stepen srodstva ako drugu reč shvatimo doslovno. Nijedno tumačenje samo po sebi ne daje ime oca Stefana Vojislava.
+
+    [Hvalimirova deca, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Vladimirov otac, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Latinski, str. 130](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=146) · [Prevod, str. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Latinski, str. 138](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=154) · [Prevod, str. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155)
+
+[^sv10]: **Petar sa pečata i Petrislav iz Letopisa**
+
+    U Leksikonu crnogorskih dinastija uz arhonta Petra izložena su različita mišljenja o vremenu njegove vladavine i o poistovećivanju sa Petrislavom. Bojan Novaković u napomeni 47 navodi još ranije datovanje Nikosa Ikonomidisa, u VII ili rani VIII vek, naspram starijeg predloga X–XI veka. Ovde se oslanjam na objavljena čitanja i raspravu o pečatu. Petrovo ime nije dodato na mesto Vladimirovog oca.
+
+    [CANU, odrednica o Petru](https://leks.canu.ac.me/web/lcd.php?OID=6234) · [Bojan Novaković, Duklja u spisu De administrando imperio, str. 84, nap. 47](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=10)
+
+[^sv11]: **Od Raške do Brusna**
+
+    Letopis donosi dve kćeri, trudnoću, Ljutomira, put ka ujacima i ime Brusno u Drinskoj župi. Dete se zove Dobroslav. Ostavljam otvoreno i gde je tačno bilo Brusno i može li se priča o tom rođenju pripisati Stefanu Vojislavu. Na karti zato nema oznake Vojislavljevog rodnog mesta.
+
+    [Letopis, str. 141](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=157) · [Latinski oblik imena mesta, str. 140](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=156)
+
+[^sv12]: **Pet sinova**
+
+    U prevodu stoji Raguzij, odnosno Dubrovnik, i Mihalja za vladara koga zovemo Mihailo. Pripovest o podsticanju pobune daje Letopis. Na početku rata kod pisca su presudne reči *qui iam iuvenes et milites strenui erant*. Pisac ih već vidi kao mlade ljude vične borbi.
+
+    [Brak, sinovi i pobuna, str. 143](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=159) · [Latinski, str. 144](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=160) · [Prevod, str. 145](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=161)
+
+[^sv13]: **Koliko je mogao imati godina**
+
+    Račun 1042 − 1018 = 24 proverava šta se događa ako čoveka rođenog posle Dragimirove smrti poistovetimo sa ocem petorice ratnika i letopisni boj sa pohodom 1042. Ni 1018. kao godina rođenja ni 1042. kao datum Gojislavljevog susreta ne stoje u Letopisu. Tibor Živković u knjizi *Portreti srpskih vladara*, 2006, str. 92–98, razmatra i dva braka i mogućnost zajedničkog imena. U svojoj rekonstrukciji razdvaja sinove. To je predlog istoričara. Odrednica o Vojislavljevićima upozorava da porodičnu vezu s Vladimirom ne potvrđuju pouzdani nezavisni izvori.
+
+    [Živković, bibliografski zapis knjige](https://books.google.com/books?id=d-KTAAAACAAJ) · [Skilica, str. 123](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=71) · [Petorica ratnika, str. 145](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=161) · [Vojislavljevići, Srpska enciklopedija](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^sv14]: **Begunac iz Carigrada**
+
+    Skilica prvo beleži odmetanje Srbije posle smrti Romana III i njeno ponovno potčinjavanje. Ime vođe se tu ne nalazi. Tek uz brodolom stoje Stefan Vojislav, zvanje arhonta Srba, bekstvo iz Carigrada i proterivanje Teofila Erotika. Zato se odvajaju pretpostavljena uloga 1034–1036. i izričiti pomen oko 1039/40. Ne znamo Teofilovo tačno ovlašćenje ni gde je stolovao.
+
+    [Skilica, str. 156–157](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Komentar o Teofilu, str. 158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [Komatina, str. 173](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=15)
+
+[^sv15]: **Odakle je počeo ustanak**
+
+    U izdanju *Vizantijskih izvora* III urednički naslov iznad odlomka i komentar u napomeni 250 upućuju na Duklju. Predrag Komatina razlikuje Skiličinu Srbiju od Duklje. Prema njegovoj rekonstrukciji Vojislav je najpre preuzeo vlast u Srbiji. Tu raspravu o mestu ustanka treba odvojiti od pitanja gde se rodio.
+
+    [Urednički naslov, str. 156](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Komentar, str. 158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [Predrag Komatina, početak rada](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=1) · [Zaključna rekonstrukcija, str. 186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=28)
+
+[^sv16]: **Travunjanin i Dukljanin**
+
+    Kekaumen daje dva primera u vojničkim savetima. U prvom protivnika dračkog zapovednika Mihaila naziva Travunjaninom Srbinom. U drugom pominje Vojislava Dukljanina, u prevodu Bojislava, kao toparha, lokalnog gospodara u Zeti i Stonu. Komentar razmatra da li prva oznaka govori o rođenju ili o vlasti. U drugom primeru pominje se skoro rođeni sin, bez imena.
+
+    [Kekaumen, str. 210–211 i komentar](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=115) · [Ponuda kumstva, str. 212–213](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116) · [Skilica o istom protivniku, str. 160–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90)
+
+[^sv17]: **Dva pohoda**
+
+    Pohodi pripadaju različitim vladavinama. Za Mihaila IV vojsku vodi Georgije Provata. Pod Konstantinom IX Monomahom drugu vojsku predvodi zapovednik Drača Mihailo. U priči nisu korišćene procene broja vojnika i poginulih, niti je povučena trasa kroz konkretan klanac.
+
+    [Zlato i pismo, str. 157–158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Odgovor i prvi pohod, str. 158–159](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [Drugi pohod, str. 160–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Komatina, str. 161–162](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=3)
+
+[^sv18]: **Rogovi, trube i potok**
+
+    Kod Skilice je u pitanju napad na povratku kroz tesnace. U Letopisu plan uključuje varku na okolnim visovima i napad na logor. To su odvojene pripovesti. Susret oca i sina i ime Božja milost potiču iz ove druge.
+
+    [Skilica, str. 161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Dobroslav deli zadatke, str. 147](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=163) · [Varka, str. 149](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=165) · [Potok i susret, str. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+[^sv19]: **Sin kome znamo oca**
+
+    Skilica izričito zove Mihaila Stefanovim sinom i naslednikom. Protospatar je u ovom kontekstu počasno dvorsko dostojanstvo. Precizna godina promene vlasti nije sigurna. Letopis na istom mestu u porodičnoj priči uvodi majku i petoricu sinova koji se dogovaraju o deobi. Na donjem delu velikog crteža sačuvane su grane, ograde i izvori iz priče o Bodinu.
+
+    [Skilica, str. 162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=91) · [Podela po Letopisu, str. 155–157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [Vojislavljevići](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici) · [Izvori za kasnije grane](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#bodin-i-vukan)
+
+[^sv20]: **Bodin kreće u Prizren**
+
+    Nastavljač Skiličine istorije razlikuje poziv upućen Mihailu od Bodinovog proglašenja za cara u Prizrenu 1072. Ustanici su mu dali ime Petar.
+
+    [Skiličin Nastavljač, str. 179–180](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=99) · [Nastavak, str. 180](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=100) · [Sima Ćirković, Bodin](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840)
+
+## Ko je Bodinu dao Rašku?
 
 Župan Vukan i dve grane dukljanske kraljevske kuće
 

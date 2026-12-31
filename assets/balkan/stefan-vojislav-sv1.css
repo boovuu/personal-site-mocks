@@ -1,0 +1,111 @@
+#stefan-vojislav{border-top:0;padding:clamp(33px,5.1vw,71px) 0 45px;width:min(calc(100% - 46px),665px)}
+#stefan-vojislav h1{font:400 clamp(46px,7vw,79px)/1.035 var(--serif);letter-spacing:-.045em;text-wrap:balance;margin:18px 0 .32em}
+#stefan-vojislav h1 i{white-space:normal}
+#stefan-vojislav .by{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 19px;font:500 14px/1.45 var(--sans);color:var(--mute);margin:0 0 33px}
+#stefan-vojislav .by a,#stefan-vojislav .plate a,#stefan-vojislav .back{color:var(--rust);text-decoration:underline;text-underline-offset:3px}
+#stefan-vojislav .narrative{font:400 clamp(21px,2.65vw,25px)/1.51 var(--serif);letter-spacing:-.007em}
+#stefan-vojislav .narrative p:first-child::first-letter{float:none;color:inherit;font-size:inherit;line-height:inherit;padding:0}
+#stefan-vojislav .quote{font-style:italic;color:var(--rust);font-size:1.24em;line-height:1.3}
+#stefan-vojislav sup{font:500 .55em/0 var(--sans);vertical-align:super}
+#stefan-vojislav sup a{display:inline-block;padding:12px 7px 12px 5px;scroll-margin-top:34vh;color:var(--rust)}
+#stefan-vojislav sup a:hover,#stefan-vojislav sup a:target{background:#efd7a2}
+#stefan-vojislav aside{scroll-margin-top:89px;margin:55px auto 42px}
+#stefan-vojislav aside h2{font-size:clamp(36px,5.3vw,49px);margin:10px 0 24px}
+#stefan-vojislav details{border-top:1px solid var(--line);margin:0;scroll-margin-top:84px}
+#stefan-vojislav details:last-child{border-bottom:1px solid var(--line)}
+#stefan-vojislav summary{display:grid;grid-template-columns:36px 1fr 22px;align-items:baseline;list-style:none;font:400 clamp(20px,2.65vw,24px)/1.28 var(--serif);padding:17px 0;color:var(--ink)}
+#stefan-vojislav summary::-webkit-details-marker{display:none}
+#stefan-vojislav summary span,#stefan-vojislav summary:after{font:500 14px var(--sans);color:var(--rust)}
+#stefan-vojislav summary:after{content:'+';font-size:22px;text-align:right}
+#stefan-vojislav details[open] summary:after{content:'−'}
+#stefan-vojislav details[open] summary,#stefan-vojislav details a{color:var(--rust)}
+#stefan-vojislav details p{color:var(--ink);margin-left:36px}
+#stefan-vojislav details ul{margin-left:36px;padding:0;list-style:none}
+#stefan-vojislav .back{display:inline-block;margin:8px 0 22px 36px;font-size:14px;color:var(--mute)}
+#stefan-vojislav .bottom{border:0;padding:0;gap:9px}
+#bodin-i-vukan{border-top:1px solid var(--line);padding-top:64px}
+#bodin-i-vukan #bv-title{font:400 clamp(42px,6vw,72px)/1.065 var(--serif);margin:18px 0;letter-spacing:-.035em;text-wrap:balance}
+#bodin-i-vukan #bv-title i{display:block;color:var(--rust);white-space:normal}
+#stefan-vojislav h1 i{display:block;color:var(--rust)}
+#stefan-vojislav .by{gap:6px 16px}
+#stefan-vojislav .by a,#stefan-vojislav .by button,#stefan-vojislav figcaption a,#stefan-vojislav .actions a,#sv-dialog .controls>*{font:500 15px/1.35 var(--sans);color:var(--rust);padding:9px 0;text-decoration:underline;text-underline-offset:3px}
+#stefan-vojislav .subhead{font-size:clamp(22px,3.3vw,31px);line-height:1.24;color:var(--mute);font-style:italic;margin:0 0 20px;text-wrap:balance}
+#stefan-vojislav .narrative h2{font:400 clamp(35px,4.5vw,49px)/1.12 var(--serif);text-wrap:balance;letter-spacing:-.03em;margin:1.6em 0 .57em;scroll-margin-top:90px}
+#stefan-vojislav .quote{font-style:normal;line-height:1.24;border-left:2px solid #b99856;padding-left:.68em}
+#stefan-vojislav .narrative>p:last-child{font-style:italic;color:var(--rust);font-size:1.08em}
+#stefan-vojislav .narrative figure{clear:both;text-align:center;border-block:1px solid var(--line);scroll-margin-top:87px;margin:35px 0;padding:22px 0}
+#stefan-vojislav .narrative figcaption{color:var(--mute);width:min(95%,510px);margin:9px auto 0;text-wrap:pretty;font:400 15px/1.42 var(--sans)}
+#stefan-vojislav .sv-tree{background:#faf7f0}
+#stefan-vojislav .sv-tree h3{margin:7px auto 11px;width:94%;font:400 clamp(27px,4vw,35px)/1.12 var(--serif);text-wrap:balance;letter-spacing:-.025em}
+#stefan-vojislav .sv-tree img{max-width:450px;margin:auto}
+#stefan-vojislav .sv-tree .tree-open{display:inline-block;font:500 15px/1.2 var(--sans);border:1px solid var(--line);color:var(--rust);padding:12px 18px;margin:15px auto 0}
+#stefan-vojislav .views{display:flex}
+#stefan-vojislav .views button{flex:1;font:500 15px/1.35 var(--sans);padding:13px 5px;color:var(--rust)}
+#stefan-vojislav .views button[aria-pressed=true]{background:var(--ink);color:var(--sand)}
+#sv-dialog{background:#faf7f0;color:var(--ink);border:0;width:min(96vw,1240px);max-width:98vw;max-height:95dvh;padding:0;overscroll-behavior:contain}
+#sv-dialog::backdrop{background:#101a2bc7}
+body:has(#sv-dialog[open]){overflow:hidden}
+#sv-dialog .controls{display:flex;align-items:center;justify-content:space-between;padding:3px 14px;border-bottom:1px solid var(--line)}
+#sv-dialog .pan{max-height:calc(95dvh - 53px);overflow:auto;overscroll-behavior:contain}
+#sv-dialog img{display:block;max-width:100%;width:100%;height:auto;max-height:calc(95dvh - 53px);object-fit:contain;cursor:default}
+#sv-dialog .wide img{width:max(1070px,130%);max-width:none;max-height:none}
+#stefan-vojislav .sv-fixed{position:fixed;z-index:7;bottom:calc(13px + env(safe-area-inset-bottom));right:14px;border:1px solid var(--line);background:#fbf7ecf5;border-radius:4px;box-shadow:0 2px 7px #17294115;font:500 14px/1 var(--sans);padding:12px;color:var(--rust)}
+@media(max-width:580px){
+ #stefan-vojislav{width:calc(100% - 44px);padding-top:31px}
+ #stefan-vojislav h1{font-size:clamp(42px,11vw,60px)}
+ #stefan-vojislav .narrative figure{margin-inline:-12px}
+ #stefan-vojislav .by{margin-bottom:21px}
+ #stefan-vojislav .by span{width:100%}
+ #stefan-vojislav .by button,#stefan-vojislav .by a,#sv-dialog .controls>*{font-size:14px}
+ #stefan-vojislav aside p,#stefan-vojislav aside ul,#stefan-vojislav .back{margin-left:0}
+ #stefan-vojislav .sv-tree figcaption{font-size:14px}
+ #stefan-vojislav .sv-tree img{max-width:100%}
+ #stefan-vojislav .views button{font-size:14px}
+ #stefan-vojislav .bottom{flex-wrap:wrap}
+}
+@media print{.sv-fixed,#sv-dialog,.tree-open{display:none!important}#stefan-vojislav figure{break-inside:avoid}#stefan-vojislav h2{break-after:avoid}}
+#stefan-vojislav .sv-tree small,#stefan-vojislav .sv-age small{font:500 12px/1.3 var(--sans);color:var(--rust);letter-spacing:.12em;text-transform:uppercase}
+#stefan-vojislav .narrative .sv-tree img,#stefan-vojislav .narrative .sv-area img{margin:auto;display:block;width:100%;height:auto}
+#stefan-vojislav .narrative .sv-area img{max-width:535px}
+#stefan-vojislav .narrative .sv-area{padding-top:0}
+#stefan-vojislav .sv-caption{color:var(--mute);width:min(94%,455px);margin:9px auto 0;text-wrap:pretty;font:400 15px/1.46 var(--sans)}
+#stefan-vojislav .views{max-width:450px;border:1px solid var(--line);margin:auto}
+#stefan-vojislav .views button{cursor:pointer;border:0}
+#stefan-vojislav .narrative .sv-age{padding:26px 8%;text-align:left;background:#f3ecdf}
+#stefan-vojislav .sv-age h3{font:400 clamp(27px,4vw,34px)/1.1 var(--serif);letter-spacing:-.03em;margin:9px 0 20px;text-wrap:balance}
+#stefan-vojislav .sv-age table{border-collapse:collapse;width:100%;font:400 16px/1.3 var(--sans);color:var(--ink);text-align:left}
+#stefan-vojislav .sv-age th,#stefan-vojislav .sv-age td{font-weight:400;text-align:left;border-bottom:1px solid var(--line);padding:10px 10px 10px 0}
+#stefan-vojislav .sv-age th{white-space:nowrap}
+#stefan-vojislav .sv-age thead th{font-size:14px;color:var(--mute)}
+#stefan-vojislav .sv-age tbody tr:last-child td:last-child{color:var(--rust)}
+#stefan-vojislav .sv-age tbody td:last-child{white-space:nowrap;font:400 31px/1 var(--serif);color:#255f56}
+#stefan-vojislav .sv-age td:last-child,#stefan-vojislav .sv-age th:last-child{padding-right:0;text-align:right}
+#stefan-vojislav .sv-age figcaption{width:100%;margin:12px 0 0}
+#sv-dialog:not(:has(.wide)){width:min(96vw,1220px,calc((95dvh - 53px)*.935))}
+#sv-dialog .wide img{width:max(1150px,130%)}
+@media(max-width:580px){
+ #stefan-vojislav .narrative .sv-age{padding:17px 15px}
+ #stefan-vojislav .sv-age table,#stefan-vojislav .sv-caption{font-size:15px}
+ #stefan-vojislav .narrative .sv-tree img{max-width:100%}
+}
+@media(max-height:540px){#sv-dialog:not(:has(.wide)){width:94vw}}
+@media print{
+ #stefan-vojislav .views{display:none}
+ #stefan-vojislav [data-sv-map]{display:inline-block!important;width:48%;vertical-align:top}
+}
+/* Keep the full reading column clear. Use the masthead's left slot on small screens. */
+@media screen and (max-width:1060px){
+ @supports selector(body:has(a)){
+  body:has(#stefan-vojislav .sv-fixed:not([hidden])) .mast .name{visibility:hidden}
+  #stefan-vojislav .sv-fixed{top:0;bottom:auto;left:5%;right:auto;height:65px;line-height:65px;z-index:11;padding:0;background:transparent;box-shadow:none;border:none;text-decoration:underline;text-underline-offset:3px}
+ }
+ @supports not selector(body:has(a)){
+  #stefan-vojislav .sv-fixed{display:none}
+ }
+}
+@media screen and (max-width:730px){
+ #stefan-vojislav .sv-fixed{left:4%;height:55px;line-height:55px;font-size:13px}
+}
+@media screen and (max-width:365px){
+ #stefan-vojislav .sv-fixed{font-size:12px}
+}

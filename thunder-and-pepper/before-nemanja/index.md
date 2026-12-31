@@ -1,13 +1,314 @@
 ---
-title: "Who gave Bodin Raška? · Thunder & Pepper"
-description: "In Shkodër, King Bodin had three of his relatives seized at his table. When the time came to choose a successor, his rivals went to Raška for an army."
+title: "Where did Stefan Vojislav come from? · Thunder & Pepper"
+description: "Gojislav recognized his father by his voice just after knocking him off his horse. If his father was born in 1018, how could he have had five sons fighting in 1042?"
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# Who gave Bodin Raška?
+# Where did Stefan Vojislav come from?
 
 Bogdan Vučković · Thunder & Pepper · Series four
+
+What happened in Duklja between the death of Jovan Vladimir and the victory over the army from Dyrrachium?
+
+[Extended family tree](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-tree-en.svg)
+
+By the time Gojislav recognized his father by his voice, he’d already knocked him off his horse.
+
+They were chasing the Byzantine army through Prapratna, between Bar and Ulcinj. Father and son ran into each other by a stream at the edge of a wood. They were so covered in blood and mud that neither recognized the other. Only when the man on the ground cried out, “God have mercy, God have mercy!” did Gojislav dismount and take hold of his leg to beg forgiveness.[^sv1]
+
+In the *Chronicle of the Priest of Duklja*, where I found this story, the father’s name is Dobroslav.
+
+The Byzantine writers knew the man who routed that army by another name. He was Stefan Vojislav, the prince who won the freedom to govern Duklja without the emperor’s officials. We still call the whole family the Vojislavljevići after him.
+
+When I drew the family tree for the story of Bodin and Vukan, I put him at the very top. His son Mihailo became king of Duklja. According to the Chronicle, his grandson Bodin led an army over the mountains into Raška and appointed two local rulers, or župans, there. I wanted to add one more generation above them. Who did Vojislav inherit Duklja from?
+
+The chronicler knows who Dobroslav’s father was and where his mother was headed when she gave birth to him. He even knows the name of the place where she had the baby. To put all that in the family tree, I’d somehow have to explain how old that man in the mud was when his son knocked him off his horse.
+
+## Who wanted Prince Vladimir out of the way?
+
+Working back from Vojislav, the first prince of Duklja I can find in both the Chronicle and the Byzantine accounts is a man named Vladimir. Today we know him as Saint Jovan Vladimir.[^sv2]
+
+His lands reached the Adriatic and took in the plain around Lake Skadar. Follow the coast south from Bar and you’ll come to Dyrrachium, the major Byzantine port now known as Durrës in Albania. John Skylitzes, an eleventh-century Byzantine historian, mentions Vladimir as he explains why Emperor Basil II was in such a hurry to get to Dyrrachium.
+
+As long as Vladimir was alive, Skylitzes writes, all was quiet in Dyrrachium.
+
+Vladimir had married the daughter of a man who had been at war with Byzantium for decades. That man was Samuel, tsar of Bulgaria. How a neighboring prince came to be his son-in-law, Skylitzes doesn’t say.[^sv3]
+
+![From Ston and Travunija in the northwest, through the Bay of Kotor and Duklja, to Dyrrachium and the Prespa Lakes in the southeast.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-region-en.svg)
+
+Travunija, Duklja and the surrounding lands. The region names are there to help you find your bearings. The map shows the present-day outlines of the coast and lakes.
+
+According to the Chronicle, Samuel marched into Vladimir’s lands with his army. Vladimir and his men withdrew to a hill called Oblik. Samuel left part of his army at the foot of the hill and took the rest to lay siege to Ulcinj. When Vladimir surrendered, he was taken in chains to Prespa, where the tsar held court.
+
+One day the tsar’s daughter asked her father to let her go down to the prisoners with her maids to wash their heads and feet. She stopped to talk to one of them and lingered a while. When she went back to her father, she asked him to give her that very prisoner for a husband.
+
+The chronicler calls her Kosara. He writes that the two of them returned together to the land Vladimir had once ruled. Samuel sent messengers to Vladimir’s kinsman Dragimir, too. He was to gather his men and take back Travunija, the country around Trebinje, inland from Dubrovnik.[^sv4]
+
+When Samuel died in 1014, Kosara’s brother Gavril Radomir became the new tsar.
+
+Years earlier, Samuel had ordered the execution of his brother Aaron and Aaron’s entire family. Gavril managed to save one of them, Aaron’s son Ivan Vladislav.
+
+In the autumn of 1015, less than a year after he became tsar, Gavril Radomir went hunting. That very cousin killed him and took the throne.[^sv5]
+
+### Kosara’s brother and cousin
+
+![The brothers Samuel and Aaron. Gavril Radomir and Kosara are Samuel’s children, and Ivan Vladislav is Aaron’s son. Kosara is Vladimir’s wife.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-court-en.svg)
+
+Blue marks people also known from Byzantine sources. Skylitzes, too, records the marriage. The name Kosara comes from the Chronicle.
+
+Now Ivan Vladislav summoned Vladimir to his court.
+
+Kosara had already lost her brother. In the Chronicle she begs her husband to let her go to court first. The man who had killed her brother received her with every honor. He sent messengers to fetch her husband, bearing a gold cross as a pledge that no harm would come to him.
+
+Vladimir asked for a wooden one. That was the kind of cross Christ had died on, he replied.
+
+Two bishops and a hermit brought him a wooden cross. Vladimir went to Prespa. According to the Chronicle, he was beheaded just outside the church as he came out. The date was May 22. The year is generally given as 1016.[^sv6]
+
+Skylitzes knows of the oaths, the senior churchman who acted as intermediary and the execution. He says nothing about the two crosses. In his account, Ivan Vladislav could now send troops against Dyrrachium. In the end he came to its walls himself and was killed there in 1018.
+
+That year the Byzantine emperor Basil II completed his conquest of the Bulgarian Empire. Vladimir had been dead for two years. We don’t know who governed his lands in the meantime. Nor do we know how the emperor arranged for Duklja itself to be governed after his victory.[^sv7]
+
+## The army stayed on shore
+
+When word reached Dragimir that Ivan Vladislav was dead, the Chronicle tells us, he gathered an army and set out to claim the land of his ancestors. He reached the Bay of Kotor. To get across, he needed ships.
+
+The people of Kotor got the ships ready. They brought wine and food, too, and invited him to lunch on the island of Saint Gabriel.
+
+In the story of Bodin I’d already come across one lunch where the guests ended up in chains. This time it mattered to the hosts how many men got into the boat with Dragimir. Only a handful went along. The others could do nothing to help him from the shore.
+
+The chronicler tells us exactly how the people of Kotor reckoned things. As long as Dragimir lived, the same family would rule over them again. If they killed him, there’d be no one left of his line.
+
+Dragimir managed to take refuge in a church. He drew his sword and no one dared go in. Then a few men climbed onto the roof, broke it open and killed him from above with stones and logs. The army scattered.
+
+I could easily find a place for him between Vladimir and Vojislav on a list of the rulers of Duklja. In the Chronicle itself, he never even got his army across the bay.[^sv8]
+
+## Uncle or brother?
+
+To see what claim Dragimir had to Vladimir’s lands in the first place, I went back a few chapters to the chronicler’s account of how the lands were divided. Hvalimir gave Zeta to his eldest son Petrislav, Travunija and Hum to Dragimir, and Podgorje to the youngest, Miroslav. In time Petrislav had a son, Vladimir.
+
+That would make Dragimir Vladimir’s uncle, his father’s brother. And that’s what the chronicler calls him when he tells us how Samuel invited him to return. In the next chapter, the moment Dragimir sets off for Kotor with his army, he becomes Vladimir’s brother.
+
+I checked the Latin, too. On one page it says *patruum*, on the other *frater*. The same man, eight pages apart.[^sv9]
+
+### How was Dragimir related to Vladimir?
+
+**Uncle · chapter XXXVI**
+
+![Dragimir was Vladimir’s uncle and Dobroslav his first cousin.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-uncle-en.svg)
+
+If Dragimir was the brother of Vladimir’s father, then Dragimir’s son Dobroslav was Vladimir’s first cousin.
+
+**Brother · chapter XXXVII**
+
+![If Dragimir was Vladimir’s brother, Dobroslav was his nephew.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-brother-en.svg)
+
+If Dragimir was Vladimir’s brother, then Dragimir’s son Dobroslav was Vladimir’s nephew. That conflicts with the earlier family tree in the Chronicle.
+
+There’s one more clue to Petrislav’s identity. A lead seal bears the name of Peter, archon of Duklja, in Greek. Some historians have identified this Peter with Petrislav, Vladimir’s father.
+
+But there’s no agreement even on the age of the seal. One dating puts it centuries before Vladimir. And alongside Peter’s name and title there’s not a word about a son.[^sv10]
+
+## Two daughters and a baby on the way
+
+If the chronicler is to be believed, the people of Kotor had left one woman out of their reckoning.
+
+Dragimir’s widow set off for home with her two daughters. She was pregnant. Her father was Ljutomir, the grand župan who ruled Raška. By the time she got home, he too was dead. From there she and her mother set out for Bosnia to stay with her mother’s brothers.
+
+On the way, at a place the chronicler calls Brusno, in the district, or župa, of Drina, she gave birth to a son. She named him Dobroslav.[^sv11]
+
+He grew up in Bosnia. Later his relatives took him to Dubrovnik. There, the same story goes, he married Samuel’s granddaughter and had five sons. I know the names of all five. The chronicler never told me the name of the woman who went all that way with two daughters.
+
+The next time Dobroslav appears in the story, he’s riding from place to place with Byzantine officials. In private he advises them to be as cruel as they can to the people who come before them for judgment. As soon as he’s alone with the locals, he asks how much longer they’re going to put up with it and reminds them how his ancestors used to rule.
+
+By the time the rebels call on him to take charge of the country, all five sons are already soldiers.[^sv12]
+
+### The five sons in the Chronicle
+
+![The Chronicle names Gojislav, Mihailo, Saganek, Radoslav and Predimir as Dobroslav’s sons. Of the five, Skylitzes names only Mihailo as Stefan’s son.](https://bogdanvuckovic.com/assets/balkan/stefan-vojislav-sons-en.svg)
+
+The chronicler names all five as Dobroslav’s sons. Skylitzes confirms that Mihailo was Stefan Vojislav’s son. A question mark joins the two accounts in the full family tree.
+
+Now we can go back to that stream.
+
+According to the Chronicle, Dragimir set out for the Bay of Kotor only after he heard that the Bulgarian tsar had been killed. That brings us to 1018. Even if his widow gave birth to Dobroslav that same year, he could have been no more than twenty-four at the time of the great Byzantine campaign against Duklja in 1042.
+
+How old would that make Gojislav? And how old would the youngest of the five have been?
+
+### How old would Dobroslav have been?
+
+| Year | Event | Age |
+|---|---|---:|
+| 1018 | Birth on the way to Bosnia | 0 |
+| 1034 | Death of Romanos III | 16 |
+| 1040 | First Byzantine campaign | 22 |
+| 1042 | The army sets out from Dyrrachium | 24 |
+
+These figures give the maximum possible age by this reckoning. The Chronicle gives no year of birth.
+
+The historian Tibor Živković tried to solve the puzzle. What if Dragimir had two sons? The elder, Stefan Vojislav, would have been the son of an earlier marriage. The younger, Dobroslav, would have been the child born on the way to Bosnia. In the Chronicle their two lives would have merged into one.[^sv13]
+
+That way the dates might work. But now, above Vojislav on the family tree, I’d have to draw in a marriage of Dragimir’s that the chronicler never mentioned.
+
+## So where did Vojislav come from?
+
+By the time John Skylitzes first mentions Stefan Vojislav by name, he’s already a fugitive.
+
+A little earlier, Skylitzes records that after the death of Emperor Romanos III in 1034, Serbia rebelled and then submitted again. That brief notice gives no name for the leader. Historians usually associate the revolt with Stefan Vojislav.
+
+Further on we learn that Stefan Vojislav, whom Skylitzes calls archon of the Serbs, escaped from Constantinople. He returned from captivity, took power in the land of the Serbs and drove out the emperor’s man, Theophilos Erotikos. This was around 1039 or 1040.[^sv14]
+
+Where exactly did he return to? To Duklja, according to the commentary on the Serbian translation of Skylitzes. Predrag Komatina, though, compared the passages where Skylitzes mentions Serbia with those where he speaks of Duklja. As Komatina reads it, Vojislav first overthrew imperial rule inland, in Serbia, and only then came to rule Duklja.[^sv15]
+
+In the last story I followed Bodin over the mountains from the coast on his way to conquer Raška. If Komatina is right, his grandfather may have crossed those mountains in the other direction to take control of the coast.
+
+My best clue to Vojislav’s origins came from a writer telling future commanders where never to lead an army. Kekaumenos tells us what “a Serb from Travunija” did to the commander of Dyrrachium in Duklja. In that example he gives no name for the man. A little further on, in a story about the commander of Dubrovnik who wanted to stand godfather to Vojislav’s son, he mentions Vojislav of Duklja, lord of Zeta and Ston.[^sv16]
+
+Read together, the two passages give us reason to look for Vojislav’s origins around Trebinje. It’s also possible that the writer associated him with the area because he ruled there. No writer of the time tells us which town or village he was born in or who his father was.
+
+## What his son inherited
+
+When word reached Emperor Michael IV in Thessalonica that Stefan Vojislav had taken gold from a shipwreck, the emperor first tried to get it back by letter. Vojislav didn’t even reply.
+
+The first army the emperor sent against him, around 1040, came to grief in the ravines. Two years later a second army set out from Dyrrachium. In places, Skylitzes says, the road was so narrow that two horsemen couldn’t ride abreast.[^sv17]
+
+Vojislav’s men made no move to stop them on the way in. They let them through. While the soldiers from Dyrrachium were burning the fields and gathering plunder, Vojislav’s men blocked the passes behind them. When the army came back the same way, now with prisoners in tow, Vojislav’s men began rolling boulders down on it from the heights.
+
+The chronicler describes a different trap. In his story the first thing you hear is the sound of horns and trumpets. Dobroslav had sent three of his sons into the hills, each with ten men. They were to spread out along the hilltops to make the soldiers in camp think they were surrounded. He kept two sons by his side. One of them was Gojislav.[^sv18]
+
+The chase began at dawn. By the stream, Gojislav charged at his father. Once he recognized him, he begged his forgiveness. His father got to his feet. He called the place where he’d nearly died at his own son’s hands Božja milost, or God’s Mercy. That’s how the chronicler accounts for the name in Prapratna.
+
+Skylitzes says nothing of Gojislav or the stream. For my family tree he left me four words. “Then Mihailo, Stefan’s son…”
+
+Here I could draw a solid line. And here you can see how much Vojislav had achieved. When he escaped from Constantinople, he had to drive the emperor’s man out of the country. When he died, his son took over. The emperor made a treaty with Mihailo, gave him the honorary title of protospatharios and counted him among the friends and allies of Byzantium.[^sv19]
+
+Some twenty years later, in 1072, messengers from Skopje came to that very ally. The rebels were asking him to send them one of his sons to be their tsar.
+
+Mihailo sent them Bodin.[^sv20]
+
+## Sources and notes
+
+[^sv1]: **How Gojislav recognized his father**
+
+    *Gesta regum Sclavorum* I, edited and translated by Dragana Kunčer, 2009, chapter XXXVIII. The author explains the place name through the story of the encounter by the stream. The father’s words are rendered here from Kunčer’s Serbian translation. No record of the exchange survives from the time of the battle. The two surviving Latin manuscripts date from the seventeenth century. The date of composition is disputed. Here the name Dobroslav refers in the first instance to the character in that text.
+
+    [Chronicle, p. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167) · [Dragana Kunčer on the manuscripts, p. 8](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=2) · [Serbian Encyclopedia on the Vojislavljevići](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici) · [The previous story, on Bodin and Vukan](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#bodin-i-vukan)
+
+[^sv2]: **The prince we know as Jovan Vladimir**
+
+    Both Skylitzes and the Latin Chronicle call him Vladimir. In this story “before Vojislav” identifies a known earlier ruler. We can’t reliably trace the succession after Vladimir’s death. The diagram shows the tradition about his father and grandfather separately.
+
+    [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Skylitzes, Byzantine Sources III, pp. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Duklja in the Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^sv3]: **Dyrrachium and Samuel’s son-in-law**
+
+    Skylitzes links the peace in Dyrrachium to Vladimir’s rule and explicitly identifies him as the husband of Samuel’s daughter. The translation on p. 117 mentions Trimalia and the neighboring regions of Serbia. For different readings of the place names, see Komatina. The map shows the present-day coastline and lakes. Regions are labeled without attempting to reconstruct their borders. Prespa denotes the area around the lakes.
+
+    [Skylitzes, pp. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Passage continued, p. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Komatina, Serbia and Dioclea in the Work of John Scylitzes, pp. 159–186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=1) · [Natural Earth, coastline](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Natural Earth, lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^sv4]: **Kosara in the dungeon**
+
+    Chronicle, chapter XXXVI. The name Kosara, the washing of the prisoners and the conversation with her father come from a narrative with features of a saint’s life. Pirivatrić notes similarities with another story, about Ashot Taronites and Samuel’s daughter Miroslava, and discusses variants of the name. The year of Samuel’s campaign is also left open here.
+
+    [Oblik and Ulcinj, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [The surrender, p. 127](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=143) · [Kosara, p. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145) · [The return, p. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Pirivatrić on the parallel](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^sv5]: **Two cousins whose fathers were brothers**
+
+    Gavril Radomir’s name appears in several forms in Skylitzes, including Radomir Roman. The rescue of Aaron’s son comes before the murder on the hunt. I also checked the years of Samuel’s and Gavril Radomir’s deaths and the family relationships against the entry on Gavril Radomir.
+
+    [Skylitzes, Aaron’s son, pp. 76–77](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=48) · [The change of ruler, pp. 108–109](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=64) · [Gavril Radomir, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilo-radomir)
+
+[^sv6]: **The wooden cross and the date of the execution**
+
+    The gold and wooden crosses, Kosara’s going ahead of her husband, and the two bishops and the hermit all come from the Chronicle. It gives the day and month. For the year 1016 I follow Pirivatrić. Skylitzes records the broken oath and the intervention of the Bulgarian archbishop. The manuscripts differ on his name.
+
+    [Chronicle, p. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149) · [Prespa, p. 135](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=151) · [Day of death, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Skylitzes, p. 118 and notes 134–135](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Pirivatrić on the date](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^sv7]: **After the deaths of two rulers**
+
+    For Ivan Vladislav’s death outside Dyrrachium, see Skylitzes and notes 155–156. The sources disagree on how he died. The fall of the Bulgarian Empire in 1018 gives us a time frame. It would take further evidence to show that Byzantine rule was organized in the same way inland and in Duklja.
+
+    [Skylitzes, p. 123](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=71) · [Basil II, Croatian Encyclopedia](https://www.enciklopedija.hr/clanak/bazilije-ii) · [Komatina, conclusion, p. 186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=28)
+
+[^sv8]: **Lunch on the island of Saint Gabriel**
+
+    Chronicle, chapter XXXVII. Dragimir sets out to claim the land of his ancestors. He is killed on the island while his army is still on shore. In this version there is no account of his installation as ruler of Duklja. Even the attackers’ motive comes from words the chronicler puts in their mouths.
+
+    [Arrival in the bay, p. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [Lunch and death, p. 141](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=157)
+
+[^sv9]: **The same Dragimir in two chapters**
+
+    In chapters XXXIV and XXXV, Hvalimir’s sons are Petrislav, Dragimir and Miroslav. Vladimir is Petrislav’s son. Chapter XXXVI reads *patruum regis Vladimiri*, chapter XXXVII *frater beati Vladimiri*. The two versions in the diagram show how the relationship changes if we take the second term literally. Neither reading on its own gives us the name of Stefan Vojislav’s father.
+
+    [Hvalimir’s children, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Vladimir’s father, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Latin, p. 130](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=146) · [Translation, p. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Latin, p. 138](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=154) · [Translation, p. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155)
+
+[^sv10]: **Peter on the seal and Petrislav in the Chronicle**
+
+    The entry on Peter, archon of Duklja, in the Lexicon of Montenegrin Dynasties discusses when he ruled and whether he can be identified with Petrislav. In note 47 Bojan Novaković reports that Nicolas Oikonomides dated the seal to the seventh or early eighth century. An earlier estimate placed it in the tenth or eleventh century. I’ve relied here on published readings of the seal and the debate over its date. I’ve left Peter’s name out of the space for Vladimir’s father.
+
+    [CANU, entry on Peter](https://leks.canu.ac.me/web/lcd.php?OID=6234) · [Bojan Novaković, Dioclea in De administrando imperio, p. 84, note 47](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=10)
+
+[^sv11]: **From Raška to Brusno**
+
+    The two daughters, the pregnancy, Ljutomir, the journey to the widow’s maternal uncles and the place name Brusno in the župa of Drina all come from the Chronicle. The child is called Dobroslav. I leave open both the exact location of Brusno and whether the story could be about Stefan Vojislav’s birth. That’s why the map has no marker for Vojislav’s birthplace.
+
+    [Chronicle, p. 141](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=157) · [Latin form of the place name, p. 140](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=156)
+
+[^sv12]: **Five sons**
+
+    The translation has Raguzij for Dubrovnik and Mihalja for the ruler we call Mihailo. The account of how Dobroslav stirred up the rebellion comes from the Chronicle. The key words in the author’s account of the outbreak of war are *qui iam iuvenes et milites strenui erant*. He already sees them as young men skilled in battle.
+
+    [Marriage, sons and rebellion, p. 143](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=159) · [Latin, p. 144](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=160) · [Translation, p. 145](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=161)
+
+[^sv13]: **How old could he have been?**
+
+    The calculation 1042 − 1018 = 24 tests what happens if we take the child born after Dragimir’s death to be the father of the five warriors and the battle in the Chronicle to be the campaign of 1042. The Chronicle gives neither 1018 as the year of his birth nor 1042 as the date of Gojislav’s encounter with his father. In *Portraits of Serbian Rulers*, 2006, pp. 92–98, Tibor Živković considers both the possibility of two marriages and the possibility that one man bore both names. In his reconstruction he distinguishes between the two sons. This is the historian’s hypothesis. The entry on the Vojislavljevići cautions that no reliable independent sources confirm a family connection with Vladimir.
+
+    [Živković, bibliographic record for the book](https://books.google.com/books?id=d-KTAAAACAAJ) · [Skylitzes, p. 123](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=71) · [The five warriors, p. 145](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=161) · [Vojislavljevići, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^sv14]: **A fugitive from Constantinople**
+
+    Skylitzes first records Serbia’s revolt after the death of Romanos III and its subsequent submission. He gives no name for the leader there. Only in the account of the shipwreck does he mention Stefan Vojislav, his title of archon of the Serbs, his escape from Constantinople and the expulsion of Theophilos Erotikos. That’s why I distinguish between his presumed role in 1034–1036 and the explicit reference to him around 1039/40. We don’t know what authority Theophilos held or where he had his seat.
+
+    [Skylitzes, pp. 156–157](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Commentary on Theophilos, p. 158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [Komatina, p. 173](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=15)
+
+[^sv15]: **Where the uprising began**
+
+    In volume III of *Byzantine Sources*, the editors’ heading above the passage and the commentary in note 250 point to Duklja. Predrag Komatina distinguishes the Serbia of Skylitzes’ account from Duklja. In his reconstruction, Vojislav first took power in Serbia. The debate over where the uprising began is separate from the question of where he was born.
+
+    [Editors’ heading, p. 156](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Commentary, p. 158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [Predrag Komatina, opening of the article](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=1) · [Final reconstruction, p. 186](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=28)
+
+[^sv16]: **A man of Travunija and a man of Duklja**
+
+    Kekaumenos gives two examples in his military advice. In the first he calls the opponent of Michael, commander of Dyrrachium, a Serb from Travunija. In the second he refers to Vojislav of Duklja, Bojislav in the translation, as a toparch, a local lord in Zeta and Ston. The commentary considers whether the first description tells us where he was born or where he ruled. The second example mentions a newborn son but gives no name.
+
+    [Kekaumenos, pp. 210–211 and commentary](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=115) · [The offer to stand godfather, pp. 212–213](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116) · [Skylitzes on the same adversary, pp. 160–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90)
+
+[^sv17]: **Two campaigns**
+
+    The campaigns took place in different reigns. Under Michael IV, George Probatas led the army. Under Constantine IX Monomachos the commander of Dyrrachium, Michael, led the second army. I’ve left out estimates of troop numbers and deaths and haven’t traced a route through any particular gorge.
+
+    [The gold and the letter, pp. 157–158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [The response and the first campaign, pp. 158–159](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=89) · [The second campaign, pp. 160–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Komatina, pp. 161–162](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=3)
+
+[^sv18]: **Horns, trumpets and a stream**
+
+    Skylitzes describes an attack on the army as it made its way back through the passes. In the Chronicle the plan involves a ruse on the surrounding heights and an attack on the camp. These are separate accounts. The encounter between father and son and the name Božja milost, God’s Mercy, come from the second.
+
+    [Skylitzes, p. 161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Dobroslav assigns each man his task, p. 147](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=163) · [The ruse, p. 149](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=165) · [The encounter by the stream, p. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+[^sv19]: **A son whose father we know**
+
+    Skylitzes explicitly calls Mihailo Stefan’s son and successor. In this context protospatharios is an honorary court rank. The exact year of the succession is uncertain. At the same point in the family story the Chronicle brings in the mother and five sons as they agree on a division of the lands. The lower part of the large diagram retains the branches, qualifications and sources from the story of Bodin.
+
+    [Skylitzes, p. 162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=91) · [The division according to the Chronicle, pp. 155–157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [The Vojislavljevići](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici) · [Sources for the later branches](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#bodin-i-vukan)
+
+[^sv20]: **Bodin sets out for Prizren**
+
+    The continuator of Skylitzes’ history distinguishes between the appeal to Mihailo and the proclamation of Bodin as tsar in Prizren in 1072. The rebels gave him the name Peter.
+
+    [The Continuator of Skylitzes, pp. 179–180](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=99) · [Continued, p. 180](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=100) · [Sima Ćirković, Bodin](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840)
+
+## Who gave Bodin Raška?
 
 Župan Vukan and two branches of the royal house of Duklja
 
