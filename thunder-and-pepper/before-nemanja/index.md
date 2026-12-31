@@ -19,7 +19,7 @@ By the time Nemanja issued his charter to Hilandar Monastery, he had taken the m
 
 Wait a minute. How long had his family been ruling Serbia by then?
 
-![Hilandar’s founding charter. The great-grandfathers and grandfathers appear in line eight.](https://bogdanvuckovic.com/assets/balkan/hilandar-6dfd9c72f.jpg)
+![Hilandar’s founding charter. The great-grandfathers and grandfathers appear in line eight.](https://bogdanvuckovic.com/assets/balkan/hilandar-6dfd9c72f.jpg?v=25074cc)
 
 Hilandar · Late 12th century · The great-grandfathers and grandfathers appear in line eight. [View the original image and credits](https://commons.wikimedia.org/wiki/File%3ASerbian_Cyrillic_Serbian_Language_Serbian_Nation_Stefan_Nemanja_Nemanjic_King_of_Serbia_Serbian_Orthodox_Hilandar_Monastery_Saint_Sava_of_Serbia_founding_charter_1198_high_res.png)
 

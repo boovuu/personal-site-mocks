@@ -19,7 +19,7 @@ Kad je izdao povelju Hilandaru, Nemanja je već bio monah Simeon. Tek što je ob
 
 Čekaj malo. Koliko dugo je onda njegova porodica već vladala Srbijom?
 
-![Osnivačka povelja Hilandara. U osmom redu su pradedovi i dedovi.](https://bogdanvuckovic.com/assets/balkan/hilandar-6dfd9c72f.jpg)
+![Osnivačka povelja Hilandara. U osmom redu su pradedovi i dedovi.](https://bogdanvuckovic.com/assets/balkan/hilandar-6dfd9c72f.jpg?v=25074cc)
 
 Hilandar · Kraj XII veka · U osmom redu su pradedovi i dedovi. [Snimak i poreklo](https://commons.wikimedia.org/wiki/File%3ASerbian_Cyrillic_Serbian_Language_Serbian_Nation_Stefan_Nemanja_Nemanjic_King_of_Serbia_Serbian_Orthodox_Hilandar_Monastery_Saint_Sava_of_Serbia_founding_charter_1198_high_res.png)
 
