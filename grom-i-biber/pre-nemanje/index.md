@@ -1,17 +1,153 @@
 ---
-title: "Ko je bio pre Nemanje? · Grom i biber"
-description: "Kad bih ti prepričao našu istoriju onako kako mi je ostala u glavi iz škole, ispalo bi da je Stefan Nemanja lično dočekao Slovene na Dunavu. Negde između njihovog dolaska i Nemanje izgubilo mi se dobrih petsto godina."
+title: "Kako se zvao deda Svetog Save? · Grom i biber"
+description: "Priča o tri generacije jedne porodice. Zašto su se i Nemanjin otac, i Nemanja, i njegovi sinovi sporili s braćom oko zemlje?"
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Ko je bio pre Nemanje?
-
-Kad bih ti prepričao našu istoriju onako kako mi je ostala u glavi iz škole, ispalo bi da je Stefan Nemanja lično dočekao Slovene na Dunavu. Negde između njihovog dolaska i Nemanje izgubilo mi se dobrih petsto godina.
+# Kako se zvao deda Svetog Save?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
+Kad ti neko priča o svom dedi, možeš za jedno veče da saznaš s kim se deda posvađao, zašto je otišao od kuće i kako se posle vratio, a da za sve to vreme nijednom ne čuješ kako se čovek zvao.
+
+Tako sam prošao sa Stefanom Prvovenčanim.
+
+Iz škole mi je Stefan Nemanja ostao u glavi kao prvi. Kad sam se zapitao ko je bio pre njega, učinilo mi se da ću lako otići bar jedno koleno unazad. O Nemanji su pisala dvojica njegovih sinova, Stefan Prvovenčani i Sveti Sava. Valjda će negde pomenuti kako im se zvao deda.
+
+Sava beleži da se njegov otac rodio na Ribnici u Zeti, kod današnje Podgorice. A zašto baš tamo, to sam našao kod Stefana. On je, kaže, slušao da su njegovom dedi braća oduzela zemlju. Deda se sklonio u svoj rodni kraj i tu mu se rodio Nemanja. Kad se porodica vratila u Rašku, Nemanja je još bio dete.[^1]
+
+Dedinog imena nema ni kod jednog ni kod drugog.
+
+Već u sledećem poglavlju Stefan nabraja šta je sve njegov otac dobio na upravu kad je stasao. Toplicu, Ibar, Rasinu i Reke. Ko mu je dodelio te oblasti, to ne kaže.[^2]
+
+Koliko je Nemanja na svom delu zemlje mogao sam da odlučuje? Oko toga se i on posvađao s braćom.
+
+Prema Stefanu, Nemanja je kod današnje Kuršumlije već bio podigao Bogorodičinu crkvu. Dok je u blizini zidao i crkvu Svetog Nikole, braća su mu zamerila što ih nije ni pitao pre nego što se upustio u taj posao.
+
+Stefan kaže da im je otac odgovorio s osmehom.
+
+„Ako je dobro, neka je meni, a ako je zlo, neka opet bude meni.“[^3]
+
+U to vreme Srbijom je vladao Nemanjin najstariji brat, veliki župan Tihomir. Braća su se dogovorila s njim, pozvala Nemanju, okovala mu ruke i noge i zatvorila ga u pećinu.
+
+Čitam dalje da vidim kako se Nemanja izvukao iz pećine. Stefan potanko prenosi očevu molitvu Svetom Đorđu. A onda, u istoj rečenici u kojoj svetac usliši molitvu, Nemanja već zida Đurđeve stupove iznad današnjeg Novog Pazara.
+
+Posle toga u izgnanstvu su se našla njegova braća. U Vizantiji su unajmila vojsku, ali ih je Nemanja porazio kod Pantina, na Kosovu. Jedan od braće se utopio. Stefan mu ne navodi ime, ali se obično smatra da je to bio Tihomir.[^4]
+
+A šta je bilo s ostalom braćom?
+
+Godinama kasnije, 27. septembra 1186, u Dubrovnik su došla dvojica poslanika da sklope mir. Već u prvim redovima ugovora piše da zastupaju velikog župana Nemanju i njegovu braću, kneza Stracimira i kneza Miroslava.[^5]
+
+To je onaj Miroslav iz *Miroslavljevog jevanđelja*.
+
+Pri kraju knjige jedan od pisara, Gligorije, ostavio je nekoliko redova o svom poslu. Kaže da je jevanđelje ukrasio zlatom. Moli kneza da ga ne zaboravi. A tamo gde piše za koga je radio stoji „Miroslavu, sinu Zavidinu“.[^6]
+
+U Bijelom Polju, na Limu, Miroslav je podigao crkvu Svetog Petra. Pogledaj kako se knez predstavio u natpisu iznad vrata.
+
+![Natpis kneza Miroslava u Bijelom Polju. U drugom redu piše „sin Zavidin“.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png)
+
+Bijelo Polje · Crkva Svetog Petra na Limu · [Miodrag Marković, Zograf 36 (2012), str. 23, sl. 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · Izdvojeno sa stranice · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Već u drugom redu piše „sin Zavidin“. Tek posle toga dolazi njegovo ime.[^7]
+
+Ugovor kaže da je Miroslav Nemanjin brat, a jevanđelje i natpis da je Zavidin sin. Otuda istoričari zaključuju da je Zavida bio i Nemanjin otac. Da saznam kako se Savi i Stefanu zvao deda, morao sam na kraju da pitam strica.[^8]
+
+Zavida je zbog spora s braćom morao da ode iz zemlje. Njegov sin je iz sličnog spora izašao kao veliki župan. A onda je došao red na Nemanju da podeli zemlju sinovima.
+
+Presto je ostavio Stefanu. Starijeg sina Vukana postavio je za velikog kneza. Koliko je Vukanu pripalo, njihov najmlađi brat Sava opisao je u dve reči.
+
+„Dovoljno zemlje.“
+
+Nemanja se potom zamonašio i dobio ime Simeon. Kad je u Hilandaru osetio da mu se otac bliži kraju, Sava ga je zamolio da još jednom blagoslovi sinove. Otac je podigao ruke i usred molitve ponovio ono što im je već bio zapovedio.
+
+„Imajte ljubav među sobom!“[^9]
+
+Tri godine kasnije, u proleće 1202, Vukan je uz pomoć ugarskog kralja proterao Stefana i zauzeo presto.
+
+Stefan je uspeo da povrati vlast. U žitiju je sačuvao i pismo kojim je potom zamolio Savu da iz Hilandara donese očeve mošti u Srbiju. U njemu opisuje šta mu je Vukan uradio.
+
+Tu sam se vratio na početak žitija. Tamo Stefan prepričava kako su njegovom dedi braća oduzela zemlju. Sad piše o sebi.
+
+„I oduze mi zemlje i opustoši ih.“[^10]
+
+Da sam čitao samo Stefana, nikad mi ne bi palo na pamet da je i Vukan zvao Savu da donese oca kući. A Sava kaže da su ga zamolila obojica.
+
+Kad je s očevim moštima stigao u Hvosno, u današnjoj Metohiji, dočekali su ga Stefan i Vukan. Sinovi su, piše Sava, sami nosili očevo telo i položili ga u grob koji je Nemanja još za života spremio sebi u Studenici.[^11]
+
+## Izvori i beleške
+
+[^1]: **Šta su unuci čuli o porodici**
+
+    Stefan u II glavi otvoreno kaže da prepričava ono što je slušao. Opisuje kako je njegov deda izgubio zemlju i kako se vratio. Ime Zavida pojavljuje se u savremenom komentaru uz tu glavu. Sava pri kraju žitija, kad sabira događaje iz očevog života, pominje Ribnicu u Zeti. Stefan isti kraj zove Dukljom. O tačnom mestu rođenja ima rasprave, pa je ovde sačuvano kako ga navodi Sava. Obojica pišu početkom XIII veka. Jedini celovit prepis Stefanovog dela koji opisuje priređivač potiče iz druge decenije XIV veka.
+
+    [Stefan Prvovenčani, Život Svetog Simeona, II i uvod o prepisima](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Komentari uz II, 5 i 8–9](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#ii_5) · [Sveti Sava, Žitije Svetoga Simeona Nemanje, ceo tekst](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html)
+
+[^2]: **O kojem je delu zemlje reč**
+
+    U III glavi Stefan navodi oblasti, ali ne kaže ko je Nemanji poverio upravu. Za Dubočicu, kraj oko Leskovca, priča je podrobnija. Prema istom piscu, vizantijski car Manojlo I Komnin pozvao je Nemanju u okolinu Niša i odredio da Dubočica pripadne njemu i njegovim potomcima. Ta odredba ne govori kako je Nemanja stekao Toplicu.
+
+    [Stefan, III, posebno beleške 2 i 6–12](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_2) · [Dubočica i potomci](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_11)
+
+[^3]: **Zašto su braća došla u Toplicu**
+
+    Na kraju III glave je Bogorodičina crkva. Tek u IV glavi, za vreme gradnje Svetog Nikole, Stefan smešta razgovor s braćom. Osmeh i odgovor potiču iz tog žitija. Način na koji Stefan opisuje svog oca odgovara žitiju svetitelja. Nije nam sačuvan zapis razgovora iz vremena gradnje. Sava na početku svog žitija navodi crkve obrnutim redom, prvo Svetog Nikolu pa Bogorodičinu crkvu.
+
+    [Stefan, III–IV](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Toplica, komentar uz III, 18](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_18) · [Šta je bilo sporno, komentar uz IV, 4](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_4)
+
+[^4]: **Ko je vladao pre Nemanje**
+
+    U IV glavi Stefan za vladara kaže da je najstariji Nemanjin brat. U V glavi ne imenuje brata koji se utopio. Tihomir je ime koje na oba mesta navodi priređivač. Za srodstvo je važan i natpis u Đurđevim stupovima kod Berana. U njemu je župan Prvoslav predstavljen kao sin velikog župana Tihomira i Nemanjin sinovac. Tekst natpisa sačuvan je samo u poznijem prepisu. Nemanjina zadužbina iz priče ima isto ime, a nalazi se kod Novog Pazara.
+
+    [Stefan, IV, 10](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_10) · [Zavet Svetom Đorđu, IV, 22](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_22) · [Pantin, V, 4 i 15](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#v_4) · [Jelica R. Stojanović, str. 152, tekst natpisa u Budimlji](https://pefja.kg.ac.rs/wp-content/uploads/2022/09/12-Zbornik-Identitetske-promene-2022-Jelic%D0%B0.pdf#page=8)
+
+[^5]: **Ko je s kim bio u srodstvu**
+
+    Ugovor od 27. septembra 1186. čuva se u Državnom arhivu u Dubrovniku. U uvodu su navedeni ljudi u čije ime dolaze poslanici. U tom delu ugovora Stracimir i Miroslav izričito su nazvani Nemanjinom braćom. Ko je od njih učestvovao u zatvaranju Nemanje i kako su se posle sporazumeli, iz ugovora se ne vidi.
+
+    [Ivana Komatina, Mešovita građa XLV, 2024, prevod na str. 25–26](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=17) · [Snimci isprava 28 i 28a, str. 27–28](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=19)
+
+[^6]: **Gligorijeva molba**
+
+    Pri kraju Miroslavljevog jevanđelja jedan od pisara beleži za koga je radio. Tomislav Jovanović u svom izdanju u zaglavlju piše Grigorije, a u prevodu samog zapisa Gligorije. Ovde je uzet oblik iz zapisa. Njegova rečenica o zlatu odnosi se na ukrašavanje knjige.
+
+    [Tomislav Jovanović, Hrestomatija srednjovekovne književnosti II, Beograd 2012, uvod na str. 11 i zapis na str. 12](https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=12) · [Čitanje zapisa i natpisa na istoj strani, J. R. Stojanović, str. 152](https://pefja.kg.ac.rs/wp-content/uploads/2022/09/12-Zbornik-Identitetske-promene-2022-Jelic%D0%B0.pdf#page=8)
+
+[^7]: **Dve reči ispod kreča**
+
+    Kad je sarajevski učitelj Sava Kosanović 1871. objavio natpis, slova su se teško razaznavala pod krečom. Promaklo mu je Zavidino ime, a Miroslavljevo je pogrešno pročitao. Vladimir R. Petković objavio je pouzdano čitanje 1922. godine. Ovu istoriju čitanja i fotografiju donosi Miodrag Marković. U priči je tekst sa kamena prenet današnjim pravopisom.
+
+    [Miodrag Marković, O ktitorskom natpisu kneza Miroslava u crkvi Svetog Petra na Limu, Zograf 36, 2012, str. 21–22, napomena 5](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=1) · [Snimak natpisa, str. 23, slika 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3)
+
+[^8]: **Otkud Zavida u rodoslovu**
+
+    Kao Miroslavljev otac, Zavida je dva puta izričito posvedočen. Veza s Nemanjom izvodi se preko bratstva. Marija Vasilijević navodi i primer kako se srodstvo zamrsilo u kasnijim rodoslovima. Tamo se Zavida pojavljuje kao Nemanjin brat i pripisuje mu se čak i Miroslavljeva crkva. Pitanje ko je bio Nemanjin otac treba razlikovati od pitanja ko je vladao neposredno pre njega.
+
+    [Marija Vasilijević, Imagining the Ruler’s Genealogy in Medieval Serbia, 2017, str. 77, napomena 21](https://resee.acadsudest.ro/sites/default/files/sites/default/files/articole/2017_05_Vasilijevic.pdf#page=5) · [Komentar uz Stefanovu II glavu, napomena 5](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#ii_5)
+
+[^9]: **Šta je Sava čuo od oca**
+
+    Stefan opisuje predaju prestola i monašenje u X glavi. Otuda i ime Simeon u naslovima oba žitija. Sava u punom tekstu opisuje šta su dobili Stefan i Vukan, a pod 11. februarom beleži molbu za blagoslov i očevu molitvu. U izdanju koje ovde pratimo uz zapovest je upućeno na Jevanđelje po Jovanu 15, 12. Citat je iz prevoda Lazara Mirkovića u redakciji Dimitrija Bogdanovića, Beograd 1986.
+
+    [Stefan, X, 4 i 7–8](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#x_4) · [Sava, predaja vlasti i napomene o Vukanu](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Sava, odeljak o bolesti i smrti, pod 11. februarom](https://rastko.rs/knjizevnost/liturgicka/svsava-zitije_sv_simeona.html)
+
+[^10]: **Šta Stefan piše o Vukanu**
+
+    U XIV glavi Stefan unosi u žitije obraćanje Savi. U njemu optužuje brata i moli da Sava donese očeve mošti. Ime Vukan, pomoć ugarskog kralja Emerika i godina proterivanja razjašnjeni su u napomenama 6 i 7. U napomeni 11 opisan je postepeni povratak na vlast. Stefan je učesnik sukoba. Njegovu optužbu čitamo u književnom tekstu nastalom godinama kasnije.
+
+    [Stefan, XIV, pismo Savi](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Komentari uz XIV, 6–11](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#xiv_6)
+
+[^11]: **Šta je zapisao primalac**
+
+    Sava molbu pripisuje obojici braće i u svom tekstu kao povod navodi nemire na Svetoj Gori. Stefan u prvi plan stavlja rat u zemlji. Ne možemo ustanoviti da li oba pisca prenose isti dopis. Sava beleži dolazak u Hvosno, ko ga je sačekao i kako su sinovi nosili očevo telo. Iz tog opisa se ne vidi koliko su ga dugo nosili, a ni kada su se braća pomirila.
+
+    [Sava, deo o prenosu moštiju, od poslanice do polaganja u Studenici](https://rastko.rs/knjizevnost/liturgicka/svsava-zitije_sv_simeona.html) · [Sava, celo žitije i komentar](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Stefan, XIV, poziv i Savin odgovor](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#xiv_15)
+
+## Ko je bio pre Nemanje?
+
+Kad bih ti prepričao našu istoriju onako kako mi je ostala u glavi iz škole, ispalo bi da je Stefan Nemanja lično dočekao Slovene na Dunavu. Negde između njihovog dolaska i Nemanje izgubilo mi se dobrih petsto godina.
 
 ## Od Stefana Nemanje unazad
 

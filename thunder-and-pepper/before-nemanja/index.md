@@ -1,17 +1,153 @@
 ---
-title: "Who came before Nemanja? · Thunder & Pepper"
-description: "If I told you the history of Serbia the way I remember it from school, you’d think Stefan Nemanja himself was there on the banks of the Danube to welcome the Slavs. Somewhere between their arrival and Nemanja, I lost a good five hundred years."
+title: "What was the name of Saint Sava’s grandfather? · Thunder & Pepper"
+description: "A story of three generations of one family. Why did Nemanja’s father, Nemanja himself and his sons all quarrel with their brothers over land?"
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# Who came before Nemanja?
-
-If I told you the history of Serbia the way I remember it from school, you’d think Stefan Nemanja himself was there on the banks of the Danube to welcome the Slavs. Somewhere between their arrival and Nemanja, I lost a good five hundred years.
+# What was the name of Saint Sava’s grandfather?
 
 Bogdan Vučković · Thunder & Pepper · Series four
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
+Someone can spend a whole evening telling you about their grandfather. You find out who he fell out with, why he left home and how he came back, all without once hearing the man’s name.
+
+That’s how it was for me reading Stefan the First-Crowned.
+
+The way I remembered it from school, Stefan Nemanja came first. When I started wondering who came before him, I thought I could at least go back one generation without much trouble. Two of Nemanja’s sons, Stefan the First-Crowned and Saint Sava, wrote about their father. Surely somewhere along the way they’d mention their grandfather’s name.
+
+Sava writes that his father was born on the Ribnica in Zeta, near what is now Podgorica. It was Stefan who explained how the family came to be there. He’d heard, he says, that his grandfather’s brothers had taken his land from him. His grandfather took refuge in the part of the country he came from, and there his son Nemanja was born. Nemanja was still a child when the family returned to Raška.[^1]
+
+Neither of them tells us their grandfather’s name.
+
+In the very next chapter Stefan lists all the lands his father was given to govern when he came of age. Toplica, Ibar, Rasina and Reke. He doesn’t say who gave them to him.[^2]
+
+How much say did Nemanja have over his own share of the land? That was what he and his brothers quarrelled about, too.
+
+In Stefan’s account, Nemanja had already built a church dedicated to the Mother of God near present-day Kuršumlija. While he was building a second church nearby, dedicated to Saint Nicholas, his brothers took him to task for starting work without so much as asking them.
+
+Stefan says his father answered them with a smile.
+
+“If it is good, let the good be mine. If it is evil, let the evil be mine too.”[^3]
+
+Serbia’s ruler at the time was Nemanja’s eldest brother Tihomir, who held the title of Grand Župan. The other brothers came to an agreement with him. They summoned Nemanja, shackled him hand and foot and locked him in a cave.
+
+I read on to see how Nemanja got out of the cave. Stefan gives us his father’s prayer to Saint George in great detail. Then, in the very same sentence in which the saint answers the prayer, Nemanja is already building the monastery of Đurđevi stupovi in the hills above present-day Novi Pazar.
+
+Now it was his brothers’ turn to go into exile. They hired an army in the Byzantine Empire, but Nemanja defeated them at Pantin in Kosovo. One of the brothers drowned. Stefan doesn’t name him, though he’s generally thought to have been Tihomir.[^4]
+
+What became of the other brothers?
+
+Years later, on 27 September 1186, two envoys came to Dubrovnik to make peace. The opening lines of the treaty say they represent Grand Župan Nemanja and his brothers, Prince Stracimir and Prince Miroslav.[^5]
+
+That’s the very same Miroslav the *Miroslav Gospel* is named after.
+
+Towards the end of the book, one of the scribes, Gligorije, left a few lines about his work. He says he decorated the Gospel with gold. He asks the prince not to forget him. And where he tells us who he did it for, we read “for Miroslav, son of Zavida”.[^6]
+
+In Bijelo Polje, on the River Lim, Miroslav built the Church of Saint Peter. Take a look at how the prince introduced himself in the inscription above the door.
+
+![Prince Miroslav’s inscription in Bijelo Polje. The second line reads “son of Zavida”.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png)
+
+Bijelo Polje · Church of Saint Peter on the Lim · [Miodrag Marković, Zograf 36 (2012), p. 23, fig. 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · Detail from the page · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+There it is in the second line, “son of Zavida”. Only then does the prince give his own name.[^7]
+
+The treaty tells us Miroslav was Nemanja’s brother. The Gospel and the inscription tell us he was Zavida’s son. That’s how historians came to the conclusion that Zavida was Nemanja’s father too. In the end, to find out the name of Sava and Stefan’s grandfather, I had to ask their uncle.[^8]
+
+A quarrel with his brothers had forced Zavida to leave the country. His son came out of a similar quarrel as Grand Župan. Now it was Nemanja’s turn to divide the land among his sons.
+
+He left the throne to Stefan and made his elder son Vukan Grand Prince. Their youngest brother, Sava, tells us in two words how much Vukan got.
+
+“Enough land.”
+
+Nemanja went on to become a monk and took the name Simeon. At Hilandar Monastery, sensing that his father was near death, Sava asked him to bless his sons once more. His father raised his hands and, in the middle of his prayer, repeated a command he’d given them before.
+
+“Love one another!”[^9]
+
+Three years later, in the spring of 1202, Vukan drove Stefan out and took the throne with the help of the king of Hungary.
+
+Stefan eventually won back the throne. In his account of his father’s life he included a letter he then wrote to Sava, asking him to bring their father’s relics home to Serbia from Hilandar. In it he describes what Vukan did to him.
+
+At that point I went back to the beginning of the book. There, Stefan tells us how his grandfather’s brothers took his land from him. Now he’s writing about himself.
+
+“And he took my lands from me and laid them waste.”[^10]
+
+If I’d only read Stefan, it would never have occurred to me that Vukan had also asked Sava to bring their father home. Sava says they both asked him.
+
+When Sava reached Hvosno, in what is now Metohija, with his father’s relics, Stefan and Vukan were there to meet him. Sava writes that the sons carried their father’s body themselves and laid it in the tomb Nemanja had prepared for himself at Studenica while he was still alive.[^11]
+
+## Sources and notes
+
+[^1]: **What the grandsons heard about their family**
+
+    In Chapter II, Stefan says outright that he’s retelling what he heard. He describes how his grandfather lost his land and how he came back. The name Zavida appears in the modern commentary on that chapter. In the closing pages of his Life, Sava mentions the Ribnica in Zeta as he looks back over his father’s life. Stefan calls the same region Duklja. The exact birthplace is a matter of debate, so I’ve kept Sava’s wording here. Both sons wrote in the early thirteenth century. The only complete manuscript copy of Stefan’s work described by the editor dates from the second decade of the fourteenth century.
+
+    [Stefan the First-Crowned, Life of Saint Simeon, Chapter II and the introduction on the manuscript copies](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Commentary on II, 5 and 8–9](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#ii_5) · [Saint Sava, Life of Saint Simeon Nemanja, full text](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html)
+
+[^2]: **Which lands were these?**
+
+    In Chapter III, Stefan lists the regions but doesn’t say who put Nemanja in charge of them. He gives a fuller account of Dubočica, the area around Leskovac. According to Stefan, the Byzantine emperor Manuel I Komnenos summoned Nemanja to meet him near Niš and granted Dubočica to him and his descendants. That grant tells us nothing about how Nemanja acquired Toplica.
+
+    [Stefan, III, especially notes 2 and 6–12](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_2) · [Dubočica and Nemanja’s descendants](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_11)
+
+[^3]: **Why the brothers came to Toplica**
+
+    The church dedicated to the Mother of God appears at the end of Chapter III. Stefan puts the conversation with the brothers a chapter later, in Chapter IV, when work was under way on the Church of Saint Nicholas. The smile and the reply both come from Stefan’s Life. His portrait of his father follows the conventions of a saint’s life. No record of the conversation survives from the time the church was being built. At the beginning of his own account, Sava lists the churches in the opposite order, Saint Nicholas first and then the church dedicated to the Mother of God.
+
+    [Stefan, III–IV](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Toplica, commentary on III, 18](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iii_18) · [What the dispute was about, commentary on IV, 4](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_4)
+
+[^4]: **Who ruled before Nemanja?**
+
+    In Chapter IV, Stefan identifies the ruler as Nemanja’s eldest brother. In Chapter V, he leaves the brother who drowned unnamed. The editor gives the name Tihomir in both places. Another clue to the family ties comes from an inscription at the monastery of Đurđevi stupovi near Berane. It identifies Župan Prvoslav as the son of Grand Župan Tihomir and the nephew of Nemanja. The text of the inscription survives only in a later copy. The monastery Nemanja founded in this story bears the same name and stands near Novi Pazar.
+
+    [Stefan, IV, 10](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_10) · [The vow to Saint George, IV, 22](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#iv_22) · [Pantin, V, 4 and 15](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#v_4) · [Jelica R. Stojanović, p. 152, text of the inscription at Budimlja](https://pefja.kg.ac.rs/wp-content/uploads/2022/09/12-Zbornik-Identitetske-promene-2022-Jelic%D0%B0.pdf#page=8)
+
+[^5]: **Who was related to whom?**
+
+    The treaty of 27 September 1186 is held in the State Archives in Dubrovnik. Its opening lines name the men on whose behalf the envoys came. This part of the treaty explicitly calls Stracimir and Miroslav Nemanja’s brothers. The treaty doesn’t tell us which of them had a hand in Nemanja’s imprisonment or how the brothers later came to terms.
+
+    [Ivana Komatina, Mešovita građa XLV, 2024, translation on pp. 25–26](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=17) · [Reproductions of documents 28 and 28a, pp. 27–28](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=19)
+
+[^6]: **Gligorije’s request**
+
+    Towards the end of the Miroslav Gospel, one of the scribes records whom he worked for. In Tomislav Jovanović’s edition, the heading gives the name as Grigorije, while the translation of the scribe’s note itself gives Gligorije. I’ve used the form in the note. The scribe’s remark about gold refers to the decoration of the book.
+
+    [Tomislav Jovanović, Hrestomatija srednjovekovne književnosti II, Belgrade, 2012, introduction on p. 11 and the scribe’s note on p. 12](https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=12) · [Readings of the scribe’s note and the inscription side by side, J. R. Stojanović, p. 152](https://pefja.kg.ac.rs/wp-content/uploads/2022/09/12-Zbornik-Identitetske-promene-2022-Jelic%D0%B0.pdf#page=8)
+
+[^7]: **Two words under the whitewash**
+
+    When Sava Kosanović, a schoolteacher in Sarajevo, published the inscription in 1871, the letters were hard to make out under the whitewash. He missed Zavida’s name and misread Miroslav’s. Vladimir R. Petković published a reliable reading in 1922. Miodrag Marković gives this account of how the inscription was deciphered and reproduces the photograph. The Serbian version of this story gives the words on the stone in modern spelling.
+
+    [Miodrag Marković, O ktitorskom natpisu kneza Miroslava u crkvi Svetog Petra na Limu, Zograf 36, 2012, pp. 21–22, note 5](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=1) · [Photograph of the inscription, p. 23, fig. 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3)
+
+[^8]: **How Zavida got into the family tree**
+
+    Two sources explicitly name Zavida as Miroslav’s father. The inference that Zavida was also Nemanja’s father rests on the fact that Miroslav and Nemanja were brothers. Marija Vasilijević also gives an example of how later genealogies tangled up the family ties. They make Zavida Nemanja’s brother and even credit him with building Miroslav’s church. Who Nemanja’s father was and who ruled immediately before him are two separate questions.
+
+    [Marija Vasilijević, Imagining the Ruler’s Genealogy in Medieval Serbia, 2017, p. 77, note 21](https://resee.acadsudest.ro/sites/default/files/sites/default/files/articole/2017_05_Vasilijevic.pdf#page=5) · [Commentary on Stefan’s Chapter II, note 5](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#ii_5)
+
+[^9]: **What Sava heard from his father**
+
+    In Chapter X, Stefan describes how his father handed over the throne and became a monk. That’s why the name Simeon appears in the titles of both Lives. In the full text of his Life, Sava describes what Stefan and Vukan each received. In the entry for 11 February he records his request for a blessing and his father’s prayer. The edition used here refers the reader to John 15:12 for the commandment. The Serbian quotation comes from Lazar Mirković’s translation, edited by Dimitrije Bogdanović, Belgrade, 1986.
+
+    [Stefan, X, 4 and 7–8](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#x_4) · [Sava, the transfer of power and notes on Vukan](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Sava, the section on illness and death, entry for 11 February](https://rastko.rs/knjizevnost/liturgicka/svsava-zitije_sv_simeona.html)
+
+[^10]: **What Stefan writes about Vukan**
+
+    In Chapter XIV, Stefan includes his appeal to Sava in the Life. In it he accuses his brother and asks Sava to bring their father’s relics home. Notes 6 and 7 identify the brother as Vukan, describe the help he received from King Emeric of Hungary and give the year Stefan was driven out. Note 11 describes Stefan’s gradual return to power. Stefan was a party to the conflict. We’re reading his accusation in a literary work written years later.
+
+    [Stefan, XIV, letter to Sava](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Commentary on XIV, 6–11](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#xiv_6)
+
+[^11]: **What the recipient wrote**
+
+    Sava says the request came from both brothers and gives unrest on Mount Athos as the reason for it. Stefan gives more weight to the war at home. We can’t establish whether the two authors are quoting the same letter. Sava records his arrival in Hvosno, who met him there and how the sons carried their father’s body. His account leaves open how long they carried it and when the brothers made peace.
+
+    [Sava, the section on the transfer of the relics, from the letter to the burial at Studenica](https://rastko.rs/knjizevnost/liturgicka/svsava-zitije_sv_simeona.html) · [Sava, the complete Life and commentary](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Stefan, XIV, the request and Sava’s reply](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#xiv_15)
+
+## Who came before Nemanja?
+
+If I told you the history of Serbia the way I remember it from school, you’d think Stefan Nemanja himself was there on the banks of the Danube to welcome the Slavs. Somewhere between their arrival and Nemanja, I lost a good five hundred years.
 
 ## Working back from Stefan Nemanja
 
