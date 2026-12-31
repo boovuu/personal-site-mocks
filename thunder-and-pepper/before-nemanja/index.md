@@ -1,17 +1,205 @@
 ---
-title: "What was the name of Saint Sava’s grandfather? · Thunder & Pepper"
-description: "A story of three generations of one family. Why did Nemanja’s father, Nemanja himself and his sons all quarrel with their brothers over land?"
+title: "What was the name of Nemanja’s grandfather? · Thunder & Pepper"
+description: "In a single sentence, Anna Komnene mentions two men, either of whom could have been Nemanja’s grandfather. One brought the hostages. The other was one of them."
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# What was the name of Saint Sava’s grandfather?
+# What was the name of Nemanja’s grandfather?
 
 Bogdan Vučković · Thunder & Pepper · Series four
 
-[English](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
-
 Someone can spend a whole evening telling you about their grandfather. You find out who he fell out with, why he left home and how he came back, all without once hearing the man’s name.
+
+To find out what Saint Sava’s grandfather was called, I had to ask Sava’s uncle. This time I can ask Stefan Nemanja himself.
+
+By the time Nemanja issued his charter to Hilandar Monastery, he had taken the monastic name Simeon. He’s barely finished explaining how God gave the Greeks emperors and the Hungarians kings when he gets to his own family. God, he says, granted
+
+“our great-grandfathers and our grandfathers the right to rule this Serbian land.”[^nd1]
+
+Wait a minute. How long had his family been ruling Serbia by then?
+
+![Hilandar’s founding charter. The great-grandfathers and grandfathers appear in line eight.](https://bogdanvuckovic.com/assets/balkan/hilandar-6dfd9c72f.jpg)
+
+Hilandar · Late 12th century · The great-grandfathers and grandfathers appear in line eight. [View the original image and credits](https://commons.wikimedia.org/wiki/File%3ASerbian_Cyrillic_Serbian_Language_Serbian_Nation_Stefan_Nemanja_Nemanjic_King_of_Serbia_Serbian_Orthodox_Hilandar_Monastery_Saint_Sava_of_Serbia_founding_charter_1198_high_res.png)
+
+I read the charter all the way to the end. I now know that he left Hilandar four apiaries. One in Trpeze, another in Dabšor, a third in Goliševo and a fourth in Parici. Two men assigned to each. I even know how much salt he gave the monastery. Thirty measures.
+
+Not a word about his grandfather’s name.
+
+I went back to the beginning to see if I could at least find out where those grandfathers of his had ruled. But Nemanja has already moved on to his own reign. Among the lands he took from Byzantium he lists the region of Lab, along with the town of Lipljan.
+
+Some twenty years before Nemanja was born, a Serbian ruler named Vukan had fought the Byzantines over Lipljan. This župan shared a name with Nemanja’s eldest son. Some historians think he may have been Nemanja’s grandfather.
+
+How did Vukan come to be in Raška? According to the *Chronicle of the Priest of Duklja*, King Bodin of Duklja conquered Raška and entrusted it to two župans from his court, Vukan and Marko. They swore allegiance to Bodin and his heirs. The oath also bound their sons.
+
+Now I can even tell you the name of Bodin’s grandfather. He was Prince Stefan Vojislav, who defeated a Byzantine army near Bar in the 1040s. His son Mihailo succeeded him, and Mihailo’s son Bodin succeeded him in turn. In that passage the chronicler doesn’t name a single son of either Vukan or Marko.[^nd2]
+
+If Vukan hadn’t set fire to Lipljan in 1093, I doubt I’d ever have heard of his two nephews.
+
+According to the Byzantine princess Anna Komnene, her father, Emperor Alexios, marched against Vukan. Vukan withdrew to Zvečan and sent word that he would give the emperor some of his own relatives as hostages. Alexios agreed to peace. He left men behind to rebuild the ruined forts and wait for the hostages, then returned to Constantinople.
+
+Vukan kept putting it off, day after day. Within a year he was back on the emperor’s lands, waging war.
+
+Only when Alexios came back to Lipljan did Vukan hand over some twenty hostages. The only ones Anna names are Vukan’s nephews, Uroš and Stefan Vukan.[^nd3]
+
+That was where [the story of the two hostages](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#vukan) ended. I still had to find out whether they ever made it home.
+
+Uroš probably did. Historians generally identify him as the future ruler of Raška, Grand Župan Uroš I.[^nd4]
+
+But what became of Vukan’s son? Did he even have one?
+
+Remember why Nemanja was born near what is now Podgorica? Stefan the First-Crowned tells us what he’d heard about his grandfather. A quarrel with his brothers had forced him to take refuge in Duklja. That was where his son Nemanja was born. Stefan doesn’t name the brothers.[^nd5]
+
+The historian Ljubomir Kovačević suggested that Nemanja’s father Zavida was Vukan’s son.
+
+A century later Tibor Živković suggested that the family quarrel was a struggle over who would rule after Vukan died. In his reconstruction Zavida briefly succeeded Vukan before the very two men Vukan had taken to Lipljan drove him out. That would make Uroš and Stefan Vukan Zavida’s first cousins, the sons of his father’s brother.[^nd6]
+
+It all fit together nicely until I saw where the Polish historian Jan Leśny had put Zavida on that very same family tree.
+
+In his view, Uroš was Zavida’s father.[^nd7]
+
+There they were, in a single sentence of Anna’s account. Two men, either of whom might have been Nemanja’s grandfather. One had brought the hostages. The other was one of them.
+
+How old was Uroš, then, when his uncle handed him over to the emperor?
+
+Sava says his father lived to be 86. Take 86 away from 1199, the year Nemanja died, and I get 1113. So just twenty years or so after that meeting in Lipljan, Uroš would already have had a grandson.
+
+As soon as I read about an uncle handing over his two nephews, I pictured two boys. I went back to check. Anna never says how old they were.[^nd8]
+
+I went back to Živković. For the two men from Lipljan to have driven Zavida out, I had to read *cousins* where Stefan wrote *brothers*. More precisely, the sons of Zavida’s paternal uncle. I’d accepted that without a second thought.
+
+What if I read [that treaty with the people of Dubrovnik](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#deda) from the previous story the same way?
+
+The treaty says Prince Miroslav was Nemanja’s brother. The inscription on the church in Bijelo Polje says Miroslav was Zavida’s son. That’s how we came to the conclusion that Zavida was the father of both men. If their fathers were brothers, though, what that inscription gives us is the name of Nemanja’s uncle.[^nd9]
+
+Three years after the treaty, in the summer of 1189, Nemanja and his brother Stracimir welcomed Emperor Frederick Barbarossa and his crusaders to Niš. The Latin account of the meeting calls Stracimir Nemanja’s *germanus*, his full brother. Some fifteen lines further down, Miroslav turns up too. The writer calls him the *third brother*.[^nd10]
+
+Was that the writer’s way of telling us Miroslav was a more distant relative? I could just as easily tell you that two of my full brothers had come to visit and the third was coming tomorrow.
+
+While I was trying to work out whose brother Miroslav was, I found out whose grandfather he was.
+
+King Uroš’s. This was Stefan the First-Crowned’s son, who lived a century after the Uroš from Lipljan.
+
+Hang on. If Uroš’s father was Stefan the First-Crowned, surely his grandfather was Stefan Nemanja?
+
+When the Bulgarians looted the Church of Saint Peter on the Lim, the one with the inscription over the door saying Miroslav was Zavida’s son, they carried off a charter with a gold seal. King Uroš says it was the document
+
+“which my father had drawn up for Grand Prince Miroslav of Hum, his uncle and my grandfather.”[^nd11]
+
+If all that had survived alongside Miroslav’s name were the words “and my grandfather,” I’d still be trying to fit him into the family tree. Luckily, Uroš also told us how Miroslav was related to his father. Uroš called his grandfather’s brother “grandfather” too.
+
+Only then did I remember that Stefan the First-Crowned had also issued a charter to Hilandar. I laid it beside his father’s.[^nd12]
+
+**Father · Nemanja**
+
+> “our great-grandfathers and our grandfathers […] he appointed *me* grand župan”
+
+**Son · Stefan**
+
+> “our great-grandfathers and our grandfathers […] he appointed *my lord and father* grand župan”
+
+Excerpts from translations of the two Hilandar charters. Square brackets mark an omission.
+
+Where Nemanja says “me,” Stefan had to say “my lord and father.” He could leave the grandfathers and great-grandfathers just as they were.
+
+If I’d asked father and son for the name of their paternal grandfather, I’d have got two different answers. But when they explain how their family came by the right to rule Serbia, they can both say the same thing.
+
+I still don’t know the name of Nemanja’s grandfather. What stuck with me from school was that Nemanja came first. I wish someone had read us Nemanja’s own words about what he did with Serbia.
+
+“And I restored my ancestral lands.”
+
+## Whose son was Zavida?
+
+### Ljubomir Kovačević · 1900
+
+Vukan (the župan who handed over the hostages) → ? → Zavida → Stefan Nemanja
+
+In that case, Uroš could have been Zavida’s cousin, the son of his father’s brother. Živković saw their dispute as a struggle to succeed Vukan. [^nd6]
+
+### Jan Leśny · 1988
+
+Uroš I (possibly one of the hostages) → ? → Zavida → Stefan Nemanja
+
+If Uroš was Zavida’s father, Nemanja would have been the former hostage’s grandson. The dates pose an additional difficulty for this theory. [^nd7]
+
+Both family trees start from the generally accepted conclusion that Zavida was Nemanja’s father. The evidence for that link is indirect too. [^nd9]
+
+## Sources and notes
+
+[^nd1]: **Where to find the apiaries and the grandfathers**
+
+    The voice we hear in Hilandar’s founding charter, issued in the late 12th century, is Nemanja’s. By then he was already the monk Simeon. At the beginning he describes how he became grand župan and what lands he conquered. The apiaries and salt come in the last paragraph. In the translation we’re reading, “Greek land” means territory under Byzantine rule. The names of all four places and the number of men assigned to the apiaries come from that same translation. Who composed the text and who held the pen are separate questions. The image of the charter is in the public domain. The line was highlighted for this edition.
+
+    [Simeon Nemanja’s Hilandar Charter, translation and commentary by Dimitrije Bogdanović](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [Full-size image and provenance](https://commons.wikimedia.org/wiki/File%3ASerbian_Cyrillic_Serbian_Language_Serbian_Nation_Stefan_Nemanja_Nemanjic_King_of_Serbia_Serbian_Orthodox_Hilandar_Monastery_Saint_Sava_of_Serbia_founding_charter_1198_high_res.png)
+
+[^nd2]: **Who did Vukan and Marko swear allegiance to?**
+
+    In Duklja we can trace three generations of rulers. Stefan Vojislav defeated a Byzantine army near Bar in 1042/43. His son Mihailo succeeded him, followed by Mihailo’s son Bodin. The story of Bodin entrusting Raška to Vukan and Marko comes from the Chronicle, written at a later date. We’re reading the passage as quoted and discussed by Živković. Živković himself allows that the oath could have covered children yet to be born. It tells us neither whether the župans already had sons nor whether the two men were brothers.
+
+    [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Predrag Komatina, Vukan, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-v/page/vukan) · [Tibor Živković, A Hypothesis on the Origins of Grand Župan Uroš I, p. 9](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=1) · [On the sons who may not yet have been born, p. 13](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=5)
+
+[^nd3]: **Two hostages out of how many?**
+
+    Anna Komnene wrote in the 12th century about a war her father Alexios I had fought. She describes the first promise and the attack in Book IX, section IV. The names appear in section X. The Serbian translation reads “up to twenty in number,” while the English gives a total of twenty. Uroš and Stefan Vukan are among them. The Serbian edition calls them *sinovci*, the sons of a brother. The English has the broader term *nephews*. The capture of Lipljan is generally dated to 1093 and the handover of the hostages to around 1094.
+
+    [Anna Komnene, Byzantine Sources for the History of the Peoples of Yugoslavia III, pp. 385–387](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=203) · [Both names at the top of p. 389](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=204) · [The Alexiad IX, translated by Elizabeth Dawes, pp. 220–222 and 233](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+[^nd4]: **Who ruled between Vukan and Nemanja?**
+
+    Anna gives no account of the hostages’ return. The identification of her Uroš with Grand Župan Uroš I is widely accepted. According to Ivana and Predrag Komatina’s reconstruction, three of Uroš’s sons held the office of grand župan in succession in the years before Nemanja’s rise to power. They were Uroš II, Beloš and Desa. Nemanja’s elder brother Tihomir followed Desa, and Nemanja succeeded him around 1166. Knowing the order of succession still leaves open the question of whether Nemanja was related to Uroš and, if so, through whom.
+
+    [Živković, p. 13, especially notes 14 and 15](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=5) · [Ivana and Predrag Komatina, Family Patrimony and the Legacy of the First-Born Son, 2021, pp. 43–45. The site may run a browser check.](https://istrazivanja.ff.uns.ac.rs/index.php/istr/en/article/download/2173/2195/3977#page=9) · [Article record on the journal’s website](https://doi.org/10.19090/i.2021.32.36-54)
+
+[^nd5]: **Who was Nemanja’s father fleeing from?**
+
+    Stefan the First-Crowned explicitly says he’s passing on what he heard. In chapter II of his Life of Saint Simeon, the brothers go unnamed. The name Zavida appears only in the editor’s note. In the translation we followed in the first story, the brothers took his land from him. On p. 17, note 28, Živković argues for a reading in which they drove him out. Neither reading tells us whether Nemanja’s father had previously been grand župan.
+
+    [Stefan the First-Crowned, Life of Saint Simeon, II](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Note to chapter II](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html#ii_5) · [Živković on the translation, p. 17](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=9) · [Sava on Ribnica in Zeta](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html)
+
+[^nd6]: **How Vukan could have been Nemanja’s grandfather**
+
+    Ljubomir Kovačević, *Some Questions Concerning Stefan Nemanja*, Glas SKA 58, 1900, pp. 61–62, is cited here through Tibor Živković. In his 2005 article Živković explains how Uroš might have come to power. In his book *Portraits of Serbian Rulers* he names Stefan Vukan as another participant in the conflict. The idea that Zavida was Vukan’s son, ruled briefly and was driven out by his cousins, the sons of his father’s brother, rests on three linked assumptions. The year of Vukan’s death and the length of Zavida’s reign, if he reigned at all, remain uncertain.
+
+    [Živković, Istorijski časopis 52, p. 17 and notes 30–31](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=9) · [How he dates Uroš’s rise to power, p. 21](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=13) · [Portraits of Serbian Rulers, chapter on Zavida, pp. 119–121. Scribd may require you to sign in to see the preview.](https://www.scribd.com/document/758459508/Tibor-%C5%BDivkovi%C4%87-Portreti-Srpskih-Vladara-IX-XII-Vek)
+
+[^nd7]: **How Uroš could have been Nemanja’s grandfather**
+
+    In 1988 Jan Leśny suggested that Zavida was Uroš’s son. Here the people in the first reconstruction change roles. Uroš goes from being Zavida’s cousin on his father’s side to being his father. I checked the bibliographic record and the accounts of the theory given by Živković and Błażej Szefliński. I didn’t have access to Leśny’s full article. Szefliński finds the evidence for this link wanting and the theory hard to reconcile with Sava’s chronology.
+
+    [Jan Leśny, Roczniki Historyczne 54, 1988, pp. 63–75, bibliographic record](https://bazhum.muzhp.pl/authors/936#:~:text=Stefan%20Zawida) · [Błażej Szefliński, Chronologia życia Stefana Nemanji, pp. 108–109, especially notes 46 and 50](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
+
+[^nd8]: **How old were the nephews?**
+
+    Anna doesn’t say how old either nephew was. So the twenty years or so in our calculation don’t rule out the possibility that Uroš had a grandson. They show how much depends on the picture we have in mind of a hostage. At the end of the Life, Sava gives his father’s age at death as 86. Simple subtraction gives us an approximate year of birth. Comparing all of Sava’s figures shows why scholars consider both 1112 and 1113.
+
+    [Sava, Life of Saint Simeon Nemanja, the tally of years near the end of the text](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Szefliński, p. 109, conclusion on the years of birth and death](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=16)
+
+[^nd9]: **What exactly do the sources say about Zavida?**
+
+    The treaty of 1186 calls Miroslav and Stracimir Nemanja’s brothers. A note by the scribe Gligorije and the inscription above the church door in Bijelo Polje both explicitly name Miroslav’s father. The usual conclusion drawn from these three pieces of evidence is that Zavida was also Nemanja’s father. Reading Nemanja and Miroslav as the sons of two brothers is simply a way to test how much that conclusion depends on the meaning of the word “brother.”
+
+    [Treaty, translated by Ivana Komatina, pp. 25–26](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=17) · [Gligorije’s note, edited by Tomislav Jovanović, p. 12](https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=12) · [Miodrag Marković, photograph of Miroslav’s inscription, p. 23, figure 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3)
+
+[^nd10]: **Two words for “brother” in Niš**
+
+    The account of Barbarossa’s expedition attributed to Ansbert reads *germanus suus Chrazimerus* on p. 30, line 4. Lines 20–21 read *cum tercio fratre suo Mercilao*. In note 3 the editor puts a question mark beside the second name. The next page mentions a brother who rules Hum. Szefliński considers the possibility that Nemanja’s father might even have been the other hostage, Stefan Vukan. He ends by stating explicitly that he hasn’t proved it. The use of two different terms alone cannot settle the question of paternity.
+
+    [Latin text, edited by Anton Chroust, p. 30](https://www.dmgh.de/mgh_ss_rer_germ_n_s_5/index.htm#page/30/mode/1up) · [More on the Prince of Hum, p. 31](https://www.dmgh.de/mgh_ss_rer_germ_n_s_5/index.htm#page/31/mode/1up) · [Szefliński, p. 6, then pp. 10–12, especially the final paragraph](https://pressto.amu.edu.pl/index.php/bp/article/download/6315/6332#page=2) · [Abstract and publication details](https://doi.org/10.14746/bp.2015.22.37)
+
+[^nd11]: **Who does King Uroš call “grandfather”?**
+
+    King Stefan Uroš I, son of Stefan the First-Crowned, lived a century after Grand Župan Uroš I of the hostage story. In the 13th-century Lim Charter the king explains what was taken from the church. The quotation comes from a longer translation near the bottom of p. 135 in P. Radojković’s article. On the next page the king describes how he took sworn testimony about the former estate. This example shows how broadly Uroš uses the word “grandfather.” On its own it doesn’t tell us exactly how Nemanja and Miroslav were related.
+
+    [P. Radojković, Nemanja’s Charter to the People of Split, Istorijski zapisi, 1957, p. 135, section 4](https://istorijskizapisi.me/wp-content/uploads/2022/01/RADOJKOVIC-%E2%80%9ENemanjina-povelja-Splicanima.pdf#page=11) · [Translation continued on p. 136](https://istorijskizapisi.me/wp-content/uploads/2022/01/RADOJKOVIC-%E2%80%9ENemanjina-povelja-Splicanima.pdf#page=12) · [Szefliński, p. 6, note 9 refers to the edition of document no. 64, p. 227](https://pressto.amu.edu.pl/index.php/bp/article/download/6315/6332#page=2) · [Marković, p. 38, on the charter issued to the uncle](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=18)
+
+[^nd12]: **What the son changed in his father’s charter**
+
+    We’ve picked out two short phrases from each text and left out the passage between them. Stefan took over his father’s opening and adapted it to speak about his father. The two charters are useful here as an example of how a text passed from one generation of a family to the next. We couldn’t count them as two independent accounts of rulers from earlier generations. Nor does the term *dedovina*, “ancestral lands,” necessarily mean that every holding a ruler lists once belonged to his own grandfather.
+
+    [Nemanja’s charter and the commentary on the reference to ancestors](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [Stefan’s charter and the first comment on the change of grammatical person](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_02.html) · [Szefliński, pp. 108–109, on hereditary right](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
+
+## What was the name of Saint Sava’s grandfather?
 
 That’s how it was for me reading Stefan the First-Crowned.
 
