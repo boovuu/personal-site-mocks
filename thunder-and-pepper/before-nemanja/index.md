@@ -1,13 +1,271 @@
 ---
-title: "Who did Jovan Vladimir inherit Duklja from? · Thunder & Pepper"
-description: "The Chronicle names Petrislav as Vladimir’s father. A lead seal bears the name of Peter, archon of Duklja. Were they the same man?"
+title: "Who gave Petrislav control of Zeta? · Thunder & Pepper"
+description: "Four men in the Chronicle share the name Petrislav. One lived in Rome. Another was given Zeta. How do we get from one to the other?"
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# Who did Jovan Vladimir inherit Duklja from?
+# Who gave Petrislav control of Zeta?
 
 Bogdan Vučković · Thunder & Pepper · Series four
+
+Looking for the origins of Jovan Vladimir’s father, I came across a family who crossed the Adriatic.
+
+[Extended family tree](https://bogdanvuckovic.com/assets/balkan/petrislav-tree-en.svg)
+
+In the index at the back of the *Chronicle of the Priest of Duklja*, I found four men named Petrislav. Each entry tells you whose son he was.[^pt1]
+
+The first to appear in the story lived in Rome. His mother and his wife were both Roman. His son Pavlomir crossed the Adriatic with five hundred soldiers.
+
+I was looking for a different Petrislav, the father of Prince Jovan Vladimir. Vladimir ruled Duklja around the turn of the eleventh century.
+
+I found him sixteen pages later. Then I started drawing a family tree to see who had inherited land from whom. It led me all the way back to Pavlomir.[^pt2]
+
+## What the eldest son received
+
+According to the Chronicle, the ruler before Petrislav was his father, Hvalimir. Hvalimir inherited the kingdom from his own father, Tugemir. While he was still alive, he divided his lands among his three sons. He gave Zeta to Petrislav, the eldest, Travunija and Hum to Dragimir, and Podgorje to Miroslav.[^pt3]
+
+Zeta is what the chronicler calls the land around Lake Skadar, on what is now the border between Montenegro and Albania. In earlier Byzantine writings, this is where we find Duklja. To the west, beyond Kotor, you entered Travunija. That’s where Trebinje is today.[^pt4]
+
+The chronicler never says where Petrislav was born or where he lived before the land was divided. When his brother sets out to visit him, we learn which lake he crosses, but never where Petrislav is waiting for him.
+
+Miroslav, the youngest of the three, boarded a boat. A storm blew up as he was crossing Lake Skadar, called Blato in the Serbian translation. No one aboard survived. His brother, the chronicler tells us, took over Miroslav’s lands.
+
+Which of the two?
+
+In the very next sentence, a son named Vladimir is born to King Petrislav. That’s why it’s usually assumed that Podgorje, too, went to Petrislav. Where you’d expect the heir’s name in the Latin text, all it says is *frater eius*, his brother.[^pt5]
+
+### Hvalimir divides the land
+
+![Hvalimir has three sons. In this division of the land, Petrislav is Vladimir’s father and Dragimir and Miroslav are his paternal uncles.](https://bogdanvuckovic.com/assets/balkan/petrislav-uncles-en.svg)
+
+After Miroslav dies, one of his brothers takes over his land. The writer leaves the name out of that sentence.
+
+It’s hard to say how long Petrislav ruled. Vladimir was still a boy when he succeeded his father. By the time Tsar Samuel of Bulgaria marched into Duklja, the young prince was already on the throne. If we accept the usual date for that campaign, around 998, we’d put Petrislav’s reign in the second half of the tenth century.[^pt6]
+
+And in that very century, someone in Constantinople wrote down the name Hvalimir.
+
+## Who married Vlastimir’s daughter?
+
+In *On the Administration of the Empire*, the story of this family begins with a wedding just across the border from Duklja. It was in the days of Prince Vlastimir, who ruled Serbia in the mid-ninth century.
+
+Vlastimir gave his daughter in marriage to Krajina, son of Beloje, the župan or local ruler of Travunija. The groom also received a title from his father-in-law. He became archon of Travunija, its ruler. What follows are the names of Krajina’s son and grandson.
+
+His son was Hvalimir. His grandson, Čučimir.[^pt7]
+
+### Where does Hvalimir appear?
+
+![In the account from Constantinople Hvalimir is Krajina’s son and Čučimir’s father. In the Chronicle the second Hvalimir is Tugemir’s son and Petrislav’s father.](https://bogdanvuckovic.com/assets/balkan/petrislav-comparison-en.svg)
+
+Follow each branch from top to bottom. In one, Hvalimir has a son named Čučimir. In the other, his father is Tugemir.
+
+In the previous story we met two men named Hvalimir. The first was given Zeta by his father, Prelimir. The second succeeded his father, Tugemir, and gave Zeta to Petrislav. Now we have a third father, Krajina.
+
+The historian Ferdo Šišić noticed long ago how similar the names in the two family trees sound. The trouble is that in the account from Constantinople, Hvalimir is Čučimir’s father. In the Chronicle he’s Tugemir’s son.[^pt8]
+
+Open the Serbian edition of the work from Constantinople to pages 62 and 63. On the left are four generations of a family from Travunija. On the right begins the chapter on Duklja.
+
+Here I thought I’d finally find one of Petrislav’s predecessors. The writer knows how Duklja got its name. He knows of an old, abandoned town and goes on to list three inhabited ones. He doesn’t say who rules them.[^pt9]
+
+Outside the Chronicle, I couldn’t establish who ruled Duklja immediately before Petrislav. Going further back in the Chronicle took me to Travunija again. That was where Pavlomir, the son of the Petrislav who lived in Rome, came to claim his crown.
+
+## A ship from Apulia
+
+How did Pavlomir’s family come to be in Rome in the first place?
+
+Sailors aboard a ship from Apulia heard someone calling to them from a rock out at sea. They rowed over to see who needed help.
+
+There on the rock, the chronicler tells us, was Pavlomir’s grandfather, King Radoslav, with the men who had remained loyal to him. They were fleeing from the king’s son Časlav. When they saw he was about to catch up with them on the shore, they threw themselves into the sea and swam out to the rock.
+
+The sailors took them aboard and landed them at Siponto, on Italy’s Adriatic coast. Radoslav went on to Rome. There his companions persuaded him to marry. The son of that marriage was Petrislav, Časlav’s brother on his father’s side.[^pt10]
+
+They buried Radoslav in Rome, in the church of St. John Lateran. Petrislav, too, spent his life in Rome. Only after his death did his relatives fall out with other Romans. The quarrel would take part of the family across the Adriatic.
+
+No one in Rome could match Petrislav’s son Pavlomir in a fight. The writer says he loved going to war so much that they nicknamed him Belo, from the Latin word for war. In the end his relatives decided to take their families and leave Rome. They’d sooner move away than make peace with their enemies.
+
+Remember those five hundred soldiers? The chronicler takes care to tell us he hasn’t counted the women and children. They sailed from Apulia to Gruž and the mouth of the Ombla, near present-day Dubrovnik.[^pt11]
+
+![Rome and Apulia on the Italian peninsula. On the eastern side of the Adriatic are Dubrovnik, the hinterland of Travunija and the area around Lake Skadar.](https://bogdanvuckovic.com/assets/balkan/petrislav-region-en.svg)
+
+Radoslav is put ashore at Siponto. His grandson Pavlomir sails from Apulia, though the chronicler doesn’t say from which port. Gruž and the mouth of the Ombla are near Dubrovnik.
+
+In the account being written down in Constantinople in the mid-tenth century, refugees from nearby Epidaurum, now Cavtat, built Dubrovnik on a rock. The chronicler brings a second group of refugees there as well. When the people of Epidaurum heard that Pavlomir and his Romans had built a fort, they came down from the hills and joined them in building the town.[^pt12]
+
+When the people of Travunija heard that King Radoslav’s grandson had arrived, they came to fetch him and took him back to Travunija. There, on Ascension Day, the bans, or regional lords, joined the župans and the captains of a hundred men in making him king.
+
+## On the seventh day
+
+One day, as Pavlomir was entering a town in Travunija, he died suddenly. On the seventh day after his death, his wife gave birth to a son. She named him Tišemir.[^pt13]
+
+In my last drawing, Tišemir was right at the top. Now I could put three more names above his.
+
+In his lifetime, the Chronicle tells us, Pavlomir fought as far north as Srem. He and the Hungarians agreed that neither side would cross the Sava anywhere from its source to its confluence with the Danube. Only Travunija remained loyal to his widow and child. The writer tells us why. The queen’s family came from Travunija and Dubrovnik. The local nobles didn’t dare oppose her.
+
+We never learn the queen’s name, or the name of her daughter-in-law, the daughter of Ban Čudomir. Tišemir had two sons by her. One of them, Prelimir, gave Travunija to his son Boleslav.
+
+Once again it mattered where a mother came from. Boleslav took in his cousin Legec, the son of his father’s brother. When Legec’s sons were old enough to bear arms, they turned on the family that had taken in their father. Boleslav’s son Silvester escaped the massacre. His mother Kastreka fled with him to her native Dubrovnik. After the attackers died, people came to fetch Silvester to be their king.[^pt14]
+
+### Between the two Petrislavs
+
+![Eight generations from one Petrislav to the other](https://bogdanvuckovic.com/assets/balkan/petrislav-ruler-en.svg)
+
+This is one branch of the family story. The full tree also shows where the mothers of Tišemir and Silvester came from.
+
+Read just the fathers’ names and it looks as though the same throne passed neatly from father to son. Yet at one point in that very story, all that remained of a kingdom was the land the boy’s mother came from. Another time, to find their future king, people had to go to his mother’s hometown.
+
+Kastreka’s son Silvester had a son named Tugemir. Hvalimir succeeded Tugemir, and Hvalimir left Zeta to Petrislav, the father of Jovan Vladimir.
+
+That’s how the chronicler brings the family from Rome to Lake Skadar. Pavlomir belongs to the founding legend of Dubrovnik. Even much closer to Vladimir, in the part of the tree we worked through last time, we’d have just forty years for five generations if we took the sequence of events literally. I can’t tell how far back the family’s own memory goes or where the writer pieced different stories together.[^pt15]
+
+## Four letters from Oblun
+
+Can we find evidence outside the Chronicle for even one link in the chain, the one between Petrislav and Vladimir?
+
+On the hill of Oblun, beside Lake Skadar, the remains of a church stand within the walls of a fortress.
+
+About three meters from the church, someone found a small bronze object barely seventeen millimeters across. On one side is St. George with a spear. On the other, in the last line, the archaeologist Mladen Zagarčanin made out four Greek letters. ΠΕΤΡ.[^pt16]
+
+In 2015, Zagarčanin published the find as a new seal of Peter, archon of Duklja. He believes Peter was Hvalimir’s son. In the last story we looked at a drawing of another seal, made of lead, with an image of the Virgin Mary. On that seal, next to Peter’s name, you can read the name of the land he ruled.
+
+![Drawing of Peter’s lead seal with the Virgin Mary and a Greek inscription](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-petar.jpg)
+
+The lead seal from Schlumberger’s 1884 book. On the right of the drawing, beside Peter’s name, is his title, archon of Duklja. On the object from Oblun, there’s a prayer above the name.
+
+The inscription from Oblun gives us those four letters, ΠΕΤΡ, with neither a title nor the name of a land. The lead seal gives us both. To trace Vladimir’s father through the two objects, we’d first have to establish that they belonged to the same Peter. Then we’d have to show that this Peter was Petrislav, Vladimir’s father.[^pt17]
+
+I remembered that although we know neither where Petrislav was born nor where he held court, the chronicler does tell us where he was buried.
+
+## Where Kosara buried her husband
+
+When Jovan Vladimir was put to death at Prespa in 1016, his wife Kosara was given permission to take him home. According to the Chronicle, she buried him in the church of St. Mary in Krajina, where he had held court.
+
+Petrislav, too, according to the same writer, was buried in a church of St. Mary.
+
+In a paper on early churches dedicated to the Virgin Mary, I found an account of father and son buried under the same roof. The Latin quotation gives the father’s burial place as *Craini*. Just below, the translation reads “Gaženi (Krajini).”[^pt18]
+
+Where did Gaženi come from? I took out the edition of the Chronicle that compares the two surviving Latin manuscripts. For the son, it says *Craini*. For the father, one manuscript reads *Gazeni*, the other *Galoni*.[^pt19]
+
+If I accept what’s in those parentheses, I can end the story by saying that Kosara brought Vladimir back to his father.
+
+I don’t know whether Kosara walked past her father-in-law’s grave when she entered the church.
+
+## Sources and notes
+
+[^pt1]: **Four men in the index**
+
+    I’m reading the Latin version alongside Dragana Kunčer’s Serbian translation in *Gesta regum Sclavorum*, I, Belgrade, 2009. The index to this edition distinguishes the sons of Radoslav, Hvalimir, Mihalja (Mihailo in the tree) and Branislav. The last two appear in stories set in Bodin’s time. That gives us four entries in a book. For each man we have to look separately for evidence outside it.
+
+    [Index of personal names, p. 185](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=201) · [Mihalja’s son, p. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175) · [Branislav’s son, p. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179)
+
+[^pt2]: **Sixteen pages**
+
+    We find Radoslav’s son in chapters XXV and XXVI on p. 107, and Hvalimir’s in XXXIV on p. 123. Vladimir’s name appears alongside Petrislav’s on p. 125. In the Latin text the earlier Petrislav’s son is *Paulomirus*. I use Pavlomir, the form given in this translation. Pavlimir also occurs in the literature. For the dates of Vladimir’s reign, see note 6.
+
+    [Radoslav and Petrislav, p. 107](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=123) · [Pavlomir and his traveling companions, p. 109](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=125) · [Hvalimir and Petrislav, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Petrislav and Vladimir, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^pt3]: **Who gave Petrislav Zeta?**
+
+    Chapters XXXII–XXXIV give the order as Silvester, Tugemir, Hvalimir. Then comes the division of the land among Hvalimir’s three sons. The writer says Hvalimir died after handing the land over to his sons. In XXXV Petrislav bears the title of king. We’re told nothing of his coronation, his birthplace, the name of his mother or his wife, or the dates of his reign. The family relationships in the drawing follow this version. In XXXVI Dragimir is Vladimir’s paternal uncle. In XXXVII he is Vladimir’s brother.
+
+    [Latin text, p. 122](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=138) · [The division of the land, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [King Petrislav, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Paternal uncle, p. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Brother, p. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155)
+
+[^pt4]: **Duklja, Zeta and Travunija**
+
+    To locate Duklja and Travunija I’ve used the landmarks in chapters 30, 34 and 35 of *On the Administration of the Empire*, translated by Božidar Ferjančić in *Byzantine Sources for the History of the Peoples of Yugoslavia*, II, 1959. Scholars generally date the spread of the name Zeta to the eleventh century. The chronicler’s use of that name for an earlier period is no guarantee that the boundaries coincided.
+
+    [The coast and Kotor, p. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Travunija and Duklja, pp. 62–63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Croatian Encyclopedia, Duklja](https://www.enciklopedija.hr/clanak/duklja) · [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^pt5]: **Which brother succeeded Miroslav?**
+
+    The translation of chapter XXXV says that Miroslav set out to visit his eldest brother. The Latin *maiorem* can also mean “older.” The sentence about the inheritance says only *frater eius*. Petrislav is the eldest and the next person named, so he is usually taken to be the brother in question. For the lake, the edition prints *Blatam*, with the manuscript form *Baltam* noted below the text. The reading is the editor’s. Neither the point of departure nor the landing place is given.
+
+    [Six lines and the variants at the foot of the page, p. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Serbian translation, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Lexicon of Montenegrin Dynasties, Peter](https://leks.canu.ac.me/web/lcd.php?OID=6234)
+
+[^pt6]: **What can we date?**
+
+    Chapter XXXVI describes Samuel’s attack on Vladimir’s land. Pirivatrić accepts a date of around 998 and mentions another proposal, 1009/10. The period I suggest here for Petrislav depends on the sequence of events and the descriptions of Vladimir’s youth in the Chronicle. Writing in the second half of the eleventh century, John Skylitzes knows of Vladimir and his marriage to Samuel’s daughter. He doesn’t name Vladimir’s father.
+
+    [Opening of chapter XXXVI, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [John Skylitzes, Byzantine Sources III, p. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Continued on p. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69)
+
+[^pt7]: **The family of the župan of Travunija**
+
+    Chapter 34 of the work produced in the circle of Constantine VII Porphyrogenitus in the mid-tenth century. Here Krajina is a personal name. Vlastimir’s daughter is unnamed. The writer speaks both of Krajina gaining independence and of the archons of Travunija always being subject to those of Serbia. Given that inconsistency, I won’t try to say exactly how independent he was. This translation renders the Greek forms *Φαλιμέρης* and *Τζουτζήμερις* as Hvalimir and Čučimir.
+
+    [Serbian Encyclopedia, Vlastimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vlastimir) · [Opening of chapter 34, p. 61](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=36) · [Marriage and descendants, p. 62, notes 218–220](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37)
+
+[^pt8]: **Same sound, different order**
+
+    I’ve taken Šišić’s observation from Ferjančić’s note 219. I checked the order myself. In the Byzantine writer’s account Hvalimir is Čučimir’s father. In the Chronicle he is Tugemir’s son. The same Chronicle also has a Hvalimir who is Prelimir’s son. Neither the similarity of the names nor the difference in their order tells us how the tradition came about.
+
+    [Ferjančić, p. 62, note 219](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Prelimir’s son, p. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Tugemir’s son, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139)
+
+[^pt9]: **Where the list of names ends**
+
+    A single scan of the book shows page 62 on the left and 63 on the right. Chapter 35 continues on the next page, where we find Gradac, Novigrad and Lontodokla. Nowhere in that chapter is the ruler of Duklja at the time named. His absence from the text doesn’t mean the land had no ruler. The book on court ceremonies gives a model for a letter to the archon of Duklja.
+
+    [Pages 62 and 63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Towns, p. 64](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=38) · [On Ceremonies, p. 78](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=45) · [Bojan Novaković, Duklja in De administrando imperio](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=1)
+
+[^pt10]: **Radoslav’s rock**
+
+    Where two texts run in parallel, I follow the Latin version and the translation in the corresponding column. That’s why the names here are Časlav, Siponto and Rome. I don’t identify this Časlav with the Serbian prince known from Byzantine sources. The story also explains how the rock got its name. I haven’t marked its location on the map.
+
+    [The pursuit, p. 83](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=99) · [The shore, p. 85](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=101) · [Časlav and the sailors in Latin, p. 86](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=102) · [Siponto and Rome, p. 87](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=103) · [Marriage and burial in Rome, p. 107](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=123)
+
+[^pt11]: **Five hundred soldiers**
+
+    Chapter XXVI connects the nickname *Bello* with the Latin *bellum*, war. The chronicler also uses the name Belimir in the same passage. The number of travelers is part of the story. Apulia is a region, and no particular port of departure is named. The map shows today’s coastlines. I haven’t drawn in an imaginary route for the ship.
+
+    [Bello and war, p. 108](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=124) · [Gruž and the Ombla, p. 109](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=125) · [Natural Earth, coastline and land](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/) · [Natural Earth, lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^pt12]: **Two stories about Dubrovnik**
+
+    Chapter 29 of the account from Constantinople describes the settlers from Epidaurum. In chapter XXVI of the Chronicle they build the town with the newcomers from Italy. Wawrzyniec Kowalski writes about Pavlomir as a hero of Dubrovnik legend. I don’t use these stories to establish the year the town was founded or the birthplace of either Petrislav. The Latin in chapter XXVII reads *in die ascensionis Domini*. Hence Ascension Day.
+
+    [Epidaurum and Ragusa, pp. 20–21](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=16) · [Latin text on the choice of king, p. 110](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=126) · [Pavlomir in Travunija, p. 111](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=127) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, p. 23](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=11)
+
+[^pt13]: **The seventh day after his death**
+
+    The Chronicle first recounts the fighting over Srem and the agreement with the Hungarians. The account of Pavlomir’s death and his son’s birth runs across a page break. The seven days are counted from the father’s death. I’ve kept the location of his death fairly general because the translation calls both the town and the region Travunija.
+
+    [The Sava and Pavlomir’s death, p. 113](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=129) · [The birth of his son in Latin, p. 114](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=130) · [Tišemir and his mother, p. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131)
+
+[^pt14]: **Two mothers’ homes**
+
+    Chapter XXVIII traces the queen’s family to Travunija and Lausium. Lausium is one of the chronicler’s names for Dubrovnik. In chapter XXXI Silvester flees with Kastreka to the town she came from. His return comes in XXXII. I’ve shown Prehvala as Prelimir’s wife. The text doesn’t specify that she was the mother of each of his sons.
+
+    [The names of Dubrovnik, p. 111](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=127) · [The widow and Ban Čudomir, p. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131) · [Prehvala, p. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Boleslav in Travunija, p. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Kastreka, p. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137) · [Silvester’s return, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139)
+
+[^pt15]: **How far the family story goes**
+
+    The edition is based on two late Latin copies. We don’t know how many parts originally made up the work. Kowalski discusses Pavlomir as a hero of local tradition. The calculation in the previous story holds only if the emperor in chapter XXX is John Tzimiskes and if the births follow the order of the story. Between his death in 976 and Vladimir’s in 1016, the five intervals from father to son could have averaged no more than eight years. That’s why the drawing shows the relationships in the text without making up dates for the reigns.
+
+    [Dragana Kunčer, preface to the edition](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=7) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, p. 23](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=11) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, p. 24](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=12) · [The previous story about Jovan Vladimir](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#jovan-vladimir)
+
+[^pt16]: **The object from the fortress**
+
+    Mladen Zagarčanin, *Novi pečat arhonta Petra*, Nova antička Duklja VI, 2015, pp. 201–208, especially the description of the find and fig. 1. The measurements, identification of the metal and reading of the letters come from his paper. The date 2015 is the year of publication. On the evidence of the lettering, the author suggests the tenth century. The published transcription, with a short prayer and the letters ΠΕΤΡ, gives neither a title nor the name of a land. I checked the text against the copy in the full issue of the journal. The publisher’s direct link keeps redirecting back to itself. The first link takes you to an image of the object. The second leads to the full volume, which may require you to sign in.
+
+    [CANU, Medieval Seals, image of the object from Oblun](https://leks.canu.ac.me/web/arhcg.php?OID=7239) · [Nova antička Duklja VI, article on the seal, especially pp. 203–206](https://www.academia.edu/31470775/Zbornik_Nova_anti%C4%8Dka_Duklja_VI_New_antique_Doclea_VI)
+
+[^pt17]: **Peter and Petrislav**
+
+    In 1884 Schlumberger published a drawing of the lead seal and his reading of the title on p. 433. On p. 434 he suggested a connection with Petrislav. Pirivatrić considers it likely. The dating is disputed. For the various proposals, see note 14 to the previous story. The drawing is in the public domain. Showing the objects separately doesn’t mean we know they belonged to two different people.
+
+    [Gustave Schlumberger, Sigillographie, p. 433](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=445) · [Proposed identification, p. 434](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=446) · [Source of the reproduction of the drawing](https://commons.wikimedia.org/wiki/File:Peter_of_Diokleia.jpg) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [The previous story about Jovan Vladimir](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#jovan-vladimir)
+
+[^pt18]: **What was added in parentheses**
+
+    In Benedikta Zelić-Bučan’s paper *The Earliest Churches of Our Lady among the Croats*, p. 255, *Craini* already appears in the Latin quotation. In the translation she puts Krajina in parentheses. To place both burials in the same church, we have to accept that reading. See also her notes 34, 36 and 38. For the burial in Krajina and Kosara’s relationship to Vladimir I follow the Chronicle here, and for the year of his death I follow Pirivatrić.
+
+    [B. Zelić-Bučan, p. 255](https://hrcak.srce.hr/file/134834#page=9) · [Vladimir’s court and grave, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^pt19]: **Two places in the index**
+
+    In chapter XXXV, p. 124, line 6 and the accompanying note, the edition prints *Gazeni* and records *Galoni* for the Belgrade manuscript. In chapter XXXVI, p. 136, the place given for Vladimir’s court and burial is *Craini*. The index on p. 191 lists them separately. The two entries leave two questions open. Was it the same place? Was it the same church?
+
+    [Petrislav, Latin text and variants, p. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Gazena in translation, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Vladimir, Latin text, p. 136](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=152) · [Krajina in translation, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Churches of St. Mary in the index, p. 191](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=207)
+
+## Who did Jovan Vladimir inherit Duklja from?
 
 In the Chronicle, two men named Hvalimir are each given Zeta. Which one was Vladimir’s grandfather?
 

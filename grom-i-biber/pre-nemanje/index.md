@@ -1,13 +1,271 @@
 ---
-title: "Od koga je Jovan Vladimir nasledio Duklju? · Grom i biber"
-description: "U Letopisu je Petrislav Vladimirov otac. Na jednom olovnom pečatu stoji ime Petra, arhonta Duklje. Da li je to isti čovek?"
+title: "Ko je Petrislavu ostavio Zetu? · Grom i biber"
+description: "U Letopisu su četvorica Petrislava. Jedan živi u Rimu, drugi dobija Zetu. Kako od jednog stižemo do drugog?"
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Od koga je Jovan Vladimir nasledio Duklju?
+# Ko je Petrislavu ostavio Zetu?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
+
+Tražeći odakle je došao otac Jovana Vladimira, stigao sam do jedne porodice koja je prešla Jadran.
+
+[Prošireni rodoslov](https://bogdanvuckovic.com/assets/balkan/petrislav-tree-sr.svg)
+
+U registru na kraju *Letopisa popa Dukljanina* našao sam četvoricu Petrislava. Uz svakog piše čiji je sin.[^pt1]
+
+Onaj koji se prvi pojavljuje u priči živeo je u Rimu. I majka i žena bile su mu Rimljanke. Njegov sin Pavlomir prešao je Jadran sa pet stotina vojnika.
+
+Ja sam tražio drugog Petrislava, oca Jovana Vladimira, kneza koji je vladao Dukljom na prelazu iz X u XI vek.
+
+Našao sam ga šesnaest strana dalje. A kad sam počeo da crtam od koga je ko nasledio zemlju, vratio sam se sve do Pavlomira.[^pt2]
+
+## Šta je pripalo najstarijem sinu
+
+Pre Petrislava vladao je njegov otac Hvalimir, kaže Letopis. Hvalimir je kraljevstvo nasledio od svog oca Tugemira, pa je još za života podelio zemlju trojici sinova. Najstarijem, Petrislavu, dao je Zetu, Dragimiru Travuniju i Hum, a Miroslavu Podgorje.[^pt3]
+
+Letopisac zove Zetom zemlju oko Skadarskog jezera, na današnjoj granici Crne Gore i Albanije. U starijim vizantijskim spisima tu ćemo naći Duklju. Zapadno od nje, iza Kotora, ulazilo se u Travuniju. Tamo je danas Trebinje.[^pt4]
+
+Gde se Petrislav rodio i gde je živeo pre deobe, pisac nam ne kaže. Čak i kad mu brat krene u posetu, znamo preko kog jezera putuje, ali ne znamo gde ga domaćin čeka.
+
+Najmlađi od trojice, Miroslav, ukrcao se na lađu. Dok je prelazio preko Blata, kako se u prevodu zove Skadarsko jezero, iznenada se digla oluja. Niko s lađe nije preživeo. Miroslavljevu zemlju, kaže pisac, preuzeo je njegov brat.
+
+Koji od dvojice?
+
+U sledećoj rečenici kralju Petrislavu rodio se sin Vladimir. Otuda se obično uzima da je i Podgorje pripalo Petrislavu. U latinskom tekstu na mestu naslednikovog imena stoji samo *frater eius*, njegov brat.[^pt5]
+
+### Hvalimir deli zemlju
+
+![Hvalimir ima tri sina. Petrislav je Vladimirov otac, a Dragimir i Miroslav njegovi stričevi prema ovoj deobi.](https://bogdanvuckovic.com/assets/balkan/petrislav-uncles-sr.svg)
+
+Posle Miroslavljeve smrti zemlju preuzima jedan od braće. U toj rečenici pisac izostavlja ime.
+
+Koliko je dugo Petrislav vladao, teško je reći. Vladimir je još bio dečak kada je nasledio oca. Kad je bugarski car Samuilo sa vojskom ušao u Duklju, mladi knez je već vladao. Ako je to bilo oko 998. godine, kako se često datuje taj pohod, Petrislava bismo tražili u drugoj polovini X veka.[^pt6]
+
+I baš u tom veku u Carigradu su zapisali ime jednog Hvalimira.
+
+## Kome je Vlastimir dao ćerku
+
+U spisu *O upravljanju carstvom* priča o toj porodici počinje jednom svadbom u susedstvu Duklje. Bila je u vreme kneza Vlastimira, koji je Srbijom vladao sredinom IX veka.
+
+Vlastimir je dao ćerku za Krajinu, sina travunskog župana Beloja. Mladoženja je od tasta dobio i zvanje arhonta, vladara Travunije. Odmah zatim saznajemo kako su se zvali Krajinin sin i unuk.
+
+Sin je bio Hvalimir. Unuk Čučimir.[^pt7]
+
+### Gde se javlja Hvalimir?
+
+![Po carigradskom spisu Hvalimir je Krajinin sin i Čučimirov otac. Po Letopisu drugi Hvalimir je Tugemirov sin i Petrislavljev otac.](https://bogdanvuckovic.com/assets/balkan/petrislav-comparison-sr.svg)
+
+Prati svaku granu odozgo nadole. U jednoj Hvalimir ima sina Čučimira, u drugoj oca Tugemira.
+
+U prethodnoj priči već smo sreli dvojicu Hvalimira. Prvom je otac Prelimir dao Zetu. Drugi je nasledio oca Tugemira i dao Zetu Petrislavu. Sad se javlja i treći otac, Krajina.
+
+Istoričar Ferdo Šišić je još davno primetio koliko slično zvuče imena u ova dva rodoslova. Nevolja je što je u carigradskom spisu Hvalimir Čučimirov otac, a u Letopisu je Hvalimir Tugemirov sin.[^pt8]
+
+U srpskom izdanju carigradskog spisa pogledaj strane 62 i 63. Na levoj su četiri kolena jedne porodice iz Travunije. Na desnoj počinje poglavlje o Duklji.
+
+Tu sam očekivao da ću konačno naći nekog Petrislavljevog prethodnika. Pisac zna kako je Duklja dobila ime, zna za stari, napušteni grad, a zatim nabraja tri naseljena. Ne kaže ko njima vlada.[^pt9]
+
+Van Letopisa nisam uspeo da utvrdim ko je vladao Dukljom neposredno pre Petrislava. A kad sam u samom Letopisu krenuo dalje unazad, opet sam se našao u Travuniji. Tamo je po krunu došao sin onog Petrislava iz Rima.
+
+## Brod iz Apulije
+
+Kako se Pavlomirova porodica uopšte obrela u Rimu?
+
+Mornari s jedne lađe iz Apulije čuli su kako ih neko doziva sa stene u moru. Zaveslali su da vide kome treba pomoć.
+
+Na steni je, priča letopisac, bio Pavlomirov deda, kralj Radoslav, s ljudima koji su mu ostali verni. Bežali su od kraljevog sina Časlava. Kad su videli da će ih stići na obali, bacili su se u more i doplivali do stene.
+
+Mornari su ih primili na brod i prevezli u Sipont, na italijanskoj obali Jadrana. Radoslav je produžio do Rima. Tamo su ga pratioci nagovorili da se oženi. Iz tog braka rodio se Petrislav, Časlavov brat po ocu.[^pt10]
+
+Radoslava su sahranili u Rimu, u crkvi Svetog Jovana u Lateranu. U Rimu je svoj vek proživeo i Petrislav. Tek posle njegove smrti izbila je između njegovih rođaka i drugih Rimljana svađa zbog koje će se deo porodice preseliti na drugu obalu Jadrana.
+
+Petrislavljevom sinu Pavlomiru u Rimu nije bilo ravna u borbi. Kaže pisac da je toliko voleo da ratuje da su ga prozvali Belo, po latinskoj reči za rat. Na kraju su njegovi rođaci odlučili da s porodicama napuste Rim. Bilo im je draže da se odsele nego da se pomire s protivnicima.
+
+Kod onih pet stotina vojnika letopisac je naročito napomenuo da u taj broj nisu ušle žene i deca. Iz Apulije su se lađama prebacili do Gruža i Omble, kod današnjeg Dubrovnika.[^pt11]
+
+![Rim i Apulija na Apeninskom poluostrvu. Na istočnoj su Dubrovnik, zaleđe Travunije i kraj oko Skadarskog jezera.](https://bogdanvuckovic.com/assets/balkan/petrislav-region-sr.svg)
+
+Radoslava iskrcavaju u Sipontu. Njegov unuk Pavlomir polazi iz Apulije, ali letopisac ne kaže iz koje luke. Gruž i ušće Omble su kod Dubrovnika.
+
+U priči koja se u Carigradu zapisivala sredinom X veka, Dubrovnik su na steni podigle izbeglice iz obližnjeg Epidaura, današnjeg Cavtata. Letopisac je tamo doveo i drugu grupu izbeglica. Kad su ljudi iz Epidaura čuli da je Pavlomir sa svojim Rimljanima podigao utvrđenje, sišli su s brda i zajedno s njima sazidali grad.[^pt12]
+
+Kad su čuli da je stigao unuk kralja Radoslava, ljudi iz Travunije došli su po njega i odveli ga u svoju zemlju. Tamo su ga banovi, župani i stotnici na Spasovdan postavili za kralja.
+
+## Sedmog dana
+
+Jednog dana, na ulazu u grad u Travuniji, Pavlomir je iznenada umro. Sedmog dana po njegovoj smrti žena mu je rodila sina. Dala mu je ime Tišemir.[^pt13]
+
+Na prošlom crtežu Tišemir je bio na samom vrhu. Sad sam iznad njega mogao da upišem još tri imena.
+
+Po Letopisu, Pavlomir je za života ratovao sve do Srema. S Ugrima se dogovorio da ni jedni ni drugi ne prelaze Savu, od izvora pa sve do ušća u Dunav. Njegovoj udovici i detetu ostala je poslušna jedino Travunija. Pisac kaže i zbog čega. Kraljičina porodica bila je iz Travunije i Dubrovnika. Domaći velikaši nisu se usuđivali da joj se suprotstave.
+
+Kraljici ne znamo ime. Nije zapisano ni ime njene snahe, ćerke bana Čudomira. S njom je Tišemir imao dvojicu sinova. Jedan od njih, Prelimir, dao je Travuniju svom sinu Boleslavu.
+
+Tu se ponovo pokazalo koliko je važno odakle je majka. Boleslav je primio kod sebe brata od strica, Legeca. Kad su Legecovi sinovi stasali za oružje, okrenuli su se protiv kuće koja je primila njihovog oca. Iz pokolja se spasao Boleslavov sin Silvester. Majka Kastreka pobegla je s njim u svoj rodni Dubrovnik. Posle smrti napadača ljudi su došli po Silvestera da im bude kralj.[^pt14]
+
+### Između dvojice Petrislava
+
+![Osam kolena od jednog do drugog Petrislava](https://bogdanvuckovic.com/assets/balkan/petrislav-ruler-sr.svg)
+
+Ovo je jedna izabrana grana porodične priče. U celom rodoslovu vidi se i odakle su bile majke Tišemira i Silvestera.
+
+Kad čitam samo imena očeva, izgleda kao da je jedan te isti presto uredno prelazio sa oca na sina. A po toj istoj priči, jednom je od cele kraljevine ostao jedino kraj iz kog je bila dečakova majka. Drugi put su po budućeg kralja morali da odu u grad njegove majke.
+
+Kastrekin sin Silvester imao je sina Tugemira. Tugemira je nasledio Hvalimir, a Hvalimir je ostavio Zetu Petrislavu, ocu Jovana Vladimira.
+
+Tako letopisac dovodi porodicu iz Rima do Skadarskog jezera. Pavlomir pripada predanju o postanku Dubrovnika. Čak i mnogo bliže Vladimiru, u onom delu stabla koji smo prošli put računali, za pet kolena ostalo bi svega četrdeset godina ako doslovno pratimo redosled događaja. Ne umem da kažem dokle u prošlost seže porodično pamćenje, a gde je pisac sastavio različite priče.[^pt15]
+
+## Četiri slova sa Obluna
+
+Možemo li bar za jedno koleno, od Petrislava do Vladimira, da nađemo potvrdu izvan Letopisa?
+
+Na brdu Oblun, uz Skadarsko jezero, među zidinama utvrđenja stoje ostaci crkve.
+
+Na oko tri metra od crkve nađen je mali bronzani predmet, jedva sedamnaest milimetara širok. Na jednoj strani je Sveti Đorđe s kopljem. Na drugoj, u poslednjem redu, arheolog Mladen Zagarčanin pročitao je četiri grčka slova. ΠΕΤΡ.[^pt16]
+
+Zagarčanin je nalaz objavio 2015. kao novi pečat dukljanskog arhonta Petra. On Petra smatra Hvalimirovim sinom. U prethodnoj priči gledali smo crtež jednog drugog pečata, olovnog, s Bogorodicom. Na njemu se uz Petrovo ime čita i kojom je zemljom vladao.
+
+![Crtež Petrovog olovnog pečata sa Bogorodicom i natpisom na grčkom](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-petar.jpg)
+
+Olovni pečat iz Šlumberžeove knjige iz 1884. Na desnoj polovini crteža uz Petrovo ime stoji i titula arhonta Duklje. Na predmetu sa Obluna iznad imena je molitva.
+
+Na primerku sa Obluna, uz ono ΠΕΤΡ, nema ni titule ni imena zemlje. Na olovnom imamo i jedno i drugo. Da bi nas zajedno doveli do Vladimirovog oca, trebalo bi najpre utvrditi da su pripadali istom Petru, a zatim da je taj Petar bio Petrislav, Vladimirov otac.[^pt17]
+
+Setio sam se da za Petrislava, kome ne znamo ni rodno mesto ni gde mu je bio dvor, letopisac ipak kaže gde je sahranjen.
+
+## Gde je Kosara sahranila muža
+
+Kad je 1016. godine Jovan Vladimir pogubljen na Prespi, njegova žena Kosara dobila je dozvolu da ga odnese kući. Prema Letopisu, sahranila ga je u crkvi Svete Marije u Krajini, tamo gde mu je bio dvor.
+
+I Petrislav je, po istom piscu, sahranjen u crkvi Svete Marije.
+
+U jednom radu o starim Bogorodičinim crkvama našao sam oca i sina sahranjene pod istim krovom. U latinskom navodu za očevo grobno mesto piše *Craini*. Odmah ispod, u prevodu, stoji „Gaženi (Krajini)“.[^pt18]
+
+Otkud sad Gaženi? Uzeo sam izdanje Letopisa u kom su upoređena oba sačuvana latinska rukopisa. Kod sina stoji *Craini*. Kod oca u jednom rukopisu stoji *Gazeni*, u drugom *Galoni*.[^pt19]
+
+Ako prihvatim ono iz zagrade, mogu da završim priču time da je Kosara vratila Vladimira ocu.
+
+Ne znam da li je Kosara, kad je ušla u crkvu, prošla pored svekrovog groba.
+
+## Izvori i beleške
+
+[^pt1]: **Četvorica u registru**
+
+    Čitam latinsku redakciju i uporedni srpski prevod Dragane Kunčer u izdanju *Gesta regum Sclavorum*, I, Beograd, 2009. Registar izdanja razlikuje sinove Radoslava, Hvalimira, Mihalje i Branislava. Poslednja dvojica pojavljuju se u pričama o Bodinovom vremenu. To su četiri odrednice u knjizi. Za svakog čoveka posebno treba tražiti potvrdu izvan nje.
+
+    [Registar ličnih imena, str. 185](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=201) · [Mihaljin sin, str. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175) · [Branislavljev sin, str. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179)
+
+[^pt2]: **Šesnaest strana**
+
+    Radoslavljevog sina nalazimo u glavama XXV i XXVI na str. 107, Hvalimirovog u XXXIV na str. 123. Vladimirovo ime uz Petrislava dolazi na str. 125. U latinskom tekstu starijem Petrislavu je sin *Paulomirus*. Pratim oblik Pavlomir iz ovog prevoda. U literaturi se sreće i Pavlimir. O hronologiji Vladimirove vladavine videti belešku 6.
+
+    [Radoslav i Petrislav, str. 107](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=123) · [Pavlomir i njegovi saputnici, str. 109](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=125) · [Hvalimir i Petrislav, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Petrislav i Vladimir, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^pt3]: **Od koga je Petrislav dobio Zetu**
+
+    Glave XXXII–XXXIV daju red Silvester, Tugemir, Hvalimir. Potom sledi podela između Hvalimirova tri sina. Pisac kaže da je Hvalimir umro pošto je sinovima prepustio zemlju. Uz Petrislava je u XXXV titula kralja. Nema podatka o njegovom krunisanju, mestu rođenja, imenu majke ili supruge, niti o godinama vladavine. Srodstvo na crtežu prati ovu verziju. Dragimir je u XXXVI Vladimiru stric, a u XXXVII brat.
+
+    [Latinski tekst, str. 122](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=138) · [Deoba, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Kralj Petrislav, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Stric, str. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Brat, str. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155)
+
+[^pt4]: **Duklja, Zeta i Travunija**
+
+    Za Duklju i Travuniju koristim orijentire iz glava 30, 34 i 35 spisa *O upravljanju carstvom*, u prevodu Božidara Ferjančića u *Vizantijskim izvorima za istoriju naroda Jugoslavije*, II, 1959. U literaturi se širenje imena Zeta obično vezuje za XI vek. Ime koje letopisac koristi za ranije vreme ne jemči da su se granice poklapale.
+
+    [Obala i Kotor, str. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Travunija i Duklja, str. 62–63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Hrvatska enciklopedija, Duklja](https://www.enciklopedija.hr/clanak/duklja) · [Srpska enciklopedija, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^pt5]: **Koji je brat nasledio Miroslava**
+
+    Glava XXXV u prevodu kaže da je Miroslav krenuo najstarijem bratu. Latinsko *maiorem* može se čitati i kao starijeg. U rečenici o nasleđu je samo *frater eius*. Petrislav je najstariji i sledeći je imenovan, pa je on uobičajeno rešenje. Za jezero izdanje donosi *Blatam*, a ispod teksta beleži rukopisno *Baltam*. Reč je o čitanju urednice. Ni polazište ni pristanište nisu navedeni.
+
+    [Šest redova i varijante pri dnu strane, str. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Srpski prevod, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Leksikon crnogorskih dinastija, Petar](https://leks.canu.ac.me/web/lcd.php?OID=6234)
+
+[^pt6]: **Šta se može datovati**
+
+    Samuilov napad na Vladimirovu zemlju opisan je u glavi XXXVI. Pirivatrić prihvata približno 998. i navodi i drukčiji predlog, 1009/10. Vreme koje ovde predlažem za Petrislava zavisi od redosleda i uzrasta u Letopisu. Jovan Skilica u drugoj polovini XI veka zna za Vladimira i njegov brak sa Samuilovom ćerkom. Ne imenuje Vladimirovog oca.
+
+    [Početak XXXVI glave, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Jovan Skilica, Vizantijski izvori III, str. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Nastavak, str. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69)
+
+[^pt7]: **Porodica travunskog župana**
+
+    Glava 34 spisa nastalog u krugu Konstantina VII Porfirogenita sredinom X veka. Krajina je ovde lično ime. Ime Vlastimirove ćerke nije dato. Pisac govori i o Krajininom osamostaljenju i o trajnoj potčinjenosti travunskih arhonta srpskim. Iz tog nesklada ne izvodim tačnu meru njegove samostalnosti. Grčki oblici *Φαλιμέρης* i *Τζουτζήμερις* u ovom prevodu glase Hvalimir i Čučimir.
+
+    [Srpska enciklopedija, Vlastimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vlastimir) · [Početak glave 34, str. 61](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=36) · [Ženidba i potomci, str. 62, napomene 218–220](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37)
+
+[^pt8]: **Isti zvuk, drukčiji red**
+
+    Šišićevo zapažanje prenosim prema Ferjančićevoj napomeni 219. Provera redosleda je moja. Kod vizantijskog pisca Hvalimir je Čučimirov otac. Kod letopisca Hvalimir je Tugemirov sin. U istom Letopisu postoji i Prelimirov sin Hvalimir. Ni sličnost imena ni različit red ne otkrivaju kako je predanje nastalo.
+
+    [Ferjančić, str. 62, napomena 219](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Prelimirov sin, str. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Tugemirov sin, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139)
+
+[^pt9]: **Gde se završava spisak imena**
+
+    U istom snimku knjige levo je strana 62, desno 63. Glava 35 prelazi na sledeću stranu gde su Gradac, Novigrad i Lontodokla. U celoj toj glavi nema imena tadašnjeg dukljanskog vladara. To što nije naveden ne znači da ga zemlja nije imala. U knjizi o dvorskim ceremonijama stoji obrazac za pismo arhontu Duklje.
+
+    [Strane 62 i 63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Gradovi, str. 64](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=38) · [O ceremonijama, str. 78](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=45) · [Bojan Novaković, Duklja u spisu De administrando imperio](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=1)
+
+[^pt10]: **Radoslavljeva stena**
+
+    Na stranama sa dva uporedna teksta pratim latinsku redakciju i prevod iz njene kolone. Otuda Časlav, Sipont i Rim. Ne poistovećujem ovog Časlava sa srpskim knezom poznatim iz vizantijskih izvora. Pripovest objašnjava i kako je stena dobila ime. Njenu lokaciju nisam ucrtao.
+
+    [Progon, str. 83](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=99) · [Obala, str. 85](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=101) · [Časlav i mornari na latinskom, str. 86](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=102) · [Sipont i Rim, str. 87](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=103) · [Brak i sahrana u Rimu, str. 107](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=123)
+
+[^pt11]: **Pet stotina vojnika**
+
+    Glava XXVI povezuje nadimak *Bello* sa latinskim *bellum*, rat. Letopisac u istom odlomku koristi i ime Belimir. Broj putnika pripada priči. Apulija je oblast i nije navedena pojedinačna luka ukrcavanja. Na karti su današnje obale, bez zamišljene putanje broda.
+
+    [Bello i rat, str. 108](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=124) · [Gruž i Ombla, str. 109](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=125) · [Natural Earth, obala i kopno](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/) · [Natural Earth, jezera](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^pt12]: **Dve priče o Dubrovniku**
+
+    Carigradski spis u glavi 29 opisuje doseljenike iz Epidaura. U XXVI glavi Letopisa oni grade grad s došljacima iz Italije. O Pavlomiru kao junaku predanja o Dubrovniku piše Wawrzyniec Kowalski. Iz ovih priča ne određujem godinu osnivanja grada niti mesto rođenja bilo kog od dvojice Petrislava. U glavi XXVII na latinskom piše *in die ascensionis Domini*. Otuda Spasovdan.
+
+    [Epidaur i Ragusa, str. 20–21](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=16) · [Latinski tekst o izboru kralja, str. 110](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=126) · [Pavlomir u Travuniji, str. 111](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=127) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, str. 23](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=11)
+
+[^pt13]: **Sedmi dan po smrti**
+
+    Letopis prvo pripoveda o sukobima oko Srema i sporazumu sa Ugrima. Pavlomirova smrt i rođenje sina čitaju se preko preloma strana. Sedmi dan računa se od očeve smrti. Za mesto smrti koristim šire određenje jer se u prevodu i grad i oblast zovu Travunija.
+
+    [Sava i Pavlomirova smrt, str. 113](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=129) · [Rođenje sina na latinskom, str. 114](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=130) · [Tišemir i njegova majka, str. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131)
+
+[^pt14]: **Dve majčine kuće**
+
+    Glava XXVIII navodi poreklo kraljičine porodice iz Travunije i Lauzija. Lauzij je jedno od letopiščevih imena za Dubrovnik. U XXXI glavi Silvester s Kastrekom beži u grad odakle je ona. Njegov povratak je u XXXII. Prehvalu sam zadržao kao Prelimirovu ženu. Tekst ne utvrđuje posebno da je ona majka svakog njegovog sina.
+
+    [Imena Dubrovnika, str. 111](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=127) · [Udovica i ban Čudomir, str. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131) · [Prehvala, str. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Boleslav u Travuniji, str. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Kastreka, str. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137) · [Silvesterov povratak, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139)
+
+[^pt15]: **Granica porodične priče**
+
+    Izdanju su osnova dva pozna latinska prepisa. Ne znamo koliko je delova prvobitno činilo ovo delo. Kovalski razmatra Pavlomira kao junaka lokalne tradicije. Provera iz prethodne priče važi samo ako je car iz XXX glave Jovan Cimiskije i ako rođenja slede red iz priče. Od njegove smrti 976. do Vladimirove 1016. pet razmaka od oca do sina prosečno bi trajalo najviše osam godina. Crtež zato prikazuje odnose iz teksta, bez izmišljenih godina vladavine.
+
+    [Dragana Kunčer, predgovor izdanju](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=7) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, str. 23](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=11) · [Wawrzyniec Kowalski, Istorijski zapisi, 2024, str. 24](https://istorijskizapisi.me/wp-content/uploads/2024/12/Wawrzyniec-Kowalski-from-Zapisi-2024-1-2.pdf#page=12) · [Prethodna priča o Jovanu Vladimiru](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#jovan-vladimir)
+
+[^pt16]: **Predmet iz utvrđenja**
+
+    Mladen Zagarčanin, *Novi pečat arhonta Petra*, Nova antička Duklja VI, 2015, str. 201–208, naročito opis nalaza i sl. 1. Mere, metal i čitanje slova preuzeti su iz njegove objave. Godina 2015. odnosi se na članak. Autor po pismu predlaže X vek. U objavljenom prepisu s kraćom molitvom i slovima ΠΕΤΡ nema titule ni imena zemlje. Tekst upoređen sa prikazom u celom broju časopisa. Direktni link izdavača se ponavlja u krug. Prva veza vodi do prikaza predmeta, druga do zbornika koji može tražiti prijavu.
+
+    [CANU, Srednjovjekovni pečati, slika predmeta sa Obluna](https://leks.canu.ac.me/web/arhcg.php?OID=7239) · [Nova antička Duklja VI, članak o pečatu, naročito str. 203–206](https://www.academia.edu/31470775/Zbornik_Nova_anti%C4%8Dka_Duklja_VI_New_antique_Doclea_VI)
+
+[^pt17]: **Petar i Petrislav**
+
+    Šlumberže je 1884. na str. 433 objavio crtež olovnog pečata i čitanje titule, a na str. 434 predložio vezu s Petrislavom. Pirivatrić smatra da je to verovatno. Datovanje je sporno. Za različite predloge pogledaj belešku 14 uz prethodnu priču. Crtež je u javnom domenu. Odvojeno prikazivanje predmeta ne znači da znamo da su pripadala dvojici ljudi.
+
+    [Gustave Schlumberger, Sigillographie, str. 433](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=445) · [Predlog identifikacije, str. 434](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=446) · [Poreklo reprodukcije crteža](https://commons.wikimedia.org/wiki/File:Peter_of_Diokleia.jpg) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Prethodna priča o Jovanu Vladimiru](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#jovan-vladimir)
+
+[^pt18]: **Šta je dodato u zagradi**
+
+    Benedikta Zelić-Bučan u radu *Najstarije Gospine crkve u Hrvata*, str. 255, u latinskom navodu već ima *Craini*. U prevodu Krajinu stavlja u zagradu. Za zajedničku sahranu je potrebno prihvatiti to čitanje. Vidi i njene napomene 34, 36 i 38. Sahranu u Krajini i odnos Kosare prema Vladimiru ovde pratim po Letopisu, a godinu pogibije po Pirivatriću.
+
+    [B. Zelić-Bučan, str. 255](https://hrcak.srce.hr/file/134834#page=9) · [Vladimirov dvor i grob, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^pt19]: **Dva mesta u registru**
+
+    U glavi XXXV, str. 124, red 6 i beleška uz njega, izdanje donosi *Gazeni*, a za beogradski rukopis beleži *Galoni*. U glavi XXXVI, str. 136, za Vladimirov dvor i sahranu stoji *Craini*. Registar na str. 191 ih razdvaja. Dva zapisa ostavljaju otvorenim i pitanje da li je u pitanju isto mesto i pitanje da li je reč o istoj crkvi.
+
+    [Petrislav, latinski tekst i varijante, str. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Gazena u prevodu, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Vladimir, latinski tekst, str. 136](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=152) · [Krajina u prevodu, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Crkve Svete Marije u registru, str. 191](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=207)
+
+## Od koga je Jovan Vladimir nasledio Duklju?
 
 U Letopisu dvojica ljudi po imenu Hvalimir dobijaju Zetu. Koji je od njih bio Vladimirov deda?
 
