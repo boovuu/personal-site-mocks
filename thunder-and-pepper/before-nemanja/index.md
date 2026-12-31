@@ -1,13 +1,437 @@
 ---
-title: "What was the name of Stefan Nemanja’s grandfather? · Thunder & Pepper"
-description: "In a single sentence, Anna Komnene mentions two men, either of whom could have been Stefan Nemanja’s grandfather. One brought the hostages. The other was one of them."
+title: "Who gave Bodin Raška? · Thunder & Pepper"
+description: "In Shkodër, King Bodin had three of his relatives seized at his table. When the time came to choose a successor, his rivals went to Raška for an army."
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# What was the name of Stefan Nemanja’s grandfather?
+# Who gave Bodin Raška?
 
 Bogdan Vučković · Thunder & Pepper · Series four
+
+Župan Vukan and two branches of the royal house of Duklja
+
+[The Vojislavljević family tree](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-tree-en.svg)
+
+“Your sons will eat at their table.”
+
+According to the *Chronicle of the Priest of Duklja*, that was how Queen Jakvinta warned her husband, King Constantine Bodin of Duklja, of what would become of their children after his death.
+
+In Shkodër, late in the eleventh century, Bodin’s cousin Prince Branislav came to have lunch with the king. Their fathers were brothers. Branislav brought his own brother and son.
+
+The chronicler lists four sons for Bodin and Jakvinta. For Branislav he counts six. If Branislav takes the crown, his sons will sit in their father’s place. Bodin’s sons will be at their mercy.
+
+All three guests were still at the table when Bodin ordered his men to seize them.[^bv1]
+
+I came across this lunch while looking for Stefan Nemanja’s grandfather.
+
+One man who might have been his grandfather was called Vukan. He ruled Raška just under a century before Stefan Nemanja became grand župan. And when I went looking for the man who’d put Vukan in charge there, I found this very same Bodin.
+
+The chronicler says Vukan was a man of Bodin’s court. Only now did it occur to me to wonder where I’d even begin to look for that court.
+
+## Two places called Duklja
+
+If I went to Duklja today, I’d find myself just outside Podgorica, where the Zeta flows into the Morača. I could walk between the ruins of Roman temples and come out onto the forum. That city was called Doclea. It gave its name to the whole region and, in time, to the country Bodin ruled.[^bv2]
+
+To get a sense of how big that country was, I traced the course of the Morača on a map. The river flows into Lake Skadar. At the far end of the lake is Shkodër, now in Albania. From there the Bojana flows to the Adriatic. Stand by the lake and face the sea, and Mount Rumija stands between you and Bar.
+
+Right there, on either side of the mountain, lay the heart of medieval Duklja. It took in the coast from the vicinity of Kotor down toward the Bojana and the plain around the lake. In the eleventh century we begin to hear another name for the region, Zeta. In time it would prevail.
+
+In the days of Bodin’s grandfather, Duklja was a principality. Its ruler was fighting to free himself from Byzantine rule. By the time we get to Bodin’s father, the pope is already addressing him as king. Along the eastern Adriatic, the lands of independent princes and kings still bordered towns governed by men sent from Constantinople.[^bv3]
+
+![The Adriatic hinterland and Lake Skadar](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-lake-en.svg)
+
+![From Bari and Dyrrachium to Raška](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-region-en.svg)
+
+Places in the story, shown against the present-day coastline. The labels identify regions.
+
+There’s one district, or župa, in that country whose name I still recognize today. Crmnica, the area around Virpazar. Across the mountain, between Bar and Ulcinj, lay another, Prapratna. That’s where the chronicler places the court of Bodin’s grandfather.
+
+Reading about Vukan, I kept coming across the word *župan*. Now at least I can picture what a župan governed. A handful of villages sharing a valley, a karst plain or a basin might together make up a župa. At its head was a župan. And some župans, as we’ll see, could bring other župans before the emperor.[^bv4]
+
+Look northeast from Duklja and beyond the mountains lies the land the Chronicle calls Raška. The easiest way for me to find it on a map is to look for the old town of Ras, near present-day Novi Pazar. When we follow Vukan to war, we’ll find him quite a way from there, near Zvečan and Lipljan.
+
+What I wanted to know now was how a family from the Adriatic coast had come to be in a position to appoint its own men there.
+
+## The gold the emperor never got back
+
+The first member of that house I can get to know well from Byzantine writings was called Stefan Vojislav. Historians call his family the Vojislavljevići after him.
+
+Vojislav had already rebelled against the emperor once, been taken prisoner and ended up in Constantinople. He escaped. As he was reestablishing his rule back home, a ship was wrecked on the Adriatic coast.
+
+The Byzantine historian John Skylitzes knows what was on board, who the shipment was meant for and who got it in the end. The gold was bound for Emperor Michael IV, then staying in Thessalonica. Vojislav took it.
+
+The emperor wrote to him. He asked for his gold back and warned Vojislav against giving him cause for war. Vojislav, says Skylitzes, didn’t even reply.
+
+The commander of the first army the emperor sent against Vojislav lost his men in the ravines. When a second army set out from Dyrrachium a few years later, around 1042, Vojislav’s men let it enter the country. While the soldiers burned fields and gathered plunder, Vojislav’s men took up positions in the passes the army would have to come back through.
+
+On the way back, laden with plunder and escorting prisoners, the column entered the hills. From above, Vojislav’s men began rolling boulders down on it.[^bv5]
+
+Dyrrachium, now Durrës on the Albanian coast, was the seat of the man Constantinople had entrusted with military command and civil government over much of the eastern Adriatic coast. I can see now why Dyrrachium keeps cropping up in this family’s history. From there an army could come and take their country from them. Forty years later another emperor would need Vojislav’s grandson to help defend Dyrrachium itself.
+
+## How to choose a godfather
+
+While trying to find out where Stefan Vojislav came from, I found two answers just a couple of pages apart in the work of another Byzantine writer, Kekaumenos. In one passage he speaks of a Serb from Travunija, the region around Trebinje, who defeated the imperial army in Duklja. In the other he calls him Vojislav of Duklja.
+
+I still don’t know where he was born. But in that second passage I found something I’d been looking for ever since I wrote about kumstvo, the bond between godparents and a child’s family.
+
+Katakalon, the Byzantine commander in Dubrovnik, had been sending Vojislav gifts. When Vojislav had a son, Katakalon offered to stand godfather to the boy at his baptism. Vojislav invited him to his house. Katakalon preferred to meet halfway, on the shore.
+
+His ships were ready. At his signal his men were to grab Vojislav and bundle him aboard one of them.
+
+They met, kissed each other in greeting and sat down. Vojislav gave the signal first.
+
+He’d brought men too. They tied Katakalon up and took him to Ston, along with his son, his retinue and his ships.[^bv6]
+
+I learned nothing about how the baptism went. Kekaumenos was writing a book of advice for commanders. He wanted to show them how dangerous it was to trust a friend.
+
+## What Mihailo promised his brother
+
+Vojislav was succeeded, Skylitzes writes, by his son Mihailo. He made a treaty with the emperor and received an honorary title at the Byzantine court.
+
+Skylitzes has nothing to tell me about how the brothers back home decided who would inherit what. So I went back to the Chronicle. Its author calls Vojislav Dobroslav. In his account, as long as their mother is alive, none of the sons bears the title of king. They’re all princes.[^bv7]
+
+### Sons of two brothers
+
+![Stefan Vojislav had a son named Mihailo. The Chronicle also lists a son named Radoslav. In that account Bodin and Branislav are first cousins, the sons of two brothers.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-a-en.svg)
+
+The dark blue line traces family ties also attested outside the Chronicle. The lighter line follows the chronicler’s account.
+
+When the lands were divided, Crmnica was among those that went to Mihailo. His brother Radoslav got part of Zeta. When Travunija needed defending, Mihailo asked Radoslav to go there.
+
+Radoslav wanted to settle one thing first. What would happen to his share of Zeta while he was away in Travunija?
+
+In the presence of the nobles, two of his brothers swore to him that his share would belong to him and his heirs. The chronicler says they even put it in writing. Radoslav went.
+
+When their mother died and Mihailo took over the kingdom, he took his brother’s župa away and gave it to his own son Vladimir.[^bv8]
+
+Now I know how two families came to be sitting at the same table in Shkodër, each reckoning up what lay ahead for its children.
+
+Bodin is Mihailo’s son. Branislav is Radoslav’s.
+
+## How Bodin became Tsar Peter
+
+For Mihailo I also have a letter with a firm date. On January 9, 1078, Pope Gregory VII addresses him as king of the Slavs. At last I could put a king on the family tree. Then I discovered that his son had already been proclaimed tsar six years earlier.[^bv9]
+
+That son was Constantine Bodin. I haven’t been able to find out where Bodin was born. When I first get a good look at him, in 1072, his father is sending him across the mountains with three hundred men.
+
+A revolt against Byzantine rule had broken out in Skopje. A little over half a century had passed since the Byzantine emperor Basil II had conquered the Bulgarian Empire. Now the rebels wanted a tsar of their own again. They sent word to Mihailo asking him to give them one of his sons for the purpose.
+
+In Prizren the leading men of Skopje, headed by George Voiteh, proclaimed Bodin tsar of Bulgaria. They gave him the name Peter. That was also the name of the son of Tsar Simeon of Bulgaria.
+
+Bodin led part of the army toward Niš. The rest headed south under a commander named Petrilo. While Bodin was in Niš, the Byzantines retook Skopje. A secret message reached him from there urging him to hurry.
+
+It was December. Snow covered the ground. The Byzantines intercepted him on the way to Skopje. They took Bodin prisoner, bound him and sent him to Constantinople. They held him in the Monastery of Saints Sergius and Bacchus, then took him all the way to Antioch, near the present-day border between Turkey and Syria.[^bv10]
+
+From here on I have two accounts of who brought him home.
+
+According to the Byzantine writer who continued Skylitzes’ history, his father Mihailo paid Venetian merchants a fortune to spirit his son out of Antioch.
+
+In the Chronicle his father is already dead by then. It’s his uncle Radoslav who hears what’s become of Bodin. He rescues him, welcomes him home with his sons and gives him Grbalj and Budva to govern. Later Bodin takes the throne from him by force.
+
+There’s no room between Bodin’s capture and his return to political life for all sixteen years the writer gives Radoslav to reign before that coup. I’m more inclined to believe the account in which his father rescued him. But now I see how the chronicler wants me to understand that lunch in Shkodër. At his own table Bodin took prisoner the son of the man to whom, in this same account, he owed his freedom.[^bv11]
+
+## The bride from Bari
+
+In April 1081 a nobleman from Bari crossed the Adriatic to marry his daughter to Mihailo’s son. An Italian chronicler recorded the name of the bride’s father and the month of the wedding. For her name I had to come back to our side of the Adriatic.
+
+Jakvinta.[^bv12]
+
+Ten years before the wedding the Normans had captured Bari, the Byzantines’ last major stronghold in southern Italy. Now the Norman duke Robert Guiscard wanted to cross to the other side of the Adriatic. The first great city in his path was Dyrrachium.
+
+In October, just six months after the wedding, three armies stood outside Dyrrachium. Robert commanded the Normans. The new emperor, Alexios Komnenos, had arrived from Constantinople. Bodin, too, had drawn up his men in battle order. The emperor was counting on his help.
+
+Alexios’s daughter Anna later described how her father lost the battle. In her judgment, Bodin had been watching all along to see which way the battle would go. When he saw the Normans were winning, he withdrew. His army was intact.[^bv13]
+
+At last I was back to the question of how Bodin had been able to appoint župans in Raška.
+
+## Two men from the king’s court
+
+Bodin succeeded his father in Duklja. Before he could march on Raška, the Chronicle says, he had to make peace with his uncle’s sons. Peter of Bar, a church leader the writer calls an archbishop, mediated. The cousins swore to one another that they would live in peace.
+
+Then they marched on Raška together.
+
+Once he’d conquered it, Bodin appointed two župans there. Their names were Vukan and Marko. They pledged that they and their sons would be loyal to the king, his sons and his heirs. As for Bosnia, the same writer says Bodin appointed Prince Stefan there.[^bv14]
+
+While the emperor was fighting the Normans, Bodin had both the opportunity and the army. That’s why historians have often placed this campaign in the first few years after the Battle of Dyrrachium, around 1082 or 1083. But when I went looking in the Chronicle for the first mention of Bodin’s march on Raška, I found it two chapters earlier.
+
+There it says he and his brothers conquered Raška while their father was still alive. Mihailo then gave Raška to his son Petrislav, Bodin’s half brother, to govern.
+
+And there I came across a theory that sent me back to redraw the family tree.
+
+### Whose sons were Vukan and Marko?
+
+![Mihailo’s sons by two marriages according to the Chronicle. Bodin and Petrislav are half brothers. Petrislav’s relationship to Vukan and Marko is hypothetical.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-b-en.svg)
+
+The diagram shows four of the eleven sons the writer attributes to Mihailo. The dashed line to Petrislav marks a link that remains uncertain.
+
+The historian Georgi Dimov writes that Vukan and Marko were Petrislav’s sons. If so, Vukan’s uncle had given him charge of the land his father had ruled before him. When Vukan set out from Bodin’s court for Raška, he may have been going home.[^bv15]
+
+I wanted to see how the Chronicle listed Petrislav’s children. I found a line where the writer says that of Mihailo’s four sons by his second marriage, only Petrislav had children.[^bv16]
+
+> … only Petrislav had \* \* \* Bodin who ruled over all …
+
+Chronicle of the Priest of Duklja · XL · [From Dragana Kunčer’s Serbian translation, p. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+Those three asterisks are there in the Latin text of the critical edition too. Immediately after them comes the account of the campaign in Raška.
+
+With a pencil I could fill that gap in no time. All I’m missing is one more writer who knows the name of Vukan’s father.
+
+## What the inscription around Saint George said
+
+If the family had already ruled Raška once, who did Bodin later have to wrest it from? When did they lose it?
+
+I don’t have a date for that. But while cataloging Byzantine seals at the Istanbul Archaeological Museum, the French historian Jean-Claude Cheynet found something that changes the very question.
+
+Obverse · Saint Theodore / Reverse · Saint George
+
+Istanbul Archaeological Museum · Ist. 1291–148 · Diameter 28 mm · [View the photograph of both sides of the seal](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=10)
+
+On a piece of lead 28 millimeters across, a prayer asking God to help Constantine begins around the figure of Saint Theodore. Turn the seal over. Constantine’s title continues around Saint George. In Cheynet’s reading, this man is the ruler of Duklja and Serbia.[^bv17]
+
+Cheynet attributed the seal to Constantine Bodin. One of the court titles he bears, protosebastos, was introduced by Alexios Komnenos himself. When had Bodin been so important to Alexios that the emperor would grant him so high a rank?
+
+Predrag Komatina suggests those six months between Alexios’s accession in April 1081 and the Battle of Dyrrachium in October. The emperor needed every army he could muster.
+
+If he’s right, Bodin could already have styled himself ruler of Serbia before the battle. He may have inherited some of his authority inland from his father. That’s why I can’t answer the question of who gave him Raška with a single name. He got the kingdom from Mihailo. The Chronicle describes a campaign in which he consolidated his hold on Raška. Just where his father’s legacy ended and Bodin’s conquest began, I still don’t know.[^bv18]
+
+## When one župan leads others
+
+I don’t know where Vukan was born, what his father’s name was or how he met Bodin. But when he first appears in Anna Komnene’s *Alexiad*, he already holds a whole string of fortresses.
+
+After the Normans were driven out in 1085, the emperor sent John Doukas to Dyrrachium. Bodin was taking over market towns along the frontier and had to be stopped. Listing the new commander’s successes, Anna says John captured several fortresses held by Vukan. In one battle he even took Bodin himself prisoner.[^bv19]
+
+A few years later word reaches Emperor Alexios that Vukan has set fire to Lipljan.
+
+Alexios marched out with his army. Vukan withdrew to Zvečan and sent him a message. The emperor’s men kept crossing the border and doing harm to Serbia. Vukan would pull back and send his relatives as hostages so the emperor would have a guarantee that he’d keep his word.
+
+The emperor left men behind to repair the fortifications and wait for the hostages. He himself went back to Constantinople.
+
+Still no hostages.
+
+The next time, Vukan faced a young Byzantine commander, John Komnenos. Vukan was again offering peace. A monk came to warn John that Vukan was preparing to attack him. John called him a liar and sent him away.
+
+That night Vukan’s men caught the imperial troops in their tents.
+
+Only when Alexios once again marched against him in person did Vukan come before the emperor. And there, in a single sentence, I learned more about the power he wielded than I had from the whole story of how he’d come by it.
+
+He brought relatives and a number of handpicked župans with him. Of the twenty or so hostages he handed over to the emperor, Anna names only two, his nephews Uroš and Stefan Vukan.[^bv20]
+
+Those two were the very men I’d gone looking for in the previous story. Back then I wanted to know whether I could trace a line from them to Stefan Nemanja. This time what struck me was who was missing from the negotiations.
+
+Bodin.
+
+## Back in Shkodër
+
+By then Bodin had regained his freedom. Toward the end of 1096 Count Raymond of Toulouse came to see him outside Shkodër. He led part of the great army that had set out from western Europe on the First Crusade.
+
+Traveling with the count was a priest, another Raymond. He writes that in the mountains they came upon villages whose inhabitants fled the moment the army appeared. No one would sell them food. Stragglers came under attack. He also describes how his count ordered prisoners mutilated to get himself out of an ambush.
+
+At Shkodër the count and the king became sworn brothers, and the count gave him gifts. His army was supposed to be able to buy provisions in safety now.
+
+As soon as they moved on, Raymond writes, they were once again attacked and robbed.[^bv21]
+
+Reading about a king who could send župans to Raška, I’d imagined he could at least guarantee safe passage along the road from Shkodër to Dyrrachium. Now I see how much I was taking for granted even there.
+
+And what became of the relatives at his table?
+
+## Kočapar’s spear
+
+For this part of the story I’m back to relying on the Chronicle. The writer who put those words about her sons into Jakvinta’s mouth compares her to Herodias. It’s clear whom he blames for what’s about to happen. I wish we had even a few words from Jakvinta herself about that family.
+
+After the arrest of Branislav, his brother and his son, the rest of the family fled to Dubrovnik. Bodin brought his army to the city walls. Among the men who came out of Dubrovnik to attack the king’s army was Branislav’s brother Kočapar.
+
+On one of those sorties Kočapar killed a man named Kozar with his spear. All I know about Kozar is that, according to the chronicler, Jakvinta was very fond of him. The writer describes her letting down her hair and asking her husband why he was still keeping alive the captive relatives of the men who were killing his soldiers.
+
+Bodin ordered the three men from Shkodër brought out before the city and beheaded. By the time the priests arrived to beg the king to spare them, all they could do was bury them.
+
+The survivors boarded ships. From Dubrovnik they went to Split, then to southern Italy and finally to Constantinople.[^bv22]
+
+That was where I expected the story of the two branches of the family to end. Then Bodin died.
+
+## To find a king, go to Raška
+
+Bodin’s son Mihailo wanted the throne. According to the Chronicle, Bodin’s half brother Dobroslav was chosen as king.
+
+Branislav’s brothers and sons returned from Constantinople to Dyrrachium. From there Kočapar went to Raška. He was looking for Vukan.
+
+I went back to that oath. Vukan had sworn loyalty to Bodin and his heirs. Who was the heir now? Bodin’s son, who wanted the crown, or Bodin’s brother, who’d been chosen as king?
+
+Vukan gathered an army and set out with Kočapar. Together they defeated Dobroslav’s army on the Morača. They sent the captive king to Raška in chains.[^bv23]
+
+### How Vukan became the king’s father-in-law
+
+![According to the Chronicle, King Vladimir, son of Bodin’s brother Vladimir, marries Župan Vukan’s daughter. Anna Komnene mentions Vukan’s nephews Uroš and Stefan Vukan.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-c-en.svg)
+
+Chronicle, chapter XLIV. We know of the two nephews at the foot of the diagram from the Alexiad.
+
+The alliance between Vukan and Kočapar was short-lived. Kočapar fled to Bosnia. In Duklja, Vladimir was chosen as king. His father was the very Vladimir to whom the new king’s grandfather Mihailo had once given his brother Radoslav’s share of Zeta.
+
+King Vladimir married Vukan’s daughter.
+
+Vukan then released Dobroslav, his new son-in-law’s uncle, from captivity. The freed king went to see his nephew. The moment Vladimir laid eyes on him, he ordered him locked up again.[^bv24]
+
+It took me a while to find a place for everyone on the family tree. In the end I left a blank where the name of Vukan’s father should go.
+
+Under Bodin’s name, though, I could write in the name of one of the four sons Jakvinta had feared would eat at someone else’s table. His name was Đorđe. He too became king of Duklja.
+
+A lead seal of his survives. On his father’s seal I’d looked around the two saints for the names of the lands Bodin ruled. On Đorđe’s, next to his name, it says whose son he was.[^bv25]
+
+If only I had a seal of Vukan’s that told me as much.
+
+## Sources and notes
+
+[^bv1]: **Lunch in Shkodër**
+
+    The words attributed to Jakvinta come from Dragana Kunčer’s translation, chapter XLII, p. 165. The writer has given the account literary form. No one has left us a record of the conversation at the table. Earlier in the same chapter the writer names six sons of Branislav and four of Bodin. For the guest he identifies here as Branislav’s son he uses a name that does not appear among those six. The family tree retains his original count without adding any names.
+
+    [Chronicle, lists of children, p. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179) · [The guests in Shkodër, p. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181) · [The previous story about Stefan Nemanja’s grandfather](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#nemanjin-deda)
+
+[^bv2]: **Where Doclea stood**
+
+    The ruins of the Roman city lie on a plateau where the Zeta joins the Morača. Archaeologists have investigated the forum, the basilica, the temples and the street plan. The name survived in that of the region. It does not follow that Bodin lived on the Roman forum or that there was an unbroken line of authority from the Roman administration to the royal house.
+
+    [F. Colosi and colleagues, archaeological plan of Doclea, pp. 59–60](https://www.archcalc.cnr.it/indice/Suppl_11/06_Colosi_et%20al.pdf#page=1) · [Croatian Encyclopedia, Doclea](https://www.enciklopedija.hr/clanak/doclea)
+
+[^bv3]: **Which lands were called Duklja and which Zeta?**
+
+    In the Middle Ages we need to distinguish the heartland of Duklja from the full extent of the lands its rulers claimed at one time or another. Byzantine control of the coastal cities from Dyrrachium also fluctuated. Kekaumenos records the name Zeta in the eleventh century. Both names remained in use for a long time. The map shows the present-day outlines of the coast and lake, with no conjectural borders or routes for the armies. The names Raška and Serbia vary with the source. Ras is marked on the map as a point of reference near Novi Pazar.
+
+    [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Croatian Encyclopedia, Duklja](https://enciklopedija.hr/clanak/duklja) · [The historical location of Ras](https://www.enciklopedija.hr/clanak/ras-prijestolnica) · [Natural Earth, coastline data](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Lake data](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) · [Rumija](https://www.enciklopedija.hr/clanak/rumija) · [Bojana](https://www.enciklopedija.hr/clanak/bojana)
+
+[^bv4]: **Who governs a župa?**
+
+    For Prapratna and Crmnica, see the geographical account in the Serbian Encyclopedia and chapters XXX and XXXVIII–XXXIX of the Chronicle. The description of a župa as a group of villages within a small geographical area is a generalization. Vukan’s authority extended over several fortresses and župans. The Chronicle calls him a župan. Anna Komnene describes him as a ruler without using that title. Historians often call him grand župan.
+
+    [Chronicle, the division of the lands and the court at Prapratna, p. 155](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [Administrative divisions of the Serbian states](https://srpskaenciklopedija.rs/books/slovo-a/page/administrativna-podela-srpskix-drzava) · [Serbian Encyclopedia, Grand Župan](https://srpskaenciklopedija.rs/books/slovo-v/page/veliki-zupan)
+
+[^bv5]: **A shipwreck and two campaigns**
+
+    In the passages on Stefan Vojislav, John Skylitzes describes the escape, the gold, the emperor’s demand and the failure of the first expedition. The larger expedition from Dyrrachium belongs to the next episode and the reign of a different emperor. The story leaves open the precise site of the shipwreck and the army’s route through the gorges.
+
+    [John Skylitzes in Byzantine Sources for the History of the Peoples of Yugoslavia III, pp. 157–158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [The second campaign, pp. 159–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Serbian Encyclopedia, Vojislavljevići](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^bv6]: **Godparenthood on the frontier**
+
+    The Byzantine writer Kekaumenos tells two stories in succession. In the first he speaks of a Serb from Travunija who defeats an army in Duklja, and in the second of Vojislav of Duklja, who rules in Zeta and Ston. John Skylitzes calls him archon of the Serbs. These accounts are generally taken to refer to the same man. They do not tell us for certain where he was born. Kekaumenos offers a lesson in military caution. His story assumes that an offer to stand godfather at a baptism would be understood as an invitation to forge closer ties. He does not say whether the child was actually baptized on that occasion, who the little boy was or how the festivities ended.
+
+    [Kekaumenos on the campaign in Duklja, pp. 210–211](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=115) · [The agreement to stand godfather and the capture, pp. 212–213](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116) · [Skylitzes on Vojislav, p. 157](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88)
+
+[^bv7]: **The house of Stefan Vojislav**
+
+    In Skylitzes’ history, p. 162, Mihailo is Stefan’s son and successor. Vojislav is generally identified with the Dobroslav of the Chronicle. He should not be confused with Bodin’s half brother of the same name. Radoslav’s branch of the family tree follows the line of descent given in the Chronicle. The story and the diagram focus on those involved in the struggle for the throne. Some children and marriages are omitted.
+
+    [John Skylitzes on Mihailo, p. 162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=91) · [Chronicle, chapter XXXIX, pp. 155–157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [Which members of the Vojislavljević family are independently attested?](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^bv8]: **Radoslav’s share of Zeta**
+
+    In the account in chapter XXXIX, Mihailo and Saganek take the oath. The reference to their written pledge survives in the chronicler’s narrative. We do not have the document itself. At the beginning of chapter XL the writer says that Mihailo gave Radoslav’s župa to his son Vladimir. The Latin form of Mihailo’s name in the Chronicle is Michala, hence the frequent use of Mihalja in translation.
+
+    [Negotiations before the departure for Travunija, p. 157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=173) · [Mihailo’s promise and his son Vladimir, p. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+[^bv9]: **How the pope addresses Mihailo**
+
+    The way Pope Gregory VII addresses Mihailo in his letter of January 9, 1078, is important evidence for Mihailo’s royal title. It does not tell us when or where he was crowned.
+
+    [John Skylitzes in Byzantine Sources for the History of the Peoples of Yugoslavia III, pp. 159–162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Predrag Komatina on Gregory VII’s letter, note 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2)
+
+[^bv10]: **How Constantine Bodin became Peter**
+
+    The continuation of Skylitzes’ history distinguishes between the rebels’ request to Mihailo and the proclamation at Prizren, where the leading men of Skopje had gathered under George Voiteh. The same source gives the figure of three hundred men and describes the snow on the road from Niš, the capture near Taonion, the imprisonment in Constantinople and Antioch and the merchants’ help. Sima Ćirković explains the chronology. Exactly how long Bodin spent in captivity remains unknown.
+
+    [The Continuator of Skylitzes, pp. 179–180, the invitation and the new name](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=99) · [Capture and rescue, pp. 184–185](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=102) · [Sima Ćirković, Bodin, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840) · [Basil II and the campaign that ended in 1018](https://www.enciklopedija.hr/clanak/bazilije-ii)
+
+[^bv11]: **Who rescued Bodin?**
+
+    The Byzantine continuation of Skylitzes explicitly mentions the father, the help of Venetian merchants and the return to power. In chapter XLI of the Chronicle, the rescuer is Bodin’s uncle Radoslav. The Chronicle places the coup in the sixteenth year of his reign. The uprising took place in 1072, and Bodin reappears in reliable accounts as early as 1081. Taken literally, the two accounts cannot be reconciled.
+
+    [The Byzantine account, pp. 184–185](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=102) · [The Chronicle on uncle and nephew, pp. 161–163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=177)
+
+[^bv12]: **What was recorded in Bari**
+
+    The southern Italian annals record under April 1081 that Arhiriz went to King Mihailo and married his daughter to the king’s son. The Chronicle was consulted for Jakvinta’s name and her relationship to Bodin. Dragana Kunčer discusses family origins and the way women are portrayed in that work. The date of the wedding and the subsequent battle reveal nothing about the newlyweds’ own views on an alliance with the Normans.
+
+    [Dragana Kunčer, The World without Women, note 39](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=14) · [Predrag Komatina, Italian annals in note 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2) · [Chronicle, p. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179)
+
+[^bv13]: **Whose side was Bodin on at Dyrrachium?**
+
+    In Book IV of the *Alexiad*, Anna Komnene describes her father Alexios I’s battle against Robert Guiscard’s Normans. She says Bodin withdrew without fighting. She infers from his actions that he was waiting to see who would win. We have no account from Bodin himself.
+
+    [Anna Komnene, Serbian translation, pp. 378–379](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=199) · [Alexiad IV, translated by Elizabeth Dawes](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp) · [Robert Guiscard and the capture of Bari](https://enciklopedija.hr/clanak/robert-guiscard)
+
+[^bv14]: **The župans, the oath and the date of the campaign**
+
+    According to chapter XLII, Bodin appoints Vukan and Marko in Raška after making peace with his relatives. Court here means the people around the ruler. The wording does not tell us where the appointments were made, where the men came from or the exact date. In the same chapter the writer also mentions the Franks in Dyrrachium. Živković gives the conventional date of around 1082/83, while the entry on Duklja in the Serbian Encyclopedia suggests 1083/84. For the prince in Bosnia the name given in the Chronicle, Stefan, has been retained here. He is a different person from Stefan Nemanja.
+
+    [Latin text and translation, pp. 162–163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=178) · [Živković, p. 9](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=1) · [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^bv15]: **What would make Bodin Vukan’s uncle?**
+
+    On p. 24 Georgi Dimov lists Vukan and Marko as Petrislav’s sons. On that reading of the family tree in chapter XL, their father and Bodin would have been Mihailo’s sons by two different marriages. On p. 10 Tibor Živković considers the possibility that the župans were brothers, and on p. 13 he explicitly allows that they may have come from different families. A joint oath may have been a customary way of binding future heirs as well. The identity of Vukan’s father, his birthplace and his connection to Stefan Nemanja’s family remain open questions.
+
+    [Georgi Dimov, Duklja, the Normans of Sicily and Byzantium, p. 24](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2004.%20Georgi%20Dimov.pdf#page=4) · [Tibor Živković, A Hypothesis Concerning the Descent of Grand Župan Uroš I, pp. 9–10](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=1) · [Another possibility, p. 13](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=5)
+
+[^bv16]: **The three asterisks after Petrislav**
+
+    Chapter XL, p. 158, reads *nisi ex Petrislavo natus est* followed by three asterisks. The same mark appears in the Serbian translation on p. 159. The editor’s mark for a gap tells us nothing about what words may once have stood there. Even the name of the son who was to receive Raška varies between copies. In her note on line 21 of the Latin text the editor records the reading *Priaslavuo* in the Belgrade manuscript. In the story I follow the text she established and her translation, both of which read Petrislav. The story singles out a few words from those two lines.
+
+    [Chapter XL, Latin text and variant readings, p. 158](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=174) · [Dragana Kunčer’s translation, p. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175) · [On the two manuscripts, introduction to the edition](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=7)
+
+[^bv17]: **What the lead seal says**
+
+    Istanbul Archaeological Museum, Ist. 1291–148. In 2008 Jean-Claude Cheynet published a photograph, a description and a reading of the damaged Greek inscription. In his reconstruction Constantine bears the Byzantine court rank of protosebastos and the title of exousiastes of Duklja and Serbia. The name Bodin does not appear on the object. It was the historian who identified which Constantine it belonged to. Serbia is named on the reverse, while the Chronicle mentions Raška. The names on the seal cannot tell us where the boundaries of his rule lay. The photograph is on the last plate of the article.
+
+    [Jean-Claude Cheynet, description and reading, p. 90](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=2) · [Photograph of both sides of the seal](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=10)
+
+[^bv18]: **Did Bodin inherit his authority inland?**
+
+    Cheynet favors a date early in Bodin’s reign and cautions that a ruler might retain a title on his seal even after losing the land. Predrag Komatina believes the occasion for conferring the rank arose between Alexios’s accession in April and the Battle of Dyrrachium in October 1081. He later proposed that Duklja and Serbia had been under the same rule as early as Stefan Vojislav’s day. This depends in part on his interpretation of the names Skylitzes uses for lands and their inhabitants. When the title was granted, when the seal was made and when Vukan came to power are three separate questions.
+
+    [Cheynet, pp. 95–96, La datation](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=7) · [Predrag Komatina, The Byzantine Title of Constantine Bodin, pp. 71–72](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=11) · [Komatina, Serbia and Dioclea in the Work of John Scylitzes, p. 180, note 105](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=22)
+
+[^bv19]: **Where Vukan first appears in Anna’s account**
+
+    In the same passage Anna Komnene credits John Doukas with taking Vukan’s fortresses and capturing Bodin. She does not name the individual fortresses. According to Predrag Komatina, this is the first mention of Vukan in the *Alexiad* and concerns the period after 1085. It tells us that Vukan controlled fortified places. Anna is silent on how he came to control them.
+
+    [Anna Komnene, pp. 382–383](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=201) · [Predrag Komatina, Vukan, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-v/page/vukan)
+
+[^bv20]: **Who negotiates with the emperor?**
+
+    In Book IX of the *Alexiad*, Anna gives Vukan’s explanation after the attack on Lipljan. Then come the first promise, the delay, the monk’s warning to John Komnenos, the night attack and the handing over of hostages around 1094. John Doukas and John Komnenos are two different commanders. Vukan’s nephews Uroš and Stefan Vukan were among the hostages. In the account of the negotiations, the main person Emperor Alexios deals with is Vukan. We cannot deduce the legal terms of Vukan’s relationship with Bodin from this.
+
+    [The message from Zvečan, pp. 386–387](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=203) · [The handing over of the hostages, pp. 388–389](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=204) · [Alexiad IX, sections IV and X](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+[^bv21]: **The count and his chaplain**
+
+    Raymond of Aguilers, who accompanied Count Raymond of Toulouse, describes violence on both sides, negotiations outside Shkodër and attacks on the travelers. His partiality to his lord comes through clearly. He does not name the king of the Slavs. Independently of that passage, we find the name Bodin in the work of a later writer, Orderic Vitalis. Ivana Komatina places the meeting in late autumn 1096. Some scholars date it to the winter of 1096/97. The lack of safe passage shows how much the agreement was worth to these travelers. Why it failed remains an open question.
+
+    [Raymond of Aguilers, opening of chapter one, in English translation](https://sourcebooks.fordham.edu/source/raymond-cde.asp) · [Ivana Komatina, Serbs on the Routes of the Crusaders, pp. 64–65](https://www.iib.ac.rs/istorijskicasopis/assets/files/64%282015%29.pdf#page=65) · [Sima Ćirković, Bodin](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840)
+
+[^bv22]: **The account of the siege of Dubrovnik**
+
+    The execution, Kočapar’s spear, Kozar and the journey via Split to Constantinople all come from chapter XLII. The writer compares Bodin and Jakvinta to Herod and Herodias and builds the scene around the king’s violation of his oath. No independent eyewitness corroborates these conversations. The account of the siege should not be taken as confirmation of every detail of its date, course or outcome.
+
+    [The arrest, p. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181) · [Kozar and the execution, p. 167](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=183) · [Kunčer on the portrayal of Jakvinta in the Chronicle](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=14)
+
+[^bv23]: **Where Kočapar went for help**
+
+    In chapter XLIII of the Chronicle, Bodin’s brother Dobroslav takes power. Kočapar travels from Dyrrachium to Raška, raises an army with Vukan and defeats Dobroslav. Before long the same writer depicts the two allies as enemies. This ending and the opening account of the two župans’ appointment come from the same writer, so they cannot count as two independent pieces of corroboration.
+
+    [Chronicle, chapter XLIII, pp. 168–169](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=184)
+
+[^bv24]: **The king, his father-in-law and his captive uncle**
+
+    In chapter XLIV Vladimir is the son of Vladimir and the grandson of King Mihailo. He bears his father’s name and marries Vukan’s daughter. The writer does not give her name. This narrative is our source for the scene in which Dobroslav is freed and imprisoned again. The order of succession and the lengths of individual reigns in the Chronicle remain disputed.
+
+    [Chronicle, chapter XLIV, p. 171](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=187) · [Who is whose son, chapter XL, p. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+[^bv25]: **Đorđe, son of King Bodin**
+
+    The seal identifies Đorđe as the son of King Bodin. The royal title in the inscription belongs to the father. We read about Đorđe’s own reign in the Chronicle and in studies of the Vojislavljević family. Unlike the conjecture about Vukan’s father, the surviving inscription directly connects two generations.
+
+    [Predrag Komatina on the Latin inscription, p. 62, note 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2) · [Montenegrin Academy of Sciences and Arts, on seals](https://leks.canu.ac.me/web/arhcg.php?OID=7239) · [Chronicle, p. 173](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=189) · [Vojislavljevići, Serbian Encyclopedia](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+## What was the name of Stefan Nemanja’s grandfather?
 
 Someone can spend a whole evening telling you about their grandfather. You find out who he fell out with, why he left home and how he came back, all without once hearing the man’s name.
 

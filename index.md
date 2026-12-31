@@ -135,9 +135,9 @@ What did the Slavs bring to the Balkans, and what did they find here? I look for
 
 [Kako je Maruša tražila biber? (6 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
 
-[Who came before Nemanja? (8 stories)](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/)
+[Who came before Nemanja? (9 stories)](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/)
 
-[Ko je bio pre Nemanje? (8 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+[Ko je bio pre Nemanje? (9 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
 
 ## D.I.C.E.
 

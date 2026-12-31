@@ -1,13 +1,437 @@
 ---
-title: "Kako se zvao deda Stefana Nemanje? · Grom i biber"
-description: "U jednoj rečenici Ane Komnine pojavljuju se dvojica mogućih dedova Stefana Nemanje. Jedan je doveo taoce. Drugi je bio među njima."
+title: "Ko je Bodinu dao Rašku? · Grom i biber"
+description: "Kralj je u Skadru naredio da uhvate trojicu rođaka za njegovim stolom. Kad je došlo vreme da se bira naslednik, po vojsku se išlo u Rašku."
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Kako se zvao deda Stefana Nemanje?
+# Ko je Bodinu dao Rašku?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
+
+Župan Vukan i dve grane dukljanske kraljevske kuće
+
+[Rodoslov Vojislavljevića](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-tree-sr.svg)
+
+„Tvoji sinovi će jesti za njihovom trpezom.“
+
+Tim rečima je, po *Letopisu popa Dukljanina*, kraljica Jakvinta upozorila svog muža, dukljanskog kralja Konstantina Bodina, šta čeka njihovu decu kad on umre.
+
+Bilo je to u Skadru, pred kraj XI veka. Kralju je na ručak došao brat od strica, knez Branislav. Sa sobom je poveo brata i sina.
+
+Letopisac je nabrojao četvoricu sinova Bodina i Jakvinte. Kod Branislava je izbrojao šestoricu. Ako krunu uzme Branislav, njegovi sinovi će sedeti na očevom mestu. Bodinovi će zavisiti od njihove milosti.
+
+Sva trojica gostiju još su bila za stolom kad je Bodin naredio da ih uhvate.[^bv1]
+
+Do ovog ručka sam stigao tražeći dedu Stefana Nemanje.
+
+Jedan od mogućih dedova zvao se Vukan. Vladao je Raškom nepun vek pre nego što je Stefan Nemanja postao veliki župan. A kad sam potražio ko je Vukana tamo postavio, našao sam ovog istog Bodina.
+
+Letopisac kaže da je Vukan bio čovek s njegovog dvora. Tek sad sam se zapitao gde bih uopšte krenuo da tražim taj dvor.
+
+## Dve Duklje
+
+Kad bih danas otišao do Duklje, stigao bih nadomak Podgorice, na mesto gde se Zeta uliva u Moraču. Mogao bih da prođem između ostataka rimskih hramova i izađem na forum. Taj grad se zvao Dokleja. Po njemu je ime dobila čitava oblast, a onda i zemlja kojom je vladao Bodin.[^bv2]
+
+Da bih razumeo kolika je bila ta zemlja, pratio sam na karti tok Morače. Reka se uliva u Skadarsko jezero. Na drugom kraju jezera je Skadar, danas u Albaniji. Odatle Bojana teče do Jadrana. Ako se s jezera okreneš prema moru, između tebe i Bara stoji planina Rumija.
+
+Upravo tu, s obe strane planine, bilo je jezgro srednjovekovne Duklje. Obuhvatalo je primorje od okoline Kotora prema Bojani i ravnicu oko jezera. Tokom XI veka za taj kraj čuje se i ime Zeta. Vremenom će preovladati.
+
+U vreme Bodinovog dede Duklja je kneževina. Njen vladar se bori da se oslobodi vlasti vizantijskog cara. Već se Bodinovom ocu papa obraća kao kralju. Na istočnom Jadranu uz samostalne kneževe i kraljeve i dalje postoje gradovi u kojima zapoveda čovek poslat iz Carigrada.[^bv3]
+
+![Jadransko zaleđe i Skadarsko jezero](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-lake-sr.svg)
+
+![Od Barija i Drača do Raške](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-region-sr.svg)
+
+Mesta iz priče na današnjoj obali. Natpisi označavaju oblasti.
+
+U toj zemlji ima jedna župa čije mi je ime i danas poznato. Crmnica, kraj oko Virpazara. Preko planine, između Bara i Ulcinja, bila je druga, Prapratna. Letopisac tamo smešta dvor Bodinovog dede.
+
+Čitajući o Vukanu, stalno sam nailazio na reč *župan*. Sad bar mogu da zamislim čime je jedan župan upravljao. Nekoliko sela u istoj dolini, jedno kraško polje ili kotlina mogli su zajedno da čine župu. Na njenom čelu bio je župan. A među županima, videćemo, bilo je i takvih koji su druge župane dovodili pred cara.[^bv4]
+
+Kad iz Duklje pogledaš na severoistok, preko planina je zemlja koju Letopis zove Raškom. Najlakše mi je da je na karti potražim po starom Rasu, u okolini današnjeg Novog Pazara. Kad budemo pratili Vukana u rat, zateći ćemo ga dosta dalje odatle, kod Zvečana i Lipljana.
+
+Mene je sad zanimalo kako je jedna porodica s Jadrana dospela u priliku da tamo postavlja svoje ljude.
+
+## Zlato koje car nije dobio natrag
+
+Prvi iz te kuće kog mogu dobro da upoznam iz vizantijskih spisa zvao se Stefan Vojislav. Po njemu istoričari njegovu porodicu zovu Vojislavljevićima.
+
+Vojislav se već jednom pobunio protiv cara, pao u zarobljeništvo i dospeo u Carigrad. Odatle je pobegao. Dok je ponovo uspostavljao vlast u svojoj zemlji, na jadranskoj obali se razbio brod.
+
+Vizantijski istoričar Jovan Skilica zna šta je bilo na brodu, kome je pošiljka bila namenjena i kod koga je završila. Zlato je trebalo da stigne caru Mihailu IV, koji je tada boravio u Solunu. Uzeo ga je Vojislav.
+
+Car mu je pisao. Tražio je svoje zlato i upozorio ga da mu ne daje povoda za rat. Vojislav mu, kaže Skilica, nije ni odgovorio.
+
+Prvu vojsku koju je car poslao na njega zapovednik je izgubio po gudurama. Kad je nekoliko godina kasnije, oko 1042, iz Drača krenula druga, Vojislavljevi ljudi pustili su je da uđe u zemlju. Dok su vojnici palili polja i skupljali plen, oni su zaposeli tesnace kroz koje je vojska morala da se vrati.
+
+Na povratku, s plenom i zarobljenicima, kolona je ušla među brda. Odozgo su na nju počeli da obaraju stene.[^bv5]
+
+U Draču, na obali današnje Albanije, sedeo je čovek kome je Carigrad poverio vojsku i upravu nad dobrim delom istočne obale Jadrana. Sad mi je jasnije zašto se Drač stalno pojavljuje u istoriji ove porodice. Iz njega je mogla da stigne vojska koja će im uzeti zemlju. Četrdeset godina kasnije jednom drugom caru će za odbranu samog Drača zatrebati Vojislavljev unuk.
+
+## Kako se bira kum
+
+Dok sam pokušavao da saznam odakle je Stefan Vojislav, kod drugog vizantijskog pisca, Kekaumena, našao sam na dve susedne strane dva odgovora. Na jednoj govori o Srbinu iz Travunije, kraja oko Trebinja, koji je potukao carsku vojsku u Duklji. Na drugoj ga zove Vojislavom Dukljaninom.
+
+Gde se rodio, opet ne znam. Ali na toj drugoj strani našao sam nešto što sam tražio još dok sam pisao o kumstvu.
+
+Vizantijski zapovednik u Dubrovniku, Katakalon, slao je Vojislavu poklone. Kad se Vojislavu rodio sin, ponudio se da mu bude kum na krštenju. Vojislav ga je pozvao kući. Katakalon je radije hteo da se nađu na pola puta, na obali.
+
+Brodovi su mu već bili spremni. Čim da znak, njegovi ljudi trebalo je da zgrabe Vojislava i ubace ga u jedan od njih.
+
+Sastali su se, izljubili i seli. Vojislav je prvi dao znak.
+
+I on je doveo ljude. Vezali su Katakalona i odveli ga u Ston zajedno sa sinom, pratnjom i brodovima.[^bv6]
+
+Ništa nisam saznao o tome kako je prošlo krštenje. Kekaumen je pisao savete zapovednicima. Hteo je da im objasni koliko je opasno da veruju prijatelju.
+
+## Šta je Mihailo obećao bratu
+
+Posle Vojislava, piše Skilica, zavladao je njegov sin Mihailo. Sklopio je ugovor s carem i dobio počasno zvanje na vizantijskom dvoru.
+
+O tome kako su se braća kod kuće dogovorila ko će šta naslediti, Skilica nema šta da mi kaže. Tu sam se vratio Letopisu. Njegov pisac Vojislava zove Dobroslavom. U njegovoj priči, dok je majka živa, nijedan od sinova ne nosi kraljevsku titulu. Svi su knezovi.[^bv7]
+
+### Braća od stričeva
+
+![Stefan Vojislav ima sina Mihaila. Letopis navodi i sina Radoslava. Bodin i Branislav su po toj priči braća od stričeva.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-a-sr.svg)
+
+Tamnoplava linija prati srodstvo potvrđeno i izvan Letopisa. Svetla se oslanja na letopiščevu priču.
+
+Na deobi je Mihailu, između ostalog, pripala Crmnica. Njegov brat Radoslav dobio je deo Zete. Kad je trebalo braniti Travuniju, Mihailo je pozvao Radoslava da ode tamo.
+
+Radoslav je hteo prvo da reše šta će biti s njegovim delom Zete dok je on u Travuniji.
+
+Dvojica braće pred velikašima su mu se zaklela da taj deo ostaje njemu i njegovim naslednicima. Letopisac kaže da su mu to dali i napismeno. Radoslav je otišao.
+
+Kad je majka umrla i Mihailo preuzeo kraljevstvo, oduzeo je bratu župu i dao je svom sinu Vladimiru.[^bv8]
+
+Sad znam odakle za istom trpezom u Skadru dve porodice koje računaju šta će biti s njihovom decom.
+
+Bodin je Mihailov sin. Branislav je Radoslavljev.
+
+## Kako je Bodin postao car Petar
+
+Za Mihaila imam i jedno pismo čiji je datum poznat. Devetog januara 1078. papa Grgur VII obraća mu se kao kralju Slovena. Mogao sam napokon da upišem jednog kralja u rodoslov, a onda sam otkrio da mu je sin već šest godina ranije bio proglašen za cara.[^bv9]
+
+Taj sin je Konstantin Bodin. U kom se mestu Bodin rodio, nisam uspeo da saznam. Kad ga prvi put dobro vidim, 1072. godine, otac ga šalje preko planina s trista ljudi.
+
+U Skoplju je izbila pobuna protiv vizantijske vlasti. Prošlo je nešto više od pola veka otkako je vizantijski car Vasilije II pokorio Bugarsko carstvo. Sad su ustanici hteli da opet imaju svog cara. Poslali su Mihailu molbu da im za to da jednog od svojih sinova.
+
+U Prizrenu su skopski prvaci, predvođeni Đorđem Vojtehom, proglasili Bodina za bugarskog cara. Dali su mu ime Petar. Tako se zvao i sin bugarskog cara Simeona.
+
+Jedan deo vojske poveo je Bodin prema Nišu. Drugi je pod vojskovođom Petrilom krenuo prema jugu. Dok je Bodin bio u Nišu, Vizantinci su povratili Skoplje. Odatle mu je krišom stigla poruka da požuri.
+
+Bio je decembar. Zemlju je pokrio sneg. Na putu prema Skoplju presreli su ga Vizantinci. Bodina su zarobili i vezanog poslali u Carigrad. Držali su ga u manastiru Svetog Sergija i Vakha, pa ga odveli čak u Antiohiju, blizu današnje granice Turske i Sirije.[^bv10]
+
+Odavde imam dve priče o tome ko ga je vratio kući.
+
+Po vizantijskom piscu koji je nastavio Skiličinu istoriju, otac Mihailo dao je silan novac mletačkim trgovcima da mu iz Antiohije ukradu sina.
+
+Po Letopisu, otac mu je tada već mrtav. Za Bodina je čuo stric Radoslav. On ga izbavlja, dočekuje sa svojim sinovima i daje mu na upravu Grbalj i Budvu. A Bodin mu kasnije otima presto.
+
+Za svih šesnaest godina koliko pisac ostavlja Radoslavu da vlada pre tog prevrata nema mesta između Bodinovog zarobljavanja i njegovog povratka u politiku. Više verujem vesti da ga je izbavio otac. Ali sad vidim kako letopisac hoće da razumem onaj ručak u Skadru. Bodin je za stolom zarobio sina čoveka kome je, po istoj priči, dugovao slobodu.[^bv11]
+
+## Nevesta iz Barija
+
+U aprilu 1081. jedan velikaš iz Barija prešao je Jadran da uda ćerku za Mihailovog sina. Italijanski letopisac zabeležio je ime nevestinog oca i mesec svadbe. Za njeno ime morao sam da se vratim na našu obalu.
+
+Jakvinta.[^bv12]
+
+Deset godina pre svadbe Normani su Vizantincima oteli Bari, njihovo poslednje veliko uporište u južnoj Italiji. Sada je normanski vojvoda Robert Gviskard hteo da pređe na drugu stranu Jadrana. Prvi veliki grad na putu mu je bio Drač.
+
+U oktobru, svega šest meseci posle svadbe, pred Dračem su bile tri vojske. Normanima je zapovedao Robert. Iz Carigrada je stigao novi car Aleksije Komnin. Svoje ljude je u bojni red postrojio i Bodin, od koga je car očekivao pomoć.
+
+Aleksijeva ćerka Ana kasnije je opisala kako joj je otac izgubio bitku. Po njenom sudu, Bodin je sve vreme gledao na koju će stranu prevagnuti. Kad je video da Normani pobeđuju, povukao se. Vojska mu je ostala čitava.[^bv13]
+
+Tu sam se, najzad, vratio pitanju kako je Bodin mogao da postavi župane u Raškoj.
+
+## Dva čoveka s kraljevog dvora
+
+Bodin je nasledio oca u Duklji. Pre nego što je mogao da krene u Rašku, morao je, po Letopisu, da sklopi mir sa stričevim sinovima. Posredovao je Petar iz Bara, crkveni poglavar koga pisac naziva arhiepiskopom. Rođaci su se zakleli jedni drugima da će živeti u miru.
+
+Onda su zajedno krenuli u Rašku.
+
+Pošto ju je osvojio, Bodin je tamo postavio dvojicu župana. Zvali su se Vukan i Marko. Obećali su da će oni i njihovi sinovi biti verni kralju, njegovim sinovima i naslednicima. Za Bosnu isti pisac kaže da je Bodin tamo postavio kneza Stefana.[^bv14]
+
+Dok se car borio s Normanima, Bodin je imao i priliku i vojsku. Zato su istoričari ovaj pohod često smeštali u prve godine posle bitke kod Drača, oko 1082. ili 1083. Ali kad sam u Letopisu potražio prvo mesto na kojem se pominje Bodinov pohod u Rašku, našao sam ga dve glave ranije.
+
+Tamo piše da je s braćom osvojio Rašku još za očeva života. Mihailo je tada dao Rašku na upravu sinu Petrislavu, Bodinovom polubratu.
+
+I tu sam naišao na jednu pretpostavku zbog koje sam ponovo crtao rodoslov.
+
+### Čiji su sinovi Vukan i Marko?
+
+![Mihailovi sinovi iz dva braka prema Letopisu. Bodin i Petrislav su polubraća. Veza Petrislava s Vukanom i Markom je hipoteza.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-b-sr.svg)
+
+Od jedanaest sinova koje pisac pripisuje Mihailu na crtežu su četvorica. Isprekidana veza s Petrislavom ostaje otvorena.
+
+Istoričar Georgi Dimov piše da su Vukan i Marko bili Petrislavljevi sinovi. Ako je tako, Vukan je od strica dobio na upravu zemlju kojom je pre njega vladao njegov otac. Kad je s Bodinovog dvora krenuo u Rašku, možda se vraćao kući.[^bv15]
+
+Hteo sam da vidim kako su u Letopisu nabrojana Petrislavljeva deca. Našao sam red u kome pisac kaže da od četvorice Mihailovih sinova iz drugog braka potomstvo ima samo Petrislav.[^bv16]
+
+> … samo je Petrislav imao \* \* \* Bodin koji je vladao celim …
+
+Letopis popa Dukljanina · XL · [Prevod Dragane Kunčer, str. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+Te tri zvezdice stoje i u latinskom tekstu kritičkog izdanja. Posle njih već počinje opis pohoda u Rašku.
+
+Olovkom bih za čas mogao da zatvorim tu prazninu. Nedostaje mi samo još jedan pisac koji zna kako se zvao Vukanov otac.
+
+## Šta je pisalo oko Svetog Đorđa
+
+Ako je porodica već jednom vladala Raškom, od koga ju je Bodin posle morao da osvaja? Kad su je izgubili?
+
+Za to nemam datum. Ali u Arheološkom muzeju u Istanbulu francuski istoričar Žan-Klod Šene je popisujući vizantijske pečate našao nešto što menja i samo pitanje.
+
+Lice · Sveti Teodor / Naličje · Sveti Đorđe
+
+Arheološki muzej u Istanbulu · Ist. 1291–148 · Prečnik 28 mm · [Pogledaj fotografiju obe strane pečata](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=10)
+
+Na komadu olova prečnika 28 milimetara, oko lika Svetog Teodora, počinje molitva da Bog pomogne Konstantinu. Okreneš pečat. Oko Svetog Đorđa nastavlja se Konstantinova titula. Po Šeneovom čitanju taj čovek je vladar Duklje i Srbije.[^bv17]
+
+Šene je pečat pripisao Konstantinu Bodinu. Jedno od dvorskih zvanja koje nosi, protosevast, uveo je upravo Aleksije Komnin. Kada je Aleksiju bilo toliko stalo do Bodina da mu dodeli tako visoko zvanje?
+
+Predrag Komatina predlaže onih šest meseci između Aleksijevog dolaska na presto u aprilu 1081. i bitke kod Drača u oktobru. Caru je tada bila potrebna svaka vojska koju je mogao da okupi.
+
+Ako je u pravu, Bodin se već pre bitke mogao predstavljati kao vladar Srbije. Moguće je da je vlast u unutrašnjosti delom nasledio od oca. Zato na pitanje ko mu je dao Rašku ne mogu da odgovorim jednim imenom. Od Mihaila je dobio kraljevstvo. Letopis opisuje pohod kojim je u Raškoj učvrstio vlast. Gde je tačno prestajalo očevo nasleđe i počinjalo Bodinovo osvajanje, još ne znam.[^bv18]
+
+## Kad župan povede druge župane
+
+Vukanu ne znam ni mesto rođenja, ni ime oca, ni kako je upoznao Bodina. Ali kad se prvi put pojavi u *Aleksijadi* Ane Komnine, već ima čitav niz tvrđava.
+
+Posle proterivanja Normana 1085. car je u Drač poslao Jovana Duku. Bodin je prisvajao pogranična trgovišta i trebalo ga je zaustaviti. Nabrajajući uspehe novog zapovednika, Ana kaže da je Jovan preoteo više tvrđava koje je držao Vukan. U jednoj od bitaka zarobio je i samog Bodina.[^bv19]
+
+Nekoliko godina kasnije caru Aleksiju stižu vesti da je Vukan zapalio Lipljan.
+
+Aleksije je krenuo s vojskom. Vukan se povukao u Zvečan i poslao mu poruku. Carevi ljudi stalno prelaze granicu i nanose štetu Srbiji. On će se povući i poslati svoje rođake kao taoce, da car ima jemstvo da će održati reč.
+
+Car je ostavio ljude da poprave utvrđenja i sačekaju taoce. Sam se vratio u Carigrad.
+
+Taoci nikako da stignu.
+
+Sledeći put je naspram Vukana stajao mlad vizantijski zapovednik, Jovan Komnin. Vukan je ponovo nudio mir. Jedan monah je stigao do Jovana da ga upozori da se Vukan sprema da ga napadne. Jovan ga je oterao kao lažova.
+
+Te noći Vukanovi ljudi zatekli su carske vojnike u šatorima.
+
+Tek kad je Aleksije ponovo lično krenuo na njega, Vukan je došao pred cara. I tu sam, u jednoj rečenici, saznao više o njegovoj vlasti nego iz čitave priče o tome kako ju je dobio.
+
+Doveo je sa sobom rođake i odabrane župane. Među dvadesetak talaca koje je predao caru Ana po imenu izdvaja samo dva njegova sinovca, Uroša i Stefana Vukana.[^bv20]
+
+Po tu dvojicu sam i došao u prethodnoj priči. Tad me je zanimalo može li se od njih doći do Stefana Nemanje. Sad mi je upalo u oči koga nema u pregovorima.
+
+Bodina.
+
+## Ponovo u Skadru
+
+Bodin se u međuvremenu izbavio iz zarobljeništva. Pred kraj 1096. pod Skadar mu je došao grof Rajmund od Tuluza. Predvodio je jedan deo velike vojske koja je iz zapadne Evrope krenula u Prvi krstaški rat.
+
+S grofom je putovao i sveštenik, još jedan Rajmund. On piše da su po planinama nailazili na sela iz kojih su ljudi bežali čim bi se vojska pojavila. Niko nije hteo da im proda hranu. Zaostale su napadali. Opisuje i kako je njegov grof naredio da osakate zarobljenike da bi se sam izvukao iz zasede.
+
+Kod Skadra se grof pobratimio s kraljem i dao mu darove. Trebalo je da njegova vojska sad može bezbedno da kupuje namirnice.
+
+Čim su krenuli dalje, piše Rajmund, opet su ih napadali i otimali im stvari.[^bv21]
+
+Čitajući o kralju koji je mogao da pošalje župane u Rašku, zamišljao sam da je mogao bar da garantuje prolaz putem od Skadra do Drača. Sad vidim koliko i to uzimam zdravo za gotovo.
+
+A šta se zbilo s rođacima za njegovom trpezom?
+
+## Kočaparovo koplje
+
+Za ovaj deo priče opet zavisim od Letopisa. Pisac koji je Jakvinti stavio u usta onu rečenicu o sinovima upoređuje je s Irodijadom. Jasno je koga krivi za ono što će se desiti. Voleo bih da je ostalo i nešto što je o toj porodici rekla sama Jakvinta.
+
+Posle hapšenja Branislava, njegovog brata i sina, ostatak rodbine pobegao je u Dubrovnik. Bodin je doveo vojsku pod grad. Među ljudima koji su iz Dubrovnika izlazili da napadaju kraljevu vojsku bio je i Branislavljev brat Kočapar.
+
+U jednom od tih ispada Kočapar je kopljem ubio čoveka po imenu Kozar. O njemu znam samo da je, po letopiscu, Jakvinti bio veoma drag. Pisac je opisuje kako raspliće kosu i pita muža zašto još čuva u životu zarobljene rođake ljudi koji ubijaju njegove vojnike.
+
+Bodin je naredio da trojicu iz Skadra izvedu pred grad i odrube im glave. Kad su sveštenici stigli da mole kralja da ih poštedi, mogli su još samo da ih sahrane.
+
+Preživeli su se ukrcali na lađe. Iz Dubrovnika su otišli u Split, pa u južnu Italiju i najzad u Carigrad.[^bv22]
+
+Tu sam očekivao da se priča o dve grane završi. A onda je Bodin umro.
+
+## Po kralja se ide u Rašku
+
+Presto je hteo Bodinov sin Mihailo. Po Letopisu je za kralja izabran Bodinov polubrat Dobroslav.
+
+Iz Carigrada su se u Drač vratili Branislavljeva braća i sinovi. Kočapar je odatle otišao u Rašku. Tražio je Vukana.
+
+Vratio sam se na onu zakletvu. Vukan je obećao vernost Bodinu i njegovim naslednicima. Ko je sad naslednik? Bodinov sin koji je hteo krunu ili brat koga su izabrali za kralja?
+
+Vukan je okupio vojsku i krenuo s Kočaparom. Njih dvojica su na Morači potukla Dobroslavovu vojsku. Zarobljenog kralja poslali su u okovima u Rašku.[^bv23]
+
+### Kako je Vukan postao kraljev tast
+
+![Kralj Vladimir, sin Bodinovog brata Vladimira, ženi se ćerkom župana Vukana prema Letopisu. Ana Komnina pominje Vukanove sinovce Uroša i Stefana Vukana.](https://bogdanvuckovic.com/assets/balkan/bodin-i-vukan-c-sr.svg)
+
+Letopis, glava XLIV. Dvojica sinovaca ispod crteža poznata su nam iz Aleksijade.
+
+Savezništvo Vukana i Kočapara kratko je trajalo. Kočapar je pobegao u Bosnu. U Duklji je za kralja izabran Vladimir, sin onog Vladimira kome je deda Mihailo svojevremeno dao stričev deo Zete.
+
+Kralj Vladimir se oženio Vukanovom ćerkom.
+
+Vukan je tada iz zatočeništva pustio Dobroslava, strica svog novog zeta. Oslobođeni kralj otišao je kod sinovca. Čim ga je Vladimir ugledao, naredio je da ga opet zatvore.[^bv24]
+
+Trebalo mi je neko vreme da na crtežu rasporedim sve te ljude. Na kraju sam ostavio prazno mesto kraj Vukanovog oca.
+
+Ispod Bodina sam, međutim, mogao da upišem ime jednog od one četvorice sinova za koje je Jakvinta strahovala da će jesti za tuđom trpezom. Zvao se Đorđe. I on je postao kralj Duklje.
+
+Od njega je ostao olovni pečat. Na očevom sam oko dva sveca tražio imena zemalja kojima je Bodin vladao. Na Đorđevom, uz njegovo ime, piše čiji je sin.[^bv25]
+
+Da mi je sad jedan takav Vukanov pečat.
+
+## Izvori i beleške
+
+[^bv1]: **Ručak u Skadru**
+
+    Reči pripisane Jakvinti preuzete su iz prevoda Dragane Kunčer, glava XLII, str. 165. Izvor je književno oblikovan. Niko nam nije sačuvao zapis razgovora za stolom. Ranije u istoj glavi pisac navodi poimence šestoricu Branislavljevih i četvoricu Bodinovih sinova. Za gosta koga ovde zove Branislavljevim sinom koristi drugo ime od onih šest. U crtežu je ostavljen njegov prvobitni broj, bez dopisivanja imena.
+
+    [Letopis, spiskovi dece, str. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179) · [Gosti u Skadru, str. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181) · [Prethodna priča o dedi Stefana Nemanje](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#nemanjin-deda)
+
+[^bv2]: **Gde se nalazila Dokleja**
+
+    Ostaci rimskog grada su na platou kod ušća Zete u Moraču. Arheolozi su istraživali forum, baziliku, hramove i uličnu mrežu. Ime se održalo u nazivu oblasti. Iz toga ne sledi da je Bodin rezidirao na rimskom forumu ili da je od rimske uprave do kraljevske kuće postojao neprekinut niz vlasti.
+
+    [F. Colosi i saradnici, arheološki plan Dokleje, str. 59–60](https://www.archcalc.cnr.it/indice/Suppl_11/06_Colosi_et%20al.pdf#page=1) · [Hrvatska enciklopedija, Doclea](https://www.enciklopedija.hr/clanak/doclea)
+
+[^bv3]: **Šta se zvalo Dukljom, a šta Zetom**
+
+    U srednjem veku treba razlikovati jezgro Duklje od svih zemalja na koje su njeni vladari u nekom trenutku polagali pravo. U gradovima na obali menjala se i vlast vizantijskog Drača. Naziv Zeta beleži Kekaumen u XI veku. Oba naziva dugo su bila u upotrebi. Na karti su današnji oblici obale i jezera, bez pretpostavljenih granica i putanja vojski. Imena Raška i Srbija zavise od izvora. Ras je na karti orijentir u blizini Novog Pazara.
+
+    [Srpska enciklopedija, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Hrvatska enciklopedija, Duklja](https://enciklopedija.hr/clanak/duklja) · [Ras, istorijski položaj](https://www.enciklopedija.hr/clanak/ras-prijestolnica) · [Natural Earth, podaci o obali](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Podaci o jezerima](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) · [Rumija](https://www.enciklopedija.hr/clanak/rumija) · [Bojana](https://www.enciklopedija.hr/clanak/bojana)
+
+[^bv4]: **Ko upravlja župom**
+
+    Za Prapratnu i Crmnicu vidi geografski opis u Srpskoj enciklopediji i glave XXX i XXXVIII–XXXIX Letopisa. Opis župe kao skupine sela iz iste manje geografske celine je uopšten. Vukanova vlast obuhvatala je više tvrđava i župana. Letopis ga naziva županom. Ana Komnina ga opisuje kao vladara bez te titule. Istoričari ga često nazivaju velikim županom.
+
+    [Letopis, deoba oblasti i dvor u Prapratni, str. 155](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [Administrativna podela srpskih država](https://srpskaenciklopedija.rs/books/slovo-a/page/administrativna-podela-srpskix-drzava) · [Srpska enciklopedija, Veliki župan](https://srpskaenciklopedija.rs/books/slovo-v/page/veliki-zupan)
+
+[^bv5]: **Brodolom i dva pohoda**
+
+    Jovan Skilica u odlomcima o Stefanu Vojislavu opisuje bekstvo, zlato, carev zahtev i neuspeh prvog pohoda. Veći pohod iz Drača pripada sledećoj epizodi i drugom caru. U tekstu je izbegnuto određivanje tačnog mesta brodoloma i putanje vojske kroz klisure.
+
+    [Jovan Skilica u Vizantijskim izvorima za istoriju naroda Jugoslavije III, str. 157–158](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88) · [Drugi pohod, str. 159–161](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Srpska enciklopedija, Vojislavljevići](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^bv6]: **Kumstvo na granici**
+
+    Vizantijski pisac Kekaumen navodi dve priče jednu uz drugu. U prvoj govori o Srbinu iz Travunije koji u Duklji poražava vojsku, a u drugoj o Vojislavu Dukljaninu koji u Zeti i Stonu drži vlast. Jovan Skilica naziva ga arhontom Srba. Uobičajeno je da se ti podaci odnose na istog čoveka. Ne daju siguran podatak o mestu rođenja. Kekaumen nudi pouku o vojničkom oprezu. Njegova priča pretpostavlja da je ponuda krštenog kumstva razumljiv poziv na zbližavanje. Da li je dete zaista kršteno tom prilikom, ko je bio mališan i kako se završila svečanost, ne piše.
+
+    [Kekaumen o pohodu u Duklju, str. 210–211](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=115) · [Dogovor o kumstvu i zarobljavanje, str. 212–213](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116) · [Skilica o Vojislavu, str. 157](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=88)
+
+[^bv7]: **Kuća Stefana Vojislava**
+
+    U Skiličinoj istoriji, str. 162, Mihailo je Stefanov sin i naslednik. Uobičajena je identifikacija Vojislava sa Dobroslavom iz Letopisa. Ne treba ga pomešati s Bodinovim polubratom istog imena. Radoslavljeva grana na crtežu prikazuje niz iz Letopisa. U priči i na crtežu izabrani su ljudi kojih se tiče borba za presto. Prikaz ne obuhvata svu decu i brakove.
+
+    [Jovan Skilica o Mihailu, str. 162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=91) · [Letopis, glava XXXIX, str. 155–157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=171) · [Ko je od Vojislavljevića nezavisno potvrđen](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+[^bv8]: **Radoslavljev deo Zete**
+
+    U priči iz glave XXXIX zakletvu daju Mihailo i Saganek. Navod o njihovoj ispravi sačuvan je u pripovesti letopisca. Ne raspolažemo samim dokumentom. Na početku glave XL pisac kaže da je Mihailo dao Radoslavljevu župu svom sinu Vladimiru. Latinski oblik Mihailovog imena u Letopisu je Michala, pa je u prevodu često Mihalja.
+
+    [Pregovori pred polazak u Travuniju, str. 157](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=173) · [Mihailovo obećanje i sin Vladimir, str. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+[^bv9]: **Kako papa oslovljava Mihaila**
+
+    Za Mihailovu kraljevsku titulu važan je način na koji ga oslovljava papa Grgur VII u pismu od 9. januara 1078. Iz toga se ne vidi kada je i gde krunisan.
+
+    [Jovan Skilica u Vizantijskim izvorima za istoriju naroda Jugoslavije III, str. 159–162](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=90) · [Srpska enciklopedija, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Predrag Komatina o pismu Grgura VII, napomena 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2)
+
+[^bv10]: **Kako je Konstantin Bodin postao Petar**
+
+    U nastavku Skiličine istorije razlikuju se molba ustanika Mihailu i proglašenje u Prizrenu, gde je pred skopskim prvacima bio Đorđe Vojteh. Isti izvor daje broj od trista ljudi, sneg na putu iz Niša, zarobljavanje kod Taoniona, zatočeništvo u Carigradu i Antiohiji i pomoć trgovaca. Sima Ćirković objašnjava hronologiju. Koliko je Bodin tačno bio u zatočeništvu ostaje nepoznato.
+
+    [Skiličin Nastavljač, str. 179–180, poziv i novo ime](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=99) · [Zarobljavanje i izbavljenje, str. 184–185](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=102) · [Sima Ćirković, Bodin, Srpska enciklopedija](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840) · [Vasilije II i pohod završen 1018.](https://www.enciklopedija.hr/clanak/bazilije-ii)
+
+[^bv11]: **Ko je izbavio Bodina**
+
+    Vizantijski nastavak Skilice izričito navodi oca, pomoć mletačkih trgovaca i povratak na vlast. U Letopisu, glava XLI, spasitelj je stric Radoslav. Letopis smešta prevrat u šesnaestu godinu njegove vladavine. Ustanak je 1072, a Bodin se ponovo pojavljuje u pouzdanim vestima već 1081. Ova dva prikaza ne mogu se doslovno uklopiti jedan u drugi.
+
+    [Vizantijski izveštaj, str. 184–185](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=102) · [Letopis o stricu i sinovcu, str. 161–163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=177)
+
+[^bv12]: **Šta je zabeleženo u Bariju**
+
+    U južnoitalijanskim analima pod aprilom 1081. stoji da je Arhiriz otišao kralju Mihailu i udao ćerku za njegovog sina. Za ime Jakvinta i odnos s Bodinom upoređen je Letopis. O porodičnom poreklu i načinu na koji su žene opisane u tom spisu piše Dragana Kunčer. Datum svadbe i kasnija bitka ne otkrivaju šta su mladenci lično mislili o savezništvu s Normanima.
+
+    [Dragana Kunčer, The World without Women, nap. 39](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=14) · [Predrag Komatina, italijanski anali u nap. 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2) · [Letopis, str. 163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=179)
+
+[^bv13]: **Na čijoj je strani Bodin kod Drača**
+
+    Ana Komnina u IV knjizi *Aleksijade* opisuje bitku svog oca Aleksija I protiv Normana Roberta Gviskarda. Kaže da se Bodin povukao bez borbe. Da je čekao da vidi kome će pripasti pobeda zaključuje iz njegovih postupaka. Njegov iskaz o tome nemamo.
+
+    [Ana Komnina, srpski prevod, str. 378–379](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=199) · [Aleksijada IV, prevod Elizabeth Dawes](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp) · [Robert Gviskard i zauzimanje Barija](https://enciklopedija.hr/clanak/robert-guiscard)
+
+[^bv14]: **Župani, zakletva i datovanje pohoda**
+
+    Prema glavi XLII, posle mira sa rođacima Bodin postavlja Vukana i Marka u Raškoj. Dvor označava vladarevo okruženje. Mesto postavljenja, njihovo zavičajno poreklo i tačan datum ne mogu se odrediti iz te formulacije. U istoj glavi pisac pominje i Franke u Draču. Živković izlaže uobičajeno datovanje oko 1082/83, a odrednica o Duklji u Srpskoj enciklopediji predlaže 1083/84. Za kneza u Bosni ovde je zadržano ime Stefan koje Letopis navodi. On je druga ličnost od Stefana Nemanje.
+
+    [Latinski tekst i prevod, str. 162–163](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=178) · [Živković, str. 9](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=1) · [Srpska enciklopedija, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja)
+
+[^bv15]: **Zašto bi Bodin bio Vukanov stric**
+
+    Georgi Dimov na str. 24 navodi Vukana i Marka kao Petrislavljeve sinove. Ako se tako pročita porodično stablo iz glave XL, njihov otac i Bodin bili bi Mihailovi sinovi iz dva braka. Tibor Živković na str. 10 razmatra mogućnost da su župani braća, a na str. 13 izričito dopušta da potiču iz različitih porodica. Zajednička zakletva mogla je biti uobičajen način da se obavežu i budući naslednici. Vukanov otac, mesto rođenja i veza sa porodicom Stefana Nemanje ostaju otvorena pitanja.
+
+    [Georgi Dimov, Duklja, the Normans of Sicily and Byzantium, str. 24](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2004.%20Georgi%20Dimov.pdf#page=4) · [Tibor Živković, Jedna hipoteza o poreklu velikog župana Uroša I, str. 9–10](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=1) · [Druga mogućnost, str. 13](https://www.iib.ac.rs/assets/files/IC52%282005%29-TZivkovic-JednaHipotezaOPorekluVelikogZupanaUrosaI.pdf#page=5)
+
+[^bv16]: **Tri zvezdice kod Petrislava**
+
+    U glavi XL, na str. 158, stoji *nisi ex Petrislavo natus est* pa tri zvezdice. Isti znak prenet je u srpski prevod na str. 159. Urednička oznaka za prazninu ne kazuje koje su reči tu mogle stajati. Čak se i ime sina kome je namenjena Raška razlikuje u prepisima. Uz latinski red 21 priređivačica beleži da beogradski rukopis tu ima *Priaslavuo*. U priči pratim njen uspostavljeni tekst i prevod, gde stoji Petrislav. U priči je izdvojeno nekoliko reči iz ta dva reda.
+
+    [Glava XL, latinski tekst i razlike u prepisima, str. 158](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=174) · [Prevod Dragane Kunčer, str. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175) · [O dvama rukopisima, uvod u izdanje](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=7)
+
+[^bv17]: **Šta se čita na olovu**
+
+    Arheološki muzej u Istanbulu, Ist. 1291–148. Žan-Klod Šene je 2008. objavio fotografiju, opis i čitanje oštećenog grčkog natpisa. U njegovoj rekonstrukciji Konstantin nosi vizantijsko dvorsko zvanje protosevasta i titulu eksusijasta Duklje i Srbije. Ime Bodin na predmetu ne piše. Istoričar je odredio kom Konstantinu pripada. Na drugoj strani stoji ime Srbije, dok Rašku pominje Letopis. Iz naziva na pečatu ne mogu se iscrtati granice vlasti. Fotografija je na poslednjoj tabli rada.
+
+    [Jean-Claude Cheynet, opis i čitanje, str. 90](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=2) · [Fotografija obe strane pečata](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=10)
+
+[^bv18]: **Da li je Bodin nasledio vlast u unutrašnjosti**
+
+    Šene naginje početku Bodinove vladavine i upozorava da vladar može na pečatu zadržati titulu i kad izgubi zemlju. Predrag Komatina smatra da je prilika za dodelu zvanja nastupila između Aleksijevog stupanja na presto u aprilu i bitke kod Drača u oktobru 1081. Kasnije je predložio da su Duklja i Srbija bile pod istom vlašću već u vreme Stefana Vojislava. To zavisi i od njegovog tumačenja Skiličinih naziva za zemlje i stanovnike. Vreme dodele titule, izrade pečata i Vukanovog dolaska na vlast tri su odvojena pitanja.
+
+    [Šene, str. 95–96, La datation](https://doiserbia.nb.rs/img/doi/0584-9888/2008/0584-98880845089C.pdf#page=7) · [Predrag Komatina, Vizantijska titula Konstantina Bodina, str. 71–72](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=11) · [Komatina, Srbija i Duklja u delu Jovana Skilice, str. 180, napomena 105](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249159K.pdf#page=22)
+
+[^bv19]: **Gde se Vukan prvi put pojavljuje kod Ane**
+
+    Ana Komnina u istom odlomku pripisuje Jovanu Duki osvajanje Vukanovih tvrđava i zarobljavanje Bodina. Tvrđave pojedinačno ne imenuje. Po Predragu Komatini, to je prva vest o Vukanu u *Aleksijadi* i tiče se vremena posle 1085. Iz nje vidimo da je Vukan imao vlast nad utvrđenjima. O načinu na koji je tu vlast stekao Ana ćuti.
+
+    [Ana Komnina, str. 382–383](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=201) · [Predrag Komatina, Vukan, Srpska enciklopedija](https://srpskaenciklopedija.rs/books/slovo-v/page/vukan)
+
+[^bv20]: **Ko pregovara s carem**
+
+    U IX knjizi *Aleksijade* Ana prenosi Vukanovo obrazloženje posle napada na Lipljan. Potom slede prvo obećanje, odlaganje, monahovo upozorenje Jovanu Komninu, noćni napad i predaja talaca oko 1094. Jovan Duka i Jovan Komnin su različiti zapovednici. Među njima su njegovi sinovci Uroš i Stefan Vukan. U opisu pregovora glavni sagovornik cara Aleksija je Vukan. Pravne uslove njegovog odnosa sa Bodinom iz toga ne možemo izvesti.
+
+    [Poruka iz Zvečana, str. 386–387](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=203) · [Predaja talaca, str. 388–389](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=204) · [Aleksijada IX, odeljci IV i X](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+[^bv21]: **Grof i njegov kapelan**
+
+    Rajmund od Agilera, pratilac grofa Rajmunda Tuluskog, opisuje nasilje obeju strana, pregovore pod Skadrom i napade na putnike. Čita se i koliko je naklonjen svom gospodaru. Kralja Slovena ne imenuje. Ime Bodin nezavisno od tog mesta nalazimo kod kasnijeg pisca Orderika Vitala. Ivana Komatina susret smešta u kasnu jesen 1096. U literaturi se sreće i zima 1096/97. Izostanak bezbednog prolaza pokazuje koliko je dogovor vredeo ovim putnicima. Razlozi zbog kojih je propao ostaju otvoreni.
+
+    [Rajmund od Agilera, početak prve glave, u engleskom prevodu](https://sourcebooks.fordham.edu/source/raymond-cde.asp) · [Ivana Komatina, Srbi na putu krstaša, str. 64–65](https://www.iib.ac.rs/istorijskicasopis/assets/files/64%282015%29.pdf#page=65) · [Sima Ćirković, Bodin](https://srpskaenciklopedija.rs/books/slovo-b/page/bodin-840)
+
+[^bv22]: **Šta se pripoveda o opsadi Dubrovnika**
+
+    Pogubljenje, Kočaparovo koplje, Kozar i put preko Splita do Carigrada potiču iz glave XLII. Pisac poredi Bodina i Jakvintu s Irodom i Irodijadom i oblikuje scenu oko kraljevog kršenja zakletve. Nema nezavisnog očevica koji bi potvrdio ove razgovore. Opis opsade ne treba čitati kao potvrdu svih pojedinosti o njenom datumu, toku ili ishodu.
+
+    [Hapšenje, str. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181) · [Kozar i pogubljenje, str. 167](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=183) · [Kunčer o liku Jakvinte u Letopisu](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=14)
+
+[^bv23]: **Kuda je Kočapar otišao po pomoć**
+
+    U glavi XLIII Letopisa Bodinov brat Dobroslav preuzima vlast. Kočapar iz Drača odlazi u Rašku, s Vukanom okuplja vojsku i pobeđuje Dobroslava. Isti pisac ubrzo ih prikazuje kao neprijatelje. Ovaj završetak i početak priče o postavljenju dvojice župana dolaze od istog pisca, pa se ne mogu uzeti kao dve nezavisne potvrde.
+
+    [Letopis, glava XLIII, str. 168–169](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=184)
+
+[^bv24]: **Kralj, njegov tast i zatočeni stric**
+
+    U glavi XLIV Vladimir je sin Vladimira i unuk kralja Mihaila. Nosi isto ime kao otac i ženi se Vukanovom ćerkom. Pisac ne navodi njeno ime. Za scenu puštanja i ponovnog zatvaranja Dobroslava imamo ovu pripovest. Redosled smena vlasti i trajanje pojedinih vladavina u Letopisu ostaju sporni.
+
+    [Letopis, glava XLIV, str. 171](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=187) · [Ko je čiji sin, glava XL, str. 159](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=175)
+
+[^bv25]: **Đorđe, sin kralja Bodina**
+
+    Na pečatu je naznačeno da je Đorđe sin kralja Bodina. Kraljevska titula u tom natpisu pripada ocu. O Đorđevoj sopstvenoj vladavini čitamo u Letopisu i literaturi o Vojislavljevićima. Sačuvani natpis, za razliku od pretpostavke o Vukanovom ocu, neposredno vezuje dva naraštaja.
+
+    [Predrag Komatina o latinskom natpisu, str. 62, napomena 5](https://doiserbia.nb.rs/img/doi/0584-9888/2011/0584-98881148061K.pdf#page=2) · [Crnogorska akademija nauka i umjetnosti, o pečatima](https://leks.canu.ac.me/web/arhcg.php?OID=7239) · [Letopis, str. 173](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=189) · [Vojislavljevići, Srpska enciklopedija](https://srpskaenciklopedija.rs/books/slovo-v/page/vojislavljevici)
+
+## Kako se zvao deda Stefana Nemanje?
 
 Kad ti neko priča o svom dedi, možeš za jedno veče da saznaš s kim se deda posvađao, zašto je otišao od kuće i kako se posle vratio, a da za sve to vreme nijednom ne čuješ kako se čovek zvao.
 
