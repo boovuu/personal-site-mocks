@@ -31,7 +31,13 @@ function update(){
  peer.setAttribute('href',peer.pathname+'#'+current.id)
 }
 let frame=0
-function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;update()})}
+// The earlier chapters also set the shared language link in their animation frames.
+// Schedule after them even when several events arrive in the same frame.
+function schedule(){
+ if(frame)cancelAnimationFrame(frame)
+ frame=requestAnimationFrame(()=>{frame=0;update()})
+}
+peer.addEventListener('click',update)
 function follow(){
  const anchor=document.getElementById(location.hash.slice(1))
  if(anchor&&a.contains(anchor)&&anchor.tagName==='DETAILS'){
