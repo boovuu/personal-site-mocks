@@ -1,0 +1,243 @@
+---
+title: "Who came before Nemanja? · Thunder & Pepper"
+description: "If I told you the history of Serbia the way I remember it from school, you’d think Stefan Nemanja himself was there on the banks of the Danube to welcome the Slavs. Somewhere between their arrival and Nemanja, I lost a good five hundred years."
+canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
+source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
+---
+
+# Who came before Nemanja?
+
+If I told you the history of Serbia the way I remember it from school, you’d think Stefan Nemanja himself was there on the banks of the Danube to welcome the Slavs. Somewhere between their arrival and Nemanja, I lost a good five hundred years.
+
+Bogdan Vučković · Thunder & Pepper · Series four
+
+[English](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
+## Working back from Stefan Nemanja
+
+1. [I, the Grand Župan](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#mir)
+2. [Vukan’s two nephews](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#vukan)
+3. [Who offered to be the godfather?](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#kumstvo)
+4. [How Časlav came home](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#caslav)
+5. [Strojimir’s name and a question mark](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#strojimir)
+6. [What was the host’s name?](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#ljudevit)
+
+## 1. I, the Grand Župan
+
+Dubrovnik · 27 September 1186
+
+There are two signatures on the treaty. Where’s Nemanja’s name?
+
+Open the peace treaty between Stefan Nemanja and the people of Dubrovnik and your eye goes straight to the bottom. Even if you don’t know a word of Latin, you might be able to make out a few words there.
+
+In the stories about Maruša, I left one question unanswered. When she asked for pepper in Dubrovnik, did she say *biber* or *papar*? The man who listed her belongings wrote the word in Latin. This time, in the very same city, I found a scribe whose name I know. I even know exactly where he stopped writing in Latin.
+
+His name was Marin. He was a deacon and a notary in Dubrovnik.
+
+On 27 September 1186, Neudal, a local ruler known as a *župan*, and Družina, son of Vidoš, came before the people of Dubrovnik. They spoke for the Grand Župan, Stefan Nemanja, and his brothers Miroslav and Stracimir. One thing the two sides had to settle was how to start trading with each other again.
+
+If you came from Hum, you could now buy goods anywhere you liked in Dubrovnik. Back in Hum, a man from Dubrovnik could graze his livestock, cut wood and collect the goods he’d left for safekeeping. He no longer had to pay the tithe recently imposed on him.
+
+Marin even recorded what the people of Dubrovnik swore on when they pledged to keep the peace. The holy relics, the Gospels and the Holy Cross. The Latin text ends here, with the word *Amen*.
+
+Now look at those four lines near the bottom.
+
+[Drawing of the signatures · Bratislav, Wikimedia Commons · public domain](https://commons.wikimedia.org/wiki/File:Potpisi_Stefana_i_Miroslava.gif)
+
+[State Archives in Dubrovnik, no. 28. Photograph published by Ivana Komatina, Mešovita građa 45, p. 27.](https://www.iib.ac.rs/assets/files/MesovitaGradjaVol.45-2024.pdf#page=27)
+
+Here’s what those large Cyrillic letters say, translated by way of modern Serbian. “I, the Grand Župan, have sworn and signed.” And underneath, “I, Prince Miroslav, have sworn and signed.”
+
+Miroslav gave both his name and his title. To find Nemanja’s name, you have to go back up to the Latin.
+
+Both men say “I have signed.” When the historian Nebojša Porčić compared the two signatures, he recognised the same hand in both.
+
+### Notes and sources
+
+Those words can’t tell us who held the pen. On the original, the main text is in brown ink and the signatures in black. An old copy also survives. Both documents are damaged. The envoys and Stracimir are mentioned in the text, but there are only two oaths in Serbian at the foot of the page. The wording of the lines below the Latin follows Ivana Komatina’s translation into modern Serbian.
+
+- [Ivana Komatina, Mešovita građa 45 (2024), pp. 25–28. Translation and images of both documents, State Archives in Dubrovnik, nos. 28 and 28a](https://www.iib.ac.rs/assets/files/MesovitaGradjaVol.45-2024.pdf#page=25)
+- [Nebojša Porčić, Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama, no. 1, pp. 129–131. Ink, handwriting and the use of one copy to fill gaps in the other](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=130)
+- [If she’s alive (in Serbian). Maruša, her mother and Ruža’s son](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/#jakusa)
+- [A little pepper wrapped in a cloth (in Serbian). What the scribe translated](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/#biber)
+
+## 2. Vukan’s two nephews
+
+Lipljan · around 1094
+
+Why did the emperor leave men behind to wait when he himself was already on his way home?
+
+In Dubrovnik both sides swore to keep the peace. What if someone changes his mind as soon as he gets home?
+
+Some ninety years before Nemanja made peace with Dubrovnik, a Serbian ruler named Vukan, a *župan*, promised the Byzantine emperor Alexios I that he would send some of his own relatives as hostages to guarantee the peace.
+
+The emperor set off for Constantinople. He left men behind to rebuild the ruined towns and wait for the hostages.
+
+Vukan put it off, day after day. Within a year he was fighting on the emperor’s lands again.
+
+Then the emperor sent his nephew John.
+
+As Alexios’s daughter Anna Komnene tells it, Vukan offers John peace too, and promises him hostages. Then a monk comes running to warn John that Vukan and his army are already somewhere close by. John loses his temper, calls him a liar and sends him away.
+
+That night Vukan’s men caught many of John’s soldiers in their tents. The men who rallied round John’s tent barely managed to fight them off.
+
+When Alexios returned to Lipljan, Vukan came before him with his relatives and some of the župans. He handed over twenty hostages. Anna names two of them. Both were Vukan’s nephews, Uroš and Stefan Vukan.
+
+We know John made it back to Constantinople. When I went looking to see if Vukan’s nephews ever made it home too, Anna had already moved on to the emperor’s other troubles.
+
+### Notes and sources
+
+Anna was writing in the twelfth century about her father’s campaigns late in the eleventh. She describes the first promise and the night attack in section four of Book IX. It’s only in section ten that she records the handover of the hostages. The total includes Uroš and Stefan Vukan. The passage says nothing about what became of them.
+
+- [Anna Komnene, Alexiad, Vizantijski izvori za istoriju naroda Jugoslavije III, pp. 385–389. The hostages’ names are at the top of p. 389](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=203)
+- [Alexiad, Book IX, sections IV and X. English translation by Elizabeth Dawes, pp. 220–222 and 233](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+## 3. Who offered to be the godfather?
+
+Dubrovnik and Ston · 11th century
+
+Vojislav invited him home. Why did they agree to meet halfway?
+
+We could pick out two of Vukan’s relatives among the hostages. Half a century earlier, one of the emperor’s men in Dubrovnik had tried to become godfather to his opponent’s child.
+
+His name was Katakalon. He was the Byzantine strategos, the military commander in Dubrovnik. According to Kekaumenos, Katakalon wanted to capture Vojislav of Duklja. He started by sending him gifts. Vojislav accepted them and pretended that all this attention was making him ever more loyal to the emperor.
+
+When Vojislav had a son, Katakalon offered to stand godfather to the boy at his baptism. Vojislav was so pleased he invited Katakalon home on the spot.
+
+That was one invitation the commander wouldn’t accept.
+
+They settled on meeting halfway, by the sea. Katakalon had warships standing by. At his signal, his men were to seize Vojislav and bundle him aboard one of them.
+
+Vojislav had hidden men of his own somewhere nearby. They too were waiting for a signal.
+
+The two men greeted each other with a kiss and sat down.
+
+They’d barely sat down when Vojislav’s men surrounded Katakalon. They bound him hand and foot and took him to Ston. They took his entourage along too, and seized the very ships meant to carry Vojislav away.
+
+Only at the end, when Kekaumenos lists everyone taken to Ston, do we learn that a son had come to the meeting too.
+
+Katakalon’s.
+
+### Notes and sources
+
+The Byzantine writer Kekaumenos set this story down in the eleventh century as a warning to his readers. He describes Katakalon’s offer to stand godfather at the baptism and the arrangements for the meeting. That’s the last we hear of Vojislav’s son. We never learn who baptised him or when. Ston was where the captives were taken. Where on the coast the meeting took place remains unknown.
+
+- [Kekaumenos, Saveti i priče, Vizantijski izvori III, pp. 211–213. The offer is on p. 212 and the outcome on the facing page](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116)
+- [Opening of the passage about the strategos of Dubrovnik, called Katakalon of Klazomenai in this translation, p. 211](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=115)
+
+## 4. How Časlav came home
+
+Preslav and Constantinople · first half of the 10th century
+
+The first time he comes with an army, the second with four other men. Where was Časlav born?
+
+Down by the sea, Vojislav and Katakalon both knew enough to bring men along and hide them somewhere close by. I wonder if anything of the sort occurred to the župans who set out to fetch their new prince a hundred years or so earlier.
+
+Tsar Simeon sent an army from Bulgaria against the Serbian prince Zaharija. He sent Časlav along with it. Zaharija fled to Croatia. The Bulgarians then invited the župans to come and fetch Časlav and accept him as their prince. They even gave the župans their word under oath.
+
+At the first village the Bulgarians tied the župans up.
+
+Then they carried young and old alike off to Bulgaria, writes the Byzantine emperor Constantine VII Porphyrogenitus. Some escaped to Croatia.
+
+Seven years later, the emperor tells us, Časlav sets out from Bulgaria again. This time he escapes from Preslav with four companions. In Serbia he finds just fifty men, with no women or children. They live by hunting.
+
+That’s how the devastation was described in Constantinople. I wouldn’t use that account to work out how many people were actually left in the country.
+
+Časlav asked the Byzantine emperor for help. As word spread of the support he was getting, people scattered across Croatia, Bulgaria and other lands began to gather around him. For one group, Constantine even tells us which way they went. They fled from Bulgaria to Constantinople. There Emperor Romanos I gave them clothes and gifts and sent them on to Časlav.
+
+Once I’d written that Časlav came home, it occurred to me to check where he was born.
+
+A few pages earlier, the very same author says Časlav was born in Bulgaria.
+
+### Notes and sources
+
+In chapter 32, Constantine VII makes a point of telling us what his predecessor Romanos did for Časlav. Both figures, the seven years and the fifty men, come from that account. Mirosław Leszka even considers the possibility that Časlav left with the consent of the Bulgarian tsar Peter. Proposed dates for his departure range from 928 to 933/934.
+
+- [Constantine VII, De administrando imperio (Spis o narodima), chapter 32. Vizantijski izvori II, pp. 56–57, from the invitation to the župans to the return of the displaced](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=34)
+- [De administrando imperio, 32, pp. 157–161. Časlav’s birth, his two arrivals and the emperor’s help](https://cristoraul.org/BYZANTIUM/Porphyrogenitus_De-Administrando-Imperio.pdf#page=164)
+- [Mirosław J. Leszka, Studia Ceranea 6 (2016), pp. 131 and 134–135. Dating and an alternative reading of the escape](https://czasopisma.uni.lodz.pl/sceranea/article/download/3026/2632/10257#page=3)
+
+## 5. Strojimir’s name and a question mark
+
+Bulgaria · second half of the 9th century
+
+How did Časlav’s family end up in Bulgaria, and who owned the gold seal?
+
+Časlav came from Bulgaria to the land his grandfather had been driven out of. The man who drove him out was his own brother.
+
+When the Serbian prince Vlastimir died, his three sons Mutimir, Strojimir and Gojnik divided the land among them. Later they fell out. Mutimir got the better of his brothers, took them both prisoner and handed them over to the Bulgarians.
+
+There Boris, the Bulgarian ruler, found a wife for Strojimir’s son Klonimir. She was a Bulgarian woman whose name we don’t know. She and Klonimir had a son, Časlav.
+
+As for the gold seal thought to have belonged to Časlav’s grandfather, I can give you the street and even the number. Maximiliansplatz 20, Munich.
+
+That’s the address of an auction house. The seal came up for sale there in 2006. The auction house didn’t say where or when it was found.
+
+There’s a little loop at the top. On the base, the part you pressed into the wax, a short prayer in Greek is engraved around a cross. It translates as “God, help Strojimir.”
+
+In the Belgrade museum’s description of the seal, there’s one more word before Strojimir’s name. It reads “(archon?)”.
+
+*Archon* is the title the Byzantine writer uses for the ruler in this family. There’s no title on the gold. What made anyone think this Strojimir was Časlav’s grandfather?
+
+Judging by the lettering and the cross, Tibor Živković dated the seal to the second half of the ninth century. It could, he writes, have belonged to a wealthy namesake. Still, Živković favours Mutimir’s brother. One reason is precisely that there’s no title on the gold.
+
+When his brother handed him over to the Bulgarians, Strojimir lost his power. He was still a prince’s son, and Boris himself saw to the marriage of Strojimir’s son.
+
+I’d give anything now to read just one letter that man sealed.
+
+### Notes and sources
+
+It’s still only a hypothesis that the seal belonged to Časlav’s grandfather. As for Strojimir’s brother, we may even know what sort of letters he received. Around 873, Pope John VIII wrote to a prince he calls Montemer, asking him to turn to the bishop appointed in Pannonia. Some historians identify the recipient as Mutimir. The pope doesn’t name the bishop in the surviving passage. Look for Methodius in the editor’s note 6. The two excerpts preserved in copies tell us nothing about Strojimir’s seal.
+
+- [De administrando imperio (Spis o narodima), chapter 32, pp. 52–53. The conflict among the brothers, Klonimir’s marriage, and Časlav’s birth](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=32)
+- [Srpski istorijski muzej, Seal Collection. The title appears in parentheses with a question mark](https://imus.org.rs/zbirke-i-fondovi/zbirka-pecata)
+- [Tibor Živković, Istorijski časopis 55 (2007), p. 23, note 1. The auction and the unknown findspot](https://www.iib.ac.rs/assets/files/IC55%282007%29-T.Zivkovic-TheGoldenSealOfStroimir.pdf#page=1)
+- [The same article, pp. 27–29. The possibility of a namesake, the case for the attribution and a translation of the prayer](https://www.iib.ac.rs/assets/files/IC55%282007%29-T.Zivkovic-TheGoldenSealOfStroimir.pdf#page=5)
+- [John VIII, MGH Epistolae VII, no. 18, p. 282, lines 24–30 and notes 4 and 6. Two excerpts from the letter to Montemer](https://www.dmgh.de/mgh_epp_7/img/150/mgh_epp_7_00305.jpg)
+- [Lujo Margetić, pp. 28–31. Why he considered another possible recipient of the letter](https://hrcak.srce.hr/en/file/83720#page=2)
+
+## 6. What was the host’s name?
+
+Sisak · 822 and 823
+
+Ljudevit sought refuge twice. How is it that we even know whose uncle his second host was?
+
+With Strojimir I had a name, but I wasn’t sure whose it was. When I reached the year 822 in the *Royal Frankish Annals*, I came across a man whose story I can tell you. I know what he did, who he took in and how he died. All I’m missing is his name.
+
+That year an army set out from Italy for Pannonia to end the war with Prince Ljudevit. As the army drew near, Ljudevit left Sisak and fled to the Serbs.
+
+Where I’ve written “to the Serbs”, the Latin reads *ad Sorabos*. The writer pauses to explain that they’re said to hold a large part of Dalmatia. Then he goes on to tell us what happened to Ljudevit.
+
+One of their leaders took him in. Ljudevit killed him by treachery and took control of his town.
+
+[Royal Frankish Annals, 822. Friedrich Kurze’s edition, p. 158, dMGH.](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00177.jpg)
+
+What was the town called? The writer didn’t put that down either. That’s why the only place I’ve marked on the map for this story is Sisak, the town Ljudevit fled from.
+
+And then, three pages further on, news of Ljudevit’s death.
+
+The entry for 823 says he left the Serbs and went to stay with Ljudemisl. This time the writer even found room to mention that Ljudemisl was Prince Borna’s maternal uncle.
+
+Ljudevit spent some time with Ljudemisl. Then he was killed by treachery.
+
+[Royal Frankish Annals, 823. Friedrich Kurze’s edition, p. 161, dMGH.](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00180.jpg)
+
+I had to see how the Latin put “by treachery” each time. When the guest killed his host, it says *per dolum*. When the guest was killed, it says *dolo ipsius*, by his treachery. Ljudemisl’s.
+
+If someone had asked me at school who came before Nemanja, I’m not sure I could have come up with a single name.
+
+Now I wish I knew one more. What was the name of the man who took Ljudevit in when he fled Sisak?
+
+### Notes and sources
+
+The years are the dates of the entries in the annals. In the second, the emperor learns that Ljudevit was killed through Ljudemisl’s treachery. We aren’t told who carried out the killing. The word *dicitur* (“it is said”) refers to the extent of the territory the community held. We can’t draw the Dalmatia of that sentence on a map using today’s borders. I’ve translated *Sorabos* here according to the usual reading, which the editor also follows. What the name meant in the ninth century is a matter of debate. For *civitas* I’ve used “town”. We know nothing of its size or what it looked like.
+
+- [Royal Frankish Annals, edited by Friedrich Kurze, 822, p. 158. The paragraph beginning Exercitus de Italia and notes 4 and 5](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00177.jpg)
+- [The same annals, 823, p. 161. Look for the words de interitu Liudewiti in the middle of the page](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00180.jpg)
+- [Searchable Latin text. Look for Siscia, then Liudemuhslum](https://la.wikisource.org/wiki/Annales_regni_Francorum)
+- [Hrvatska enciklopedija, Ljudevit Posavski. The prince, the war and Ljudemisl](https://enciklopedija.hr/clanak/ljudevit-posavski)
+- [L’etnogenesi dei Serbi e la Dalmazia del IX e X secolo. A different interpretation of the name Sorabos](https://storicamente.org/popovich_migrazioni_etnogenesi)
+
+## Earlier series
+
+[How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Who inherits the slava?](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · A family’s patron-saint feast

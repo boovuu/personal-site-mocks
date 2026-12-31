@@ -15,6 +15,8 @@ Bogdan Vučković · Grom i biber · Drugi serijal
 
 [Treći serijal · Kako je Maruša tražila biber?](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
 
+[Četvrti serijal · Ko je bio pre Nemanje?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
 ## Šest priča o položajniku
 
 1. [Trećeg dana](https://bogdanvuckovic.com/grom-i-biber/polozajnik/#treci-dan)

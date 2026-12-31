@@ -13,6 +13,8 @@ Bogdan Vučković · Grom i biber · Treći serijal
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
 
+[Četvrti serijal · Ko je bio pre Nemanje?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
 ## Od prve mušterije do Jakušine kuće
 
 1. [Od tebe sefte](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/#sefte)

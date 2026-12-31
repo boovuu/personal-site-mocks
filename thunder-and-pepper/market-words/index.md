@@ -13,6 +13,8 @@ Bogdan Vučković · Thunder & Pepper · Series three
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Srpski](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
 
+[Series four · Who came before Nemanja?](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/)
+
 ## From the first customer to Jakuša’s house
 
 1. [You bring me the first sale](https://bogdanvuckovic.com/thunder-and-pepper/market-words/#sefte)

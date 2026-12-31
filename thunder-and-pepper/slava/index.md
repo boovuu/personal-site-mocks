@@ -15,6 +15,8 @@ Bogdan Vučković · Thunder & Pepper
 
 [Series three · How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/)
 
+[Series four · Who came before Nemanja?](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/)
+
 [Series two · Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/)
 
 When a son inherits both the house and the slava from his father, it’s hard to tell what goes with what. What happens when someone who already has a slava moves in?

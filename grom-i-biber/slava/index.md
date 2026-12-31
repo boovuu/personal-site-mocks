@@ -15,6 +15,8 @@ Bogdan Vučković · Grom i biber
 
 [Treći serijal · Kako je Maruša tražila biber?](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/)
 
+[Četvrti serijal · Ko je bio pre Nemanje?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
+
 [Drugi serijal · Ko prvi ulazi za Božić?](https://bogdanvuckovic.com/grom-i-biber/polozajnik/)
 
 Kad sin nasledi od oca i kuću i slavu, teško je razabrati šta je s čim došlo. Zato su me najviše zanimale kuće u koje se uselio neko ko već ima svoju slavu.

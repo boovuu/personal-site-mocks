@@ -15,6 +15,8 @@ Bogdan Vučković · Thunder & Pepper · Series two
 
 [Series three · How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/)
 
+[Series four · Who came before Nemanja?](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/)
+
 ## Six stories about the first Christmas visitor
 
 1. [On the third day](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/#treci-dan)
