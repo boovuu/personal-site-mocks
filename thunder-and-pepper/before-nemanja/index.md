@@ -1,11 +1,11 @@
 ---
-title: "What was the name of Nemanja’s grandfather? · Thunder & Pepper"
-description: "In a single sentence, Anna Komnene mentions two men, either of whom could have been Nemanja’s grandfather. One brought the hostages. The other was one of them."
+title: "What was the name of Stefan Nemanja’s grandfather? · Thunder & Pepper"
+description: "In a single sentence, Anna Komnene mentions two men, either of whom could have been Stefan Nemanja’s grandfather. One brought the hostages. The other was one of them."
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# What was the name of Nemanja’s grandfather?
+# What was the name of Stefan Nemanja’s grandfather?
 
 Bogdan Vučković · Thunder & Pepper · Series four
 
@@ -49,7 +49,7 @@ Uroš probably did. Historians generally identify him as the future ruler of Ra�
 
 But what became of Vukan’s son? Did he even have one?
 
-Remember why Nemanja was born near what is now Podgorica? Stefan the First-Crowned tells us what he’d heard about his grandfather. A quarrel with his brothers had forced him to take refuge in Duklja. That was where his son Nemanja was born. Stefan doesn’t name the brothers.[^nd5]
+Remember why Nemanja was born near what is now Podgorica? Stefan the First-Crowned tells us what he’d heard about his grandfather. A quarrel with his brothers had forced him to take refuge in Duklja. That was where his son Nemanja was born. Stefan the First-Crowned doesn’t name the brothers.[^nd5]
 
 The historian Ljubomir Kovačević suggested that Nemanja’s father Zavida was Vukan’s son.
 
@@ -67,7 +67,7 @@ Sava says his father lived to be 86. Take 86 away from 1199, the year Nemanja di
 
 As soon as I read about an uncle handing over his two nephews, I pictured two boys. I went back to check. Anna never says how old they were.[^nd8]
 
-I went back to Živković. For the two men from Lipljan to have driven Zavida out, I had to read *cousins* where Stefan wrote *brothers*. More precisely, the sons of Zavida’s paternal uncle. I’d accepted that without a second thought.
+I went back to Živković. For the two men from Lipljan to have driven Zavida out, I had to read *cousins* where Stefan the First-Crowned wrote *brothers*. More precisely, the sons of Zavida’s paternal uncle. I’d accepted that without a second thought.
 
 What if I read [that treaty with the people of Dubrovnik](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#deda) from the previous story the same way?
 
@@ -91,21 +91,21 @@ If all that had survived alongside Miroslav’s name were the words “and my gr
 
 Only then did I remember that Stefan the First-Crowned had also issued a charter to Hilandar. I laid it beside his father’s.[^nd12]
 
-**Father · Nemanja**
+**Father · Stefan Nemanja**
 
 > “our great-grandfathers and our grandfathers […] he appointed *me* grand župan”
 
-**Son · Stefan**
+**Son · Stefan the First-Crowned**
 
 > “our great-grandfathers and our grandfathers […] he appointed *my lord and father* grand župan”
 
 Excerpts from translations of the two Hilandar charters. Square brackets mark an omission.
 
-Where Nemanja says “me,” Stefan had to say “my lord and father.” He could leave the grandfathers and great-grandfathers just as they were.
+Where Stefan Nemanja says “me,” his son had to say “my lord and father.” He could leave the grandfathers and great-grandfathers just as they were.
 
 If I’d asked father and son for the name of their paternal grandfather, I’d have got two different answers. But when they explain how their family came by the right to rule Serbia, they can both say the same thing.
 
-I still don’t know the name of Nemanja’s grandfather. What stuck with me from school was that Nemanja came first. I wish someone had read us Nemanja’s own words about what he did with Serbia.
+I still don’t know the name of Stefan Nemanja’s grandfather. What stuck with me from school was that Nemanja came first. I wish someone had read us Nemanja’s own words about what he did with Serbia.
 
 “And I restored my ancestral lands.”
 
@@ -195,9 +195,9 @@ Both family trees start from the generally accepted conclusion that Zavida was N
 
 [^nd12]: **What the son changed in his father’s charter**
 
-    We’ve picked out two short phrases from each text and left out the passage between them. Stefan took over his father’s opening and adapted it to speak about his father. The two charters are useful here as an example of how a text passed from one generation of a family to the next. We couldn’t count them as two independent accounts of rulers from earlier generations. Nor does the term *dedovina*, “ancestral lands,” necessarily mean that every holding a ruler lists once belonged to his own grandfather.
+    We’ve picked out two short phrases from each text and left out the passage between them. Stefan the First-Crowned adapted the opening of his father’s charter to tell his father’s story. The two charters are useful here as an example of how a text passed from one generation of a family to the next. We couldn’t count them as two independent accounts of rulers from earlier generations. Nor does the term *dedovina*, “ancestral lands,” necessarily mean that every holding a ruler lists once belonged to his own grandfather.
 
-    [Nemanja’s charter and the commentary on the reference to ancestors](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [Stefan’s charter and the first comment on the change of grammatical person](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_02.html) · [Szefliński, pp. 108–109, on hereditary right](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
+    [Stefan Nemanja’s charter and the commentary on the reference to ancestors](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [The charter of Stefan the First-Crowned and the first comment on the change of grammatical person](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_02.html) · [Szefliński, pp. 108–109, on hereditary right](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
 
 ## What was the name of Saint Sava’s grandfather?
 

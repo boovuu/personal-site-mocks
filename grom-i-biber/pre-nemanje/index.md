@@ -1,17 +1,17 @@
 ---
-title: "Kako se zvao Nemanjin deda? · Grom i biber"
-description: "U jednoj rečenici Ane Komnine pojavljuju se dvojica mogućih Nemanjinih deda. Jedan je doveo taoce. Drugi je bio među njima."
+title: "Kako se zvao deda Stefana Nemanje? · Grom i biber"
+description: "U jednoj rečenici Ane Komnine pojavljuju se dvojica mogućih dedova Stefana Nemanje. Jedan je doveo taoce. Drugi je bio među njima."
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Kako se zvao Nemanjin deda?
+# Kako se zvao deda Stefana Nemanje?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
 
 Kad ti neko priča o svom dedi, možeš za jedno veče da saznaš s kim se deda posvađao, zašto je otišao od kuće i kako se posle vratio, a da za sve to vreme nijednom ne čuješ kako se čovek zvao.
 
-Da bih saznao kako se zvao deda Svetog Save, morao sam da pitam Savinog strica. Ovog puta mogu da pitam samog Nemanju.
+Da bih saznao kako se zvao deda Svetog Save, morao sam da pitam Savinog strica. Ovog puta mogu da pitam samog Stefana Nemanju.
 
 Kad je izdao povelju Hilandaru, Nemanja je već bio monah Simeon. Tek što je objasnio kako je Bog Grcima dao careve, a Ugrima kraljeve, stiže i do svoje porodice. Kaže da je Bog darovao
 
@@ -49,7 +49,7 @@ Uroš se, po svoj prilici, vratio. Istoričari u njemu uglavnom prepoznaju budu�
 
 A šta je bilo s Vukanovim sinom? Je li ga uopšte imao?
 
-Sećaš se zašto se Nemanja rodio kod današnje Podgorice? Stefan Prvovenčani kaže da je slušao kako je njegov deda zbog svađe s braćom morao da se skloni u Duklju. Tamo mu se rodio Nemanja. Stefan ne kaže kako su se zvala ta braća.[^nd5]
+Sećaš se zašto se Nemanja rodio kod današnje Podgorice? Stefan Prvovenčani kaže da je slušao kako je njegov deda zbog svađe s braćom morao da se skloni u Duklju. Tamo mu se rodio Nemanja. Prvovenčani ne kaže kako su se zvala ta braća.[^nd5]
 
 Istoričar Ljubomir Kovačević pretpostavio je da je Nemanjin otac Zavida bio Vukanov sin.
 
@@ -67,7 +67,7 @@ Sava kaže da mu je otac poživeo 86 godina. Ako od 1199, kad je Nemanja umro, o
 
 Ja sam, čim sam pročitao da je stric predao dvojicu sinovaca, zamislio dva dečaka. Vratio sam se da proverim. Ana nigde ne kaže koliko su imali godina.[^nd8]
 
-Vratim se onda Živkoviću. Da bi ona dvojica iz Lipljana mogla da oteraju Zavidu, tamo gde Stefan kaže *braća* trebalo je da pročitam *braća od strica*. To sam prihvatio bez mnogo razmišljanja.
+Vratim se onda Živkoviću. Da bi ona dvojica iz Lipljana mogla da oteraju Zavidu, tamo gde Stefan Prvovenčani kaže *braća* trebalo je da pročitam *braća od strica*. To sam prihvatio bez mnogo razmišljanja.
 
 Šta ako tako pročitam i [onaj ugovor s Dubrovčanima](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#deda) iz prethodne priče?
 
@@ -91,21 +91,21 @@ Da je uz Miroslavljevo ime ostalo samo ono „a mome dedi“, još bih gledao gd
 
 Tek tad sam se setio da je i Stefan Prvovenčani izdao povelju Hilandaru. Stavio sam je pored očeve.[^nd12]
 
-**Otac · Nemanja**
+**Otac · Stefan Nemanja**
 
 > „našim pradedovima i našim dedovima […] postavi *me* velikoga župana“
 
-**Sin · Stefan**
+**Sin · Stefan Prvovenčani**
 
 > „našim pradedovima i našim dedovima […] postavi *gospodina mi oca* za velikog župana“
 
 Odlomci iz prevoda dveju hilandarskih povelja. U uglastim zagradama je označeno izostavljeno mesto.
 
-Stefan je na mestu gde otac kaže „me“ morao da napiše „gospodina mi oca“. Kod dedova i pradedova ništa nije morao da menja.
+Tamo gde Stefan Nemanja kaže „me“, njegov sin je morao da napiše „gospodina mi oca“. Kod dedova i pradedova ništa nije morao da menja.
 
 Da sam oca i sina pitao kako im se zvao deda po ocu, dobio bih dva različita odgovora. A kad objašnjavaju otkud njihovoj porodici pravo da vlada Srbijom, obojica mogu da kažu isto.
 
-Kako se zvao Nemanjin deda, još ne znam. Iz škole sam zapamtio Nemanju kao prvog. Voleo bih da nam je tad neko pročitao šta je on sam rekao da je uradio sa Srbijom.
+Kako se zvao deda Stefana Nemanje, još ne znam. Iz škole sam zapamtio Nemanju kao prvog. Voleo bih da nam je tad neko pročitao šta je on sam rekao da je uradio sa Srbijom.
 
 „I obnovih svoju dedovinu.“
 
@@ -195,9 +195,9 @@ Oba prikaza polaze od uobičajenog zaključka da je Zavida Nemanjin otac. I ta v
 
 [^nd12]: **Šta je sin promenio u očevoj povelji**
 
-    U oba teksta izdvojene su dve kratke fraze, sa izostavljenim delom između njih. Stefan je preuzeo očev uvod i prilagodio ga govoru o ocu. Zato dve povelje ovde vrede kao primer prenošenja teksta u porodici. Ne bismo ih mogli brojati kao dva nezavisna svedočanstva o vladarima iz ranijih pokolenja. Ni dedovina ne mora značiti da je svaki posed koji vladar nabraja ranije pripadao njegovom rođenom dedi.
+    U oba teksta izdvojene su dve kratke fraze, sa izostavljenim delom između njih. Stefan Prvovenčani je preuzeo očev uvod i prilagodio ga govoru o ocu. Zato dve povelje ovde vrede kao primer prenošenja teksta u porodici. Ne bismo ih mogli brojati kao dva nezavisna svedočanstva o vladarima iz ranijih pokolenja. Ni dedovina ne mora značiti da je svaki posed koji vladar nabraja ranije pripadao njegovom rođenom dedi.
 
-    [Nemanjina povelja i komentar uz pomen predaka](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [Stefanova povelja i prvi komentar o promeni lica](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_02.html) · [Szefliński, str. 108–109, o naslednom pravu](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
+    [Povelja Stefana Nemanje i komentar uz pomen predaka](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_02.html) · [Povelja Stefana Prvovenčanog i prvi komentar o promeni lica](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_02.html) · [Szefliński, str. 108–109, o naslednom pravu](https://bazhum.muzhp.pl/media/texts/roczniki-historyczne/2014-tom-80/roczniki_historyczne-r2014-t80-s95-110.pdf#page=15)
 
 ## Kako se zvao deda Svetog Save?
 
