@@ -1,0 +1,132 @@
+#jovan-vladimir{border-top:0;padding:clamp(33px,5.1vw,71px) 0 45px;width:min(calc(100% - 46px),665px)}
+#jovan-vladimir h1{font:400 clamp(46px,7vw,79px)/1.035 var(--serif);letter-spacing:-.045em;text-wrap:balance;margin:18px 0 .32em}
+#jovan-vladimir h1 i{white-space:normal}
+#jovan-vladimir .by{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 19px;font:500 14px/1.45 var(--sans);color:var(--mute);margin:0 0 33px}
+#jovan-vladimir .by a,#jovan-vladimir .plate a,#jovan-vladimir .back{color:var(--rust);text-decoration:underline;text-underline-offset:3px}
+#jovan-vladimir .narrative{font:400 clamp(21px,2.65vw,25px)/1.51 var(--serif);letter-spacing:-.007em}
+#jovan-vladimir .narrative p:first-child::first-letter{float:none;color:inherit;font-size:inherit;line-height:inherit;padding:0}
+#jovan-vladimir .quote{font-style:italic;color:var(--rust);font-size:1.24em;line-height:1.3}
+#jovan-vladimir sup{font:500 .55em/0 var(--sans);vertical-align:super}
+#jovan-vladimir sup a{display:inline-block;padding:12px 7px 12px 5px;scroll-margin-top:34vh;color:var(--rust)}
+#jovan-vladimir sup a:hover,#jovan-vladimir sup a:target{background:#efd7a2}
+#jovan-vladimir aside{scroll-margin-top:89px;margin:55px auto 42px}
+#jovan-vladimir aside h2{font-size:clamp(36px,5.3vw,49px);margin:10px 0 24px}
+#jovan-vladimir details{border-top:1px solid var(--line);margin:0;scroll-margin-top:84px}
+#jovan-vladimir details:last-child{border-bottom:1px solid var(--line)}
+#jovan-vladimir summary{display:grid;grid-template-columns:36px 1fr 22px;align-items:baseline;list-style:none;font:400 clamp(20px,2.65vw,24px)/1.28 var(--serif);padding:17px 0;color:var(--ink)}
+#jovan-vladimir summary::-webkit-details-marker{display:none}
+#jovan-vladimir summary span,#jovan-vladimir summary:after{font:500 14px var(--sans);color:var(--rust)}
+#jovan-vladimir summary:after{content:'+';font-size:22px;text-align:right}
+#jovan-vladimir details[open] summary:after{content:'−'}
+#jovan-vladimir details[open] summary,#jovan-vladimir details a{color:var(--rust)}
+#jovan-vladimir details p{color:var(--ink);margin-left:36px}
+#jovan-vladimir details ul{margin-left:36px;padding:0;list-style:none}
+#jovan-vladimir .back{display:inline-block;margin:8px 0 22px 36px;font-size:14px;color:var(--mute)}
+#jovan-vladimir .bottom{border:0;padding:0;gap:9px}
+#stefan-vojislav{border-top:1px solid var(--line);padding-top:64px}
+#stefan-vojislav #sv-title{font:400 clamp(42px,6vw,72px)/1.065 var(--serif);margin:18px 0;letter-spacing:-.035em;text-wrap:balance}
+#stefan-vojislav #sv-title i{display:block;color:var(--rust);white-space:normal}
+#jovan-vladimir h1 i{display:block;color:var(--rust)}
+#jovan-vladimir .by{gap:6px 16px}
+#jovan-vladimir .by a,#jovan-vladimir .by button,#jovan-vladimir figcaption a,#jovan-vladimir .actions a,#jv-dialog .controls>*{font:500 15px/1.35 var(--sans);color:var(--rust);padding:9px 0;text-decoration:underline;text-underline-offset:3px}
+#jovan-vladimir .subhead{font-size:clamp(22px,3.3vw,31px);line-height:1.24;color:var(--mute);font-style:italic;margin:0 0 20px;text-wrap:balance}
+#jovan-vladimir .narrative h2{font:400 clamp(35px,4.5vw,49px)/1.12 var(--serif);text-wrap:balance;letter-spacing:-.03em;margin:1.6em 0 .57em;scroll-margin-top:90px}
+#jovan-vladimir .quote{font-style:normal;line-height:1.24;border-left:2px solid #b99856;padding-left:.68em}
+#jovan-vladimir .narrative>p:last-child{font-style:italic;color:var(--rust);font-size:1.08em}
+#jovan-vladimir .narrative figure{clear:both;text-align:center;border-block:1px solid var(--line);scroll-margin-top:87px;margin:35px 0;padding:22px 0}
+#jovan-vladimir .narrative figcaption{color:var(--mute);width:min(95%,510px);margin:9px auto 0;text-wrap:pretty;font:400 15px/1.42 var(--sans)}
+#jovan-vladimir .jv-tree{background:#faf7f0}
+#jovan-vladimir .jv-tree h3{margin:7px auto 11px;width:94%;font:400 clamp(27px,4vw,35px)/1.12 var(--serif);text-wrap:balance;letter-spacing:-.025em}
+#jovan-vladimir .jv-tree img{max-width:450px;margin:auto}
+#jovan-vladimir .jv-tree .tree-open{display:inline-block;font:500 15px/1.2 var(--sans);border:1px solid var(--line);color:var(--rust);padding:12px 18px;margin:15px auto 0}
+#jovan-vladimir .views{display:flex}
+#jovan-vladimir .views button{flex:1;font:500 15px/1.35 var(--sans);padding:13px 5px;color:var(--rust)}
+#jovan-vladimir .views button[aria-pressed=true]{background:var(--ink);color:var(--sand)}
+#jv-dialog{background:#faf7f0;color:var(--ink);border:0;width:min(96vw,1240px);max-width:98vw;max-height:95dvh;padding:0;overscroll-behavior:contain}
+#jv-dialog::backdrop{background:#101a2bc7}
+body:has(#jv-dialog[open]){overflow:hidden}
+#jv-dialog .controls{display:flex;align-items:center;justify-content:space-between;padding:3px 14px;border-bottom:1px solid var(--line)}
+#jv-dialog .pan{max-height:calc(95dvh - 53px);overflow:auto;overscroll-behavior:contain}
+#jv-dialog img{display:block;max-width:100%;width:100%;height:auto;max-height:calc(95dvh - 53px);object-fit:contain;cursor:default}
+#jv-dialog .wide img{width:max(1070px,130%);max-width:none;max-height:none}
+#jovan-vladimir .jv-fixed{position:fixed;z-index:7;bottom:calc(13px + env(safe-area-inset-bottom));right:14px;border:1px solid var(--line);background:#fbf7ecf5;border-radius:4px;box-shadow:0 2px 7px #17294115;font:500 14px/1 var(--sans);padding:12px;color:var(--rust)}
+@media(max-width:580px){
+ #jovan-vladimir{width:calc(100% - 44px);padding-top:31px}
+ #jovan-vladimir h1{font-size:clamp(42px,11vw,60px)}
+ #jovan-vladimir .narrative figure{margin-inline:-12px}
+ #jovan-vladimir .by{margin-bottom:21px}
+ #jovan-vladimir .by span{width:100%}
+ #jovan-vladimir .by button,#jovan-vladimir .by a,#jv-dialog .controls>*{font-size:14px}
+ #jovan-vladimir aside p,#jovan-vladimir aside ul,#jovan-vladimir .back{margin-left:0}
+ #jovan-vladimir .jv-tree figcaption{font-size:14px}
+ #jovan-vladimir .jv-tree img{max-width:100%}
+ #jovan-vladimir .views button{font-size:14px}
+ #jovan-vladimir .bottom{flex-wrap:wrap}
+}
+@media print{.jv-fixed,#jv-dialog,.tree-open{display:none!important}#jovan-vladimir figure{break-inside:avoid}#jovan-vladimir h2{break-after:avoid}}
+#jovan-vladimir .jv-tree small,#jovan-vladimir .jv-age small{font:500 12px/1.3 var(--sans);color:var(--rust);letter-spacing:.12em;text-transform:uppercase}
+#jovan-vladimir .narrative .jv-tree img,#jovan-vladimir .narrative .jv-area img{margin:auto;display:block;width:100%;height:auto}
+#jovan-vladimir .narrative .jv-area img{max-width:535px}
+#jovan-vladimir .narrative .jv-area{padding-top:0}
+#jovan-vladimir .jv-caption{color:var(--mute);width:min(94%,455px);margin:9px auto 0;text-wrap:pretty;font:400 15px/1.46 var(--sans)}
+#jovan-vladimir .views{max-width:450px;border:1px solid var(--line);margin:auto}
+#jovan-vladimir .views button{cursor:pointer;border:0}
+#jovan-vladimir .narrative .jv-age{padding:26px 8%;text-align:left;background:#f3ecdf}
+#jovan-vladimir .jv-age h3{font:400 clamp(27px,4vw,34px)/1.1 var(--serif);letter-spacing:-.03em;margin:9px 0 20px;text-wrap:balance}
+#jovan-vladimir .jv-age figcaption{width:100%;margin:12px 0 0}
+#jv-dialog:not(:has(.wide)){width:min(96vw,1220px,calc((95dvh - 53px)*.935))}
+#jv-dialog .wide img{width:max(1150px,130%)}
+@media(max-width:580px){
+ #jovan-vladimir .narrative .jv-age{padding:17px 15px}
+ #jovan-vladimir .narrative .jv-tree img{max-width:100%}
+}
+@media(max-height:540px){#jv-dialog:not(:has(.wide)){width:94vw}}
+@media print{
+ #jovan-vladimir .views{display:none}
+ #jovan-vladimir [data-jv-map]{display:inline-block!important;width:48%;vertical-align:top}
+}
+/* Keep the full reading column clear. Use the masthead's left slot on small screens. */
+@media screen and (max-width:1060px){
+ @supports selector(body:has(a)){
+  body:has(#jovan-vladimir .jv-fixed:not([hidden])) .mast .name{visibility:hidden}
+  #jovan-vladimir .jv-fixed{top:0;bottom:auto;left:5%;right:auto;height:65px;line-height:65px;z-index:11;padding:0;background:transparent;box-shadow:none;border:none;text-decoration:underline;text-underline-offset:3px}
+ }
+ @supports not selector(body:has(a)){
+  #jovan-vladimir .jv-fixed{display:none}
+ }
+}
+@media screen and (max-width:730px){
+ #jovan-vladimir .jv-fixed{left:4%;height:55px;line-height:55px;font-size:13px}
+}
+@media screen and (max-width:365px){
+ #jovan-vladimir .jv-fixed{font-size:12px}
+}
+#jovan-vladimir h1{font-size:clamp(46px,6vw,74px);text-wrap:balance}
+#jovan-vladimir .narrative #jv-seal{border:0;padding:0}
+#jovan-vladimir .narrative #jv-seal img{max-width:500px;mix-blend-mode:multiply}
+#jv-age .jv-rule{display:flex;justify-content:space-between;gap:8px;font:500 14px/1.36 var(--sans);color:var(--rust);padding-bottom:12px;border-bottom:1px solid var(--line)}
+#jv-age .jv-rule span+span{text-align:right}
+#jv-age ol{display:flex;justify-content:space-between;align-items:center;margin:18px 0 14px;padding:0;list-style:none}
+#jv-age li{display:flex;align-items:center;font:400 18px var(--serif)}
+#jv-age li:not(:last-child){flex:1}
+#jv-age li:not(:last-child):after{content:'→';flex:1;min-width:1em;text-align:center;color:var(--rust)}
+#jv-dialog:not(:has(.wide)){width:min(96vw,calc((94dvh - 100px)*.722))}
+#jv-dialog:has(.pan[hidden]){width:min(96vw,498px)}
+#jv-dialog .pan,#jv-dialog img{max-height:calc(94dvh - 100px)}
+#jv-dialog .pan.wide img{max-height:none}
+#jv-dialog .cuts{display:flex;border-top:1px solid var(--line)}
+#jv-dialog .cuts button{font:500 14px/1.25 var(--sans);color:var(--rust);padding:14px 3px;flex:1;border:0;background:transparent;cursor:pointer}
+#jv-dialog .cuts button[aria-pressed=true]{background:var(--ink);color:var(--sand)}
+#jv-dialog .cuts button+button{border-left:1px solid var(--line)}
+#jv-dialog [hidden],#jovan-vladimir [hidden]{display:none!important}
+@media(max-width:720px){
+ #jv-age ol{flex-direction:column;gap:2px;align-items:start;margin:12px 0}
+ #jv-age li{display:flex;gap:13px;position:relative;font:400 19px/1.48 var(--serif)}
+ #jv-age li:before{content:'';width:7px;height:7px;background:var(--rust);border-radius:50%;margin-left:4px}
+ #jv-age li:not(:last-child):after{content:'';min-width:0;display:block;position:absolute;top:19px;left:7px;height:21px;border-left:1px solid #b49370}
+ #jv-dialog .cuts button{font-size:12px;padding:14px 1px}
+}
+@media(max-height:645px){#jv-dialog:not(:has(.wide)){width:96vw}}
+@media(max-width:580px){#jovan-vladimir h1{font-size:clamp(38px,10.7vw,57px)}}
+@media(max-width:365px){#jv-dialog .controls>*{font-size:12px}#jv-dialog .controls{padding-inline:8px}}
+@media print{#jovan-vladimir .narrative [data-jv-map][hidden]{display:inline-block!important}}

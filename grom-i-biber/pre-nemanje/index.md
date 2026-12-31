@@ -1,13 +1,335 @@
 ---
-title: "Odakle je došao Stefan Vojislav? · Grom i biber"
-description: "Gojislav je po glasu prepoznao oca koga je upravo oborio s konja. Ako je taj čovek rođen tek 1018, kako je već 1042. mogao da ima pet sinova u vojsci?"
+title: "Od koga je Jovan Vladimir nasledio Duklju? · Grom i biber"
+description: "U Letopisu je Petrislav Vladimirov otac. Na jednom olovnom pečatu stoji ime Petra, arhonta Duklje. Da li je to isti čovek?"
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Odakle je došao Stefan Vojislav?
+# Od koga je Jovan Vladimir nasledio Duklju?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
+
+U Letopisu dvojica ljudi po imenu Hvalimir dobijaju Zetu. Koji je od njih bio Vladimirov deda?
+
+[Prošireni rodoslov](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-tree-sr.svg)
+
+U Carigradu su imali uputstvo kako da naslove pismo vladaru Duklje.
+
+Našao sam ga u knjizi o dvorskim ceremonijama iz X veka. U njoj su, jedna do druge, adrese za vladare kojima su pisali carevi Konstantin i Roman. Potražio sam Duklju. Bila je odmah iza Travunije.
+
+Na mestu gde sam očekivao ime stajalo je „tome i tome arhontu te i te oblasti“.[^jv1]
+
+To je bio obrazac. Činovnik koji je sastavljao pismo znao je čije ime treba da dopiše. Meni bi danas dobro došlo jedno od tih popunjenih pisama.
+
+Kad sam u prethodnoj priči tražio oca Stefana Vojislava, stigao sam do kneza koji je vladao Dukljom na prelazu iz X u XI vek. Pogubljen je na Prespi 1016. godine i ostao je upamćen kao Sveti Jovan Vladimir. Sad me zanima u čijoj je kući Vladimir odrastao i kako je ta kuća došla do Duklje.
+
+## Zemlja i grad istog imena
+
+Ako hoćeš da na današnjoj karti nađeš Vladimirov kraj, potraži Skadarsko jezero, na granici Crne Gore i Albanije.
+
+Sredinom X veka u Carigradu su znali za dve Duklje. U jednoj je vladao čovek kome su slali pisma. Druga je bila pusta.
+
+U spisu koji danas zovemo *O upravljanju carstvom* piše da je zemlja dobila ime po gradu Duklji, tada već napuštenom. Od naseljenih gradova u toj zemlji pisac izdvaja Gradac, Novigrad i Lontodoklu.[^jv2]
+
+Nekoliko glava ranije opisao je i kako se iz jedne primorske zemlje prelazi u drugu. Prema jugu, na strani Drača, kao orijentire navodi Lješ, Ulcinj i Bar. Na drugom kraju Duklja dopire do Kotora. Od Kotora prema Dubrovniku počinje Travunija. Preko planina je Srbija.[^jv3]
+
+![Duklja između Kotora i dračkih utvrđenja. Od Dubrovnika i Trebinja do Elbasana i Prespe.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-region-sr.svg)
+
+Na primorju možeš da pratiš redosled iz carigradskog opisa od Lješa do Kotora. Elbasan i Prespa pripadaju kasnijoj priči o Vladimiru. Granice oblasti nisu ucrtane.
+
+Pola veka kasnije za jednog dukljanskog kneza znamo čak i kakav je glas uživao kod suseda. Vizantijski istoričar Jovan Skilica opisuje Vladimira kao pravičnog i miroljubivog čoveka. Bio je oženjen ćerkom bugarskog cara Samuila. Dok je Vladimir bio živ, piše Skilica, u Draču je bilo mirno.
+
+Iz Drača je preko Balkana vodio put ka Carigradu. Za tu luku su se godinama otimali Vizantinci i Vladimirov tast. Dok objašnjava šta se dogodilo s gradom, Skilica nam kaže čiji je Vladimir zet. Čiji je sin, kod njega ne piše.[^jv4]
+
+## Brat koji je krenuo u posetu
+
+O Vladimiru kao dečaku piše čovek čije ime ne znamo. Njegovo delo se kod nas odomaćilo pod imenom *Letopis popa Dukljanina*. U njemu Vladimir ima i oca i dedu. Čak znamo i zbog čega je, po tom piscu, u očeve ruke došao deo zemlje koji je pripadao najmlađem stricu.[^jv5]
+
+Deda Hvalimir je podelio zemlju trojici sinova. Dragimiru su pripali Travunija i Hum, Miroslavu Podgorje, a najstarijem, Petrislavu, ostavio je Zetu.
+
+Tu sam prvi put morao da zastanem. Sve vreme tražim ko je vladao Dukljom, a pisac mi daje vladara Zete. Od XI veka za zemlju oko Skadarskog jezera sve se češće sreće ime Zeta. Tako je zove i letopisac kad opisuje deobu koju smešta u ranije vreme.
+
+Jednom je Miroslav pošao u posetu najstarijem bratu. Ukrcao se u lađu i zaplovio preko jezera koje pisac zove Blato. Digla se oluja. Utopili su se svi na lađi.
+
+Miroslavljevu zemlju preuzeo je brat. U sledećoj rečenici Petrislavu se rodio sin Vladimir. Kad je otac umro, sahranili su ga u crkvi Svete Marije u mestu koje se u prevodu zove Gazena. Na prestolu je ostao dečak.[^jv6]
+
+To je najodređeniji odgovor koji sam našao. Ako se držimo Letopisa, Vladimir je nasledio oca Petrislava, vladara Zete. Gde se dečak rodio i kako mu se zvala majka, pisac ne kaže. U nastavku će pomenuti Vladimirov dvor u Krajini, uz Skadarsko jezero. Tu ga nalazimo kao odraslog čoveka. Gde je proveo detinjstvo, i dalje ne znamo.
+
+### Ko je dobio koji deo zemlje?
+
+![Hvalimir ima tri sina. Petrislav je Vladimirov otac, a Dragimir i Miroslav njegovi stričevi prema ovoj deobi.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-uncles-sr.svg)
+
+Ovo je prva od dve verzije Dragimirovog srodstva s Vladimirom. Njihov odnos pisac kasnije opisuje drugačije.
+
+Listajući unazad da nađem Hvalimirovog oca, naišao sam na još jednu deobu.
+
+## Dva Hvalimira
+
+Nekoliko strana ranije jedan drugi otac deli zemlju sinovima. I tu se jedan sin zove Hvalimir. I on dobija Zetu.
+
+Ovog puta otac se zove Prelimir. Za Hvalimira je odvojio, između ostalog, Crmnicu, Budvu i Grbalj. Na spisku su i dva mesta koja već znamo. Oblik, na koji će se Vladimir skloniti pred Samuilom, i Prapratna, gde je u priči o Stefanu Vojislavu sin oborio oca s konja.[^jv7]
+
+Ako sad na rodoslovu pođemo od čoveka koji je dobio Zetu, nikad nećemo stići do Vladimira. Do njega se stiže preko Hvalimirovog brata Boleslava, u Travuniji.
+
+Boleslav je primio rođaka koji se zvao Legec. O njemu se starala devojka po imenu Lovica. Njih dvoje su se venčali i dobili sedmoricu sinova.
+
+Kad su sinovi stasali za oružje, počeli su da im dolaze tajni glasnici. Prelimirovi sinovi toliko su se zamerili svojim podanicima da su ovi, kako priča letopisac, sami pozvali sedmoricu braće da ih pobiju. Trebalo je da svi udare u isti čas.
+
+Iz pokolja je umakao Boleslavov sin Silvester sa majkom Kastrekom. Sklonili su se u Dubrovnik, odakle je Kastreka bila rodom.[^jv8]
+
+Isti onaj narod koji je u priči slao glasnike da se obračunaju sa Prelimirovim sinovima krenuo je zatim u Dubrovnik da traži njegovog unuka. U međuvremenu su pomrli i Legec i sva sedmorica njegovih sinova. Trebao im je kralj.
+
+Vratili su Silvestera. Njega je nasledio sin Tugemir, a Tugemira sin Hvalimir.
+
+Taj drugi Hvalimir bio bi Vladimiru deda.[^jv9]
+
+### Koji je Hvalimir Vladimiru deda?
+
+**Prelimirov sin**
+
+![Hvalimir i Boleslav su Prelimirovi sinovi. Poreklo se u Letopisu nastavlja preko Boleslava i Silvestera.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-first-sr.svg)
+
+Prvi je sa Boleslavom delio očevinu. Do Vladimira se stiže preko Boleslavovog sina Silvestera.
+
+**Tugemirov sin**
+
+![Od Boleslava do Vladimirovog dede Hvalimira.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-second-sr.svg)
+
+Drugi je Boleslavov praunuk. Sin mu se zove Petrislav, a unuk Vladimir.
+
+Da sam čitao samo glave u kojima se pominje Zeta, promakla bi mi Kastreka. Po ovom rodoslovu, cela Vladimirova grana stala je u ono dvoje koji su pobegli u Dubrovnik.
+
+Hteo sam da uz njihova imena upišem bar približno kad su živeli. Zato sam se vratio na Prelimirovu svadbu.
+
+## Koliko je vremena prošlo od svadbe
+
+Prelimir je u Onogoštu, današnjem Nikšiću, primio župana koji je pobegao iz Raške pred vizantijskom vojskom. S njim su došla dva sina i ćerka Prehvala. Prelimir je poručio županu da će se oženiti Prehvalom ako mu ovaj prizna vlast i zakune se na vernost.
+
+Koja je to vojska pred kojom je pobegao Prehvalin otac? Pisac kaže da je umro bugarski car Petar i da je vizantijski car zauzeo Bugarsku. Posle svadbe umire i taj vizantijski car. Prelimir vraća tasta na vlast u Raškoj, a tek onda u priči na svet dolaze četvorica sinova, među njima i Boleslav.[^jv10]
+
+Ako je taj car Jovan Cimiskije, imamo dve godine za koje možemo da se uhvatimo. Zauzeo je bugarsku prestonicu Preslav 971. godine. Umro je u januaru 976.[^jv11]
+
+Vladimir je ubijen 1016. godine. Do tada je već stigao da vlada svojom zemljom, izgubi je u ratu, oženi se i ponovo zavlada.
+
+Probaj sad da u tih četrdeset godina smestiš samo rođenja.
+
+### Pet kolena za četrdeset godina?
+
+976. · smrt cara — 1016. · smrt kneza
+
+Boleslav → Silvester → Tugemir → Hvalimir → Petrislav → Vladimir
+
+Šest imena, pet razmaka. Čak i sa najviše vremena koje im možemo dati, prosečna razlika između oca i sina bila bi *osam godina*.
+
+Boleslav treba da odraste i dobije Silvestera. Silvester da dobije Tugemira, Tugemir Hvalimira, Hvalimir Petrislava, a Petrislav Vladimira.
+
+Čak i ako stavimo Boleslavovo rođenje u 976, a Vladimirovo pomerimo sve do godine u kojoj je poginuo, za svaki od pet razmaka između rođenja oca i sina ostaje u proseku osam godina.[^jv12]
+
+Već na Prelimirovoj svadbi nešto nije u redu. Prelimir šalje svoje sinove da isprose Prehvalu. Dve strane kasnije dobija četvoricu sinova. Jesu li prosci neka starija deca? Je li pisac na jednom mestu spojio različite priče? Ne znam gde je nastala zbrka. Zato uz imena iz Letopisa nisam upisao godine vladavine.
+
+## Četiri reda na olovu
+
+Za Petrislava ipak postoji još jedna mogućnost. Sačuvan je crtež pečata jednog dukljanskog arhonta.
+
+Na jednoj strani je Bogorodica sa Hristovim likom na grudima. Na drugoj su četiri reda grčkih slova. Preko sredine, od vrha nadole, ide pukotina.
+
+![Dve strane Petrovog pečata. Levo je Bogorodica, desno grčki natpis u četiri reda.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-petar.jpg)
+
+Crtež Petrovog pečata objavljen 1884. Ime počinje u prvom redu na desnoj polovini slike. Više o crtežu u belešci 13.
+
+Francuski vizantolog Gustav Šlumberže objavio je crtež 1884. godine. Žalio se da se olovo toliko raspada da od pečata za koju godinu možda neće ostati ništa. Na strani 433, uz crtež, dao je svoje čitanje imena i zvanja. Petar, arhont Duklje.[^jv13]
+
+Na sledećoj strani već smo kod Hvalimira i njegova tri sina. Šlumberže je mislio da je čovek sa pečata najverovatnije Petrislav, onaj koji je dobio Zetu. Po izgledu pečata i vreme mu se uklapalo.
+
+Pre nego što spojim Petra i Vladimira na rodoslovu, hteo sam da vidim kako su drugi datovali taj komad olova.
+
+Srđan Pirivatrić takođe smatra da je Petar verovatno bio Vladimirov otac. M. Šćekić u leksikonu Crnogorske akademije nauka i umjetnosti smatra da je Petar verovatnije vladao u IX veku. A po datovanju koje prenosi Bojan Novaković, pečat bi mogao da potiče još iz VII ili s početka VIII veka.[^jv14]
+
+Petra sam na kraju nacrtao sa strane. Imamo ime jednog vladara Duklje. Ko je njome upravljao neposredno pre Vladimira, izvan Letopisa i dalje ne umem da potvrdim.
+
+## Dva zeta istog cara
+
+Na jednom mestu u Letopisu od toga čiji je Vladimir sin zavisi hoće li živ izaći iz tamnice.
+
+Kad je Samuilova vojska, verovatno oko 998. godine, ušla u Vladimirovu zemlju, knez se sa svojim ljudima sklonio na Oblik. Po Letopisu, dok je Samuilo držao deo vojske pod brdom, mesni župan je ponudio da mu preda Vladimira. Za tu uslugu car mu je obećao bogatstvo i ugled.
+
+U sledećem prizoru Vladimir je okupio ljude. Ako ostanu na brdu, stradaće od gladi ili od mača. Rešio je da siđe i preda se. Letopisac mu ovde pripisuje reči iz Jevanđelja o dobrom pastiru koji polaže život za svoje stado. Čovek o kome čitamo već je za pisca svetitelj.[^jv15]
+
+Odveli su ga na Prespu, gde je Samuilo imao dvor. Tamo je, po priči koju smo već sreli, careva ćerka Kosara sišla sa sluškinjama među sužnje da im opere glave i noge. Zastala je da razgovara sa Vladimirom. Govorio joj je tako lepo da su joj se njegove reči učinile slađe od meda.
+
+Ovog puta sam obratio pažnju na ono što je o njemu čula od drugih. Da je kralj i da potiče od kraljeva. Kad od oca traži da joj da Vladimira za muža, pisac još jednom pominje isti razlog. I Samuilo zna iz kakve je kuće Vladimir.[^jv16]
+
+Naredio je da ga okupaju i dovedu u kraljevskoj odeći. Pred velikašima ga je poljubio i dao mu ćerku. Sa svadbe se Vladimir vratio da upravlja zemljom kojom je vladao njegov otac.
+
+U Skiličinoj istoriji takođe postoji priča o Samuilovoj ćerki koja se zaljubila u očevog zarobljenika. Samo što se tamo udaje za drugog čoveka.
+
+Zvao se Ašot. Bio je sin vizantijskog zapovednika Soluna. I njega su zarobili Samuilovi ljudi. I u njega se zaljubila careva ćerka. Kod Skilice ona preti da će se ubiti ako je otac ne uda za Ašota. I Kosara u Letopisu kaže ocu da će pre umreti nego poći za drugoga.
+
+Samuilo je oslobodio Ašota, oženio ga ćerkom i poslao ih u Drač da mu čuvaju grad. U dopuni Skiličinog teksta ta se ćerka zove Miroslava.[^jv17]
+
+### S kim je koja otišla s dvora?
+
+![Samuilove ćerke. Kosara iz Letopisa udala se za Vladimira. Miroslava iz dopune Skiličinog dela udala se za Ašota.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-court-sr.svg)
+
+Skilica potvrđuje oba braka. Uz imena Samuilovih ćerki stoji odakle ih znamo. Na velikom stablu je Vladimirova grana.
+
+Ašot je nagovorio ženu da zajedno prebegnu Vizantincima. Ukrcali su se na jedan od brodova koji su stražarili uz obalu. Ašot je poneo i pisma dračkog velikaša Hrisilija koji je nudio da preda grad vizantijskom caru u zamenu za titule za sebe i dvojicu sinova.[^jv18]
+
+O Vladimiru isti pisac govori dvadesetak strana kasnije. Izričito kaže da je i on bio Samuilov zet po ćerki. Kako su se njih dvoje upoznali, kod njega ne piše.
+
+Teško je razmrsiti koliko se od jedne svadbe prelilo u priču o drugoj. Lakše je videti šta je Samuilo dobio udajom ćerki. Jedan zet treba da mu čuva Drač. Drugog šalje u susednu zemlju. Tamo ga ljudi već poznaju kao svog kneza, a sada im se vraća i kao carev zet.[^jv19]
+
+## Kako se Vladimir vratio kući
+
+Samuilo je umro 1014. godine. Nasledio ga je Kosarin brat Gavrilo Radomir. Vladao je manje od godinu dana. Ubio ga je brat od strica Jovan Vladislav. Novi car je pozvao i Vladimira na Prespu.
+
+Kosara je znala ko joj je ubio brata. Po Letopisu, prva je otišla na dvor da vidi šta ih tamo čeka. Nju su dočekali sa svim počastima. Njenom mužu su se zakleli da će biti bezbedan. Čim je izašao iz crkve na Prespi, po priči letopisca, vojnici su mu pred vratima odrubili glavu. Bilo je to 22. maja, po uobičajenom datovanju 1016. godine.[^jv20]
+
+Kod Skilice odmah zatim počinju nevolje oko Drača. Letopisac je ostao uz Kosaru.
+
+Ispričao je kako je od brata od strica dobila dozvolu da odnese muževljevo telo iz Prespe. Vratila ga je u Krajinu, tamo gde mu je bio dvor, i položila ga u crkvu Svete Marije. Zamonašila se, a kad je umrla, sahranili su je pored njega.[^jv21]
+
+Kad sam završio rodoslov, ostalo je da proverim još jedno ime. Na crtežu sam napisao Jovan Vladimir, a i Skilica i letopisac zovu ga Vladimir.
+
+Više od tri i po veka posle njegove smrti, kod Elbasana u današnjoj Albaniji, vlastelin Karlo Topija obnovio je jednu crkvu. U natpisu iznad ulaza stoji i kome je posvećena. Svetom Jovanu Vladimiru.[^jv22]
+
+Oca sam mu tražio na pečatu. Ime Jovan našao sam iznad crkvenih vrata.
+
+## Izvori i beleške
+
+[^jv1]: **Čije ime nedostaje u adresi**
+
+    U dvorskoj zbirci *O ceremonijama* čita se obrazac za obraćanje pojedinim vladarima. Navod je iz srpskog prevoda u drugom tomu *Vizantijskih izvora za istoriju naroda Jugoslavije*, str. 77–78, prema bonskom izdanju, I, str. 691, redovi 8–13. Iz redosleda u obrascu ne može se izvesti nasledni red ni učestalost prepiske. Arhont ovde znači vladar.
+
+    [Uvod u odlomak, str. 77](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=44) · [Obrazac, str. 78](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=45)
+
+[^jv2]: **Grad Duklja i tri druga grada**
+
+    U 35. glavi spisa *O upravljanju carstvom*, nastalog u krugu Konstantina VII Porfirogenita, imenovani su gradovi, ali nijedan dukljanski knez. Imena navodim prema prevodu Božidara Ferjančića. Ne pretpostavljam da su položaji sva tri mesta utvrđeni.
+
+    [O Dukljanima, str. 63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [Gradovi, str. 64](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=38) · [Bojan Novaković, Duklja u spisu De administrando imperio](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=1)
+
+[^jv3]: **Gde počinje Travunija**
+
+    U 30. glavi istog spisa geografski opis ide uz obalu. Barski i ulcinjski položaj u odnosu na dračke tvrđave ne treba pretvarati u tačnu liniju granice. U izvoru je Kotor orijentir između dve zemlje. Karta prikazuje današnju obalu i jezera. Tri grada iz 35. glave nisu ucrtana.
+
+    [Primorske zemlje, str. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Srpska enciklopedija, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Natural Earth, obala](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Natural Earth, jezera](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^jv4]: **Šta Skilica zna o Vladimiru**
+
+    Jovan Skilica piše u drugoj polovini XI veka. U prevodu u trećem tomu *Vizantijskih izvora* Vladimir vlada Trimalijom i obližnjim oblastima Srbije. Ime Duklja u priči prati istorijsku identifikaciju njegove oblasti. Skilica kaže da je Drač bio miran. Ne opisuje nikakav Vladimirov ugovor o zaštiti grada.
+
+    [Skilica, str. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Nastavak, str. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Liliana Simeonova o Draču i putu ka Carigradu, str. 164](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=4)
+
+[^jv5]: **Odakle potiče porodična priča**
+
+    *Gesta regum Sclavorum*, tom I, izdanje i prevod Dragane Kunčer iz 2009. Tekst poznat kao Letopis sačuvan je u poznim prepisima. Vreme nastanka dela i upotreba ranijih spisa su sporni. Sam pisac upućuje na opširniju knjigu o Vladimiru. Imenuje ga kao kralja i pripoveda o njemu kao o svetitelju. Ime Zeta s vremenom potiskuje ime Duklja. Promenu imena ne možemo koristiti kao dokaz da su se sve granice poklapale. U istorijskom izlaganju zovem ga knezom.
+
+    [Glava XXXIV, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Hrvatska enciklopedija o imenu Zeta](https://www.enciklopedija.hr/clanak/duklja) · [Vladimir kao dete, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Pisac upućuje na drugu knjigu, str. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [D. Kunčer o rukopisima, str. 8](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=2)
+
+[^jv6]: **Oluja na Blatu**
+
+    U glavi XXXV pisac za naslednika Miroslavljeve zemlje kaže „brat“, bez ponavljanja imena. Veza s Petrislavom sledi iz odredišta putovanja i naredne rečenice. U latinskom tekstu stoji *per Blatam* i *Gazeni*. Prevod donosi Gazenu. Istu posvetu crkve nalazimo kasnije u Krajini. Sama posveta nije dokaz da se radi o istoj građevini. Ni za jednu ne znamo da je bila Vladimirovo rodno mesto.
+
+    [Latinski tekst, str. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Srpski prevod, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Krajina i dvor, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Petrislav u leksikonskoj odrednici o Petru](https://leks.canu.ac.me/web/lcd.php?OID=6234)
+
+[^jv7]: **Dve deobe Zete**
+
+    Poređenje glava XXX i XXXIV. Prvom Hvalimiru je otac Prelimir, drugom Tugemir. Oznake na crtežu ih razdvajaju unutar priče. Redosled njihovih pomena ne dokazuje da su postojala dva istorijska vladara toga imena. Mesta koja Prelimir daje prvom Hvalimiru pripadaju letopiščevom opisu zemlje.
+
+    [Prva deoba, str. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Druga deoba, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Oblik, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Prapratna, str. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+[^jv8]: **Kastreka i Silvester**
+
+    Glava XXXI vezuje Boleslavovog sina za Dubrovnik po majci. Pisac grad zove Lauzijem i Raguzijem. Na crtežu su Kastreka i Boleslav prikazani kao roditelji, bez dodatnog podatka o venčanju. U grani Legeca držim se rečenice u kojoj ga pisac izričito naziva Krešimirovim sinom. Lovica i njihovi sinovi pripadaju ovoj pripovesti.
+
+    [Krešimir i Prelimir, str. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131) · [Latinski tekst, str. 120](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=136) · [Bekstvo, str. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137)
+
+[^jv9]: **Ko je pozvan iz Dubrovnika**
+
+    Glave XXXII–XXXIV. Pisac daje niz Silvester, Tugemir, Hvalimir. Tugemiru pridružuje početke Samuilove vlasti. Donji deo crteža prenosi ranije proverene veze i zadržava upitnik između Dobroslava i Stefana Vojislava. U glavi XXXVI Dragimir je Vladimiru stric, u XXXVII brat. Na velikom stablu je prva od te dve varijante.
+
+    [Povratak i nasleđe, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Stric, str. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Brat, str. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [O poreklu Stefana Vojislava i kasnijim granama](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#stefan-vojislav)
+
+[^jv10]: **Sinovi na očevoj svadbi**
+
+    U glavi XXX Prelimir šalje sinove da ugovore brak. Posle smrti cara i povratka župana pisac saopštava da su kralju rođena četiri sina. Na latinskom stoji *Post haec Proelimiro regi nati sunt quatuor filii*. U crtežu je Prehvala prikazana kao Prelimirova žena. Identitet majke četvorice nije posebno potvrđen.
+
+    [Prosidba, str. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Latinski tekst, str. 118](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=134) · [Četvorica sinova, str. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135)
+
+[^jv11]: **Koji je car umro**
+
+    Letopis u ovoj epizodi ne imenuje vizantijskog cara. Prepoznavanje Jovana I Cimiskija počiva na pohodu na Bugarsku posle smrti cara Petra. Veliki Preslav je zauzet 971. godine. Cimiskije je umro 10. januara 976. To su spoljne vremenske odrednice za proveru priče. Same po sebi ne potvrđuju priču o Raškoj i Prelimiru.
+
+    [Letopis, str. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Antiquity, Into the Tsar’s residence, osvajanje Preslava](https://www.cambridge.org/core/journals/antiquity/article/into-the-tsars-residence-geophysical-survey-of-the-early-medieval-bulgarian-capital-of-veliki-preslav/6830B5C47E3EBE20146F20D6691583FA) · [Hrvatska enciklopedija, Ivan I. Cimiskes](https://www.enciklopedija.hr/clanak/ivan-i-cimiskes)
+
+[^jv12]: **Koliko traje jedno koleno**
+
+    Računica proverava samo doslovno čitanje redosleda iz Letopisa uz prethodnu identifikaciju cara. Šest osoba daje pet razmaka od rođenja oca do rođenja sina. Od 976. do 1016. je četrdeset kalendarskih godina. Deljenjem sa pet dobija se osam. Vladimir je već odrastao kada je pogubljen pa bi raspoloživo vreme bilo još kraće. Iz toga se ne može odrediti koje ime ili koji događaj treba izbaciti.
+
+    [Boleslav, str. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Silvester, str. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137) · [Tugemir, Hvalimir i Petrislav, str. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Vladimir, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Pitanje datuma smrti](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^jv13]: **Pečat iz starog kataloga**
+
+    Gustave Schlumberger, *Sigillographie de l’Empire byzantin*, Pariz, 1884, str. 433–434, stavka 4. Na prvoj strani je crtež, opis stanja, čitanje natpisa i završno „amin“. Tek na drugoj autor predlaže poistovećivanje sa Petrislavom. U priči je reprodukcija starog crteža sa Wikimedia Commons, u javnom domenu. Pregledane su obe strane knjige. Današnje stanje olova nije provereno.
+
+    [Crtež i natpis, str. 433](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=445) · [Šlumberžeov predlog, str. 434](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=446) · [Crtež i poreklo reprodukcije](https://commons.wikimedia.org/wiki/File:Peter_of_Diokleia.jpg)
+
+[^jv14]: **Tri različita predloga**
+
+    Srđan Pirivatrić dopušta, kao verovatno, da je Petar bio Petrislav. M. Šćekić u *Leksikonu crnogorskih dinastija* daje prednost sedamdesetim i osamdesetim godinama IX veka za Petrovu vladavinu. B. Novaković u napomeni 47 prenosi mnogo ranije datovanje samog pečata koje pripisuje N. Ikonomidisu. L. Simeonova u napomeni 9 navodi kasno datovanje uz isti katalog iz 2005. Ova dva posredna navoda se razilaze. Ne računam ih kao dva nezavisna pregleda olova.
+
+    [Pirivatrić o Vladimiru](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Šćekić o Petru](https://leks.canu.ac.me/web/lcd.php?OID=6234) · [Novaković, str. 84, napomena 47](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=10) · [Simeonova, str. 164, napomene 8 i 9](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=4)
+
+[^jv15]: **Zašto Vladimir silazi s Oblika**
+
+    Glava XXXVI prenosi ponudu župana, a zatim, posle praznine u tekstu, govor kneza. Jevanđeljski motiv dobrog pastira pripada načinu na koji pisac prikazuje svetitelja. Govor ne možemo proveriti kao iskaz očevica. Pirivatrić pohod približno datuje oko 998. Letopis tu godinu ne navodi.
+
+    [Opsada, str. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Ponuda i predaja, str. 127](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=143) · [Datovanje pohoda](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^jv16]: **Šta je Kosara čula o Vladimiru**
+
+    I Kosari i Samuilu pripovedač pripisuje znanje o Vladimirovom kraljevskom poreklu. Opis susreta u tamnici i carev doček potiču iz Letopisa. Kod Skilice imamo potvrdu da je Vladimir bio zet po ćerki.
+
+    [Tamnica, str. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145) · [Svadba i povratak, str. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Skilica, str. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68)
+
+[^jv17]: **Ašot i Miroslava**
+
+    Kod Skilice, Ašot je sin Grigorija Taronita. Ime careve ćerke Miroslave nalazi se u dopuni Mihaila Devolskog. U osnovnom tekstu priča o devojčinoj pretnji tiče se Ašota. Na crtežu parove razvrstavam prema izvorima koji pripovedaju o upoznavanju.
+
+    [Borba kod Soluna, str. 88–89](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=54) · [Ašotova svadba i dopuna, str. 91](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=55) · [Rasprava u napomeni 60, str. 92](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56)
+
+[^jv18]: **Pisma iz Drača**
+
+    Prema Skilici, Ašot i žena prelaze na vizantijske brodove. Ašot prenosi Hrisilijevu ponudu. Reč je o dostojanstvu patrikija za oca i dva sina. Vreme događaja i Hrisilijevo učešće razmatraju se u komentaru prevoda.
+
+    [Brodovi, str. 92](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56) · [Pisma, str. 93](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56) · [Predaja grada, str. 94](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=57)
+
+[^jv19]: **Šta dele dve priče**
+
+    Sličnost dve epizode uočena je u istoriografiji. Skilica se na drugom mestu izričito izjašnjava o Vladimirovom braku. To ne potvrđuje susret u tamnici, niti dokazuje da je jedna priča prepisana iz druge. U dopuni uz Skilicu stoji ime Teodorita. Ime Kosara u priči i rodoslovu potiče iz Letopisa.
+
+    [Skilica, str. 117, dopuna i napomena 133](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Pirivatrić o dve pripovesti](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Simeonova o braku i politici, str. 165](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=5)
+
+[^jv20]: **Ubijeni brat i poziv na Prespu**
+
+    Gavrilo Radomir je Samuilov sin, Jovan Vladislav sin Samuilovog brata Arona. Letopis pripoveda o Kosarinom odlasku i donosi dan i mesec pogubljenja. Skilica zna za zakletve, posredovanje crkvenog velikodostojnika i pogubljenje. Godina 1016. je uobičajeno datovanje.
+
+    [Skilica, str. 108–109](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=64) · [Zakletve, str. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Pogubljenje i komentar](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Kosara odlazi, str. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149) · [Datum, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153)
+
+[^jv21]: **Vladimirov dvor i grob**
+
+    U Letopisu se prvi grob nalazi na Prespi, a potom se priča seli u Krajinu. Prenos tela, zamonašenje i Kosarin grob pored muža poznajemo iz te pripovesti. Njome se ne može ustanoviti mesto Vladimirovog rođenja.
+
+    [Latinski tekst, str. 136](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=152) · [Krajina, str. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Drač kod Skilice, str. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69)
+
+[^jv22]: **Od Vladimira do Jovana Vladimira**
+
+    U kasnijem kultu vladar nosi oba imena. U vezi s obnovom crkve kod Elbasana osamdesetih godina XIV veka pominju se natpisi na tri jezika. Ime donosim u današnjem srpskom obliku, prema objavljenom opisu. Datovanje natpisa ne otkriva kojim su ga imenom zvali u detinjstvu niti kad je počelo poštovanje svetitelja.
+
+    [Glasnik, Temišvar, 2016, str. 59](https://www.dbsr.ro/cats/02-casopisi/glasnik3/cas-glasnik3-2016.pdf#page=59) · [Srđan Pirivatrić o manastiru kod Elbasana](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Vladimir u latinskom tekstu, str. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Skilica, str. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68)
+
+## Odakle je došao Stefan Vojislav?
 
 Šta se dogodilo u Duklji između smrti Jovana Vladimira i pobede nad vojskom iz Drača?
 

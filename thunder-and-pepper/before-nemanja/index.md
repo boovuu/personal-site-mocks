@@ -1,13 +1,335 @@
 ---
-title: "Where did Stefan Vojislav come from? · Thunder & Pepper"
-description: "Gojislav recognized his father by his voice just after knocking him off his horse. If his father was born in 1018, how could he have had five sons fighting in 1042?"
+title: "Who did Jovan Vladimir inherit Duklja from? · Thunder & Pepper"
+description: "The Chronicle names Petrislav as Vladimir’s father. A lead seal bears the name of Peter, archon of Duklja. Were they the same man?"
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# Where did Stefan Vojislav come from?
+# Who did Jovan Vladimir inherit Duklja from?
 
 Bogdan Vučković · Thunder & Pepper · Series four
+
+In the Chronicle, two men named Hvalimir are each given Zeta. Which one was Vladimir’s grandfather?
+
+[Extended family tree](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-tree-en.svg)
+
+In Constantinople, there were instructions for addressing a letter to the ruler of Duklja.
+
+I found them in a tenth-century book of court ceremonies. It lists the forms of address for the rulers to whom the emperors Constantine and Romanos wrote. I looked for Duklja. It came right after Travunija.
+
+Where I expected a name, I found “to so-and-so, archon of such-and-such a region.”[^jv1]
+
+It was a template. The official drafting the letter knew whose name to put in. I could use one of those letters today, with the name filled in.
+
+In the last story, my search for Stefan Vojislav’s father led me to a prince who ruled Duklja at the turn of the eleventh century. He was executed at Prespa in 1016 and is remembered as Saint Jovan Vladimir. Now I want to know whose household Vladimir grew up in and how that family came to rule Duklja.
+
+## A land and a city with the same name
+
+To find Vladimir’s part of the world on a map today, look for Lake Skadar, on the border between Montenegro and Albania.
+
+In the mid-tenth century, people in Constantinople knew of two places called Duklja. One was ruled by the man they wrote to. The other lay deserted.
+
+The work we know today as *On the Administration of the Empire* says the land took its name from the city of Duklja, already abandoned by then. Of the inhabited towns in the land, the author singles out Gradac, Novigrad and Lontodokla.[^jv2]
+
+A few chapters earlier he described how to get from one coastal territory to the next. To the south, toward Dyrrachium (modern Durrës), he gives Lezhë, Ulcinj and Bar as landmarks. At the other end, Duklja stretches as far as Kotor. From Kotor, heading toward Dubrovnik, you enter Travunija. Across the mountains lies Serbia.[^jv3]
+
+![Duklja between Kotor and the fortifications of Dyrrachium. From Dubrovnik and Trebinje to Elbasan and Prespa.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-region-en.svg)
+
+Follow the coast from Lezhë to Kotor to see the places in the order given in Constantinople. Elbasan and Prespa come into Vladimir’s story later. The map shows no territorial boundaries.
+
+Half a century later, we even know how one of Duklja’s princes was seen by his neighbors. The Byzantine historian John Skylitzes describes Vladimir as a just and peaceable man. Vladimir was married to a daughter of Samuel, tsar of Bulgaria. As long as Vladimir lived, Skylitzes writes, all was quiet in Dyrrachium.
+
+From Dyrrachium a road led across the Balkans to Constantinople. For years the Byzantines and Vladimir’s father-in-law fought over the port. In explaining what happened to the city, Skylitzes tells us whose son-in-law Vladimir was. He never says whose son he was.[^jv4]
+
+## The brother who set out on a visit
+
+We don’t know the name of the man who wrote about Vladimir as a boy. In Serbian, his work is known as the *Chronicle of the Priest of Duklja*. In it, Vladimir has both a father and a grandfather. The chronicler even tells us how Vladimir’s father came to hold land that had belonged to Vladimir’s youngest uncle on his father’s side.[^jv5]
+
+Vladimir’s grandfather Hvalimir divided his lands among his three sons. He gave Travunija and Hum to Dragimir, Podgorje to Miroslav and Zeta to his eldest son, Petrislav.
+
+Here I had to stop for the first time. All along I’ve been looking for the ruler of Duklja, and the author gives me the ruler of Zeta. From the eleventh century on, the name Zeta turns up more and more often for the land around Lake Skadar. The chronicler uses it too, even when describing a division of the land that he places in an earlier age.
+
+One day Miroslav set out to visit his eldest brother. He boarded a boat and set sail across the lake the writer calls Blato. A storm blew up. Everyone on board drowned.
+
+Miroslav’s brother took over his land. In the very next sentence Petrislav has a son, Vladimir. When Petrislav died, they buried him in the church of St. Mary at a place the Serbian translation calls Gazena. A boy was left on the throne.[^jv6]
+
+That’s the clearest answer I’ve found. If we go by the Chronicle, Vladimir succeeded his father Petrislav, ruler of Zeta. The writer tells us neither where the boy was born nor his mother’s name. Later he mentions Vladimir’s court in Krajina, by Lake Skadar. That’s where we find him as a grown man. We still don’t know where he spent his childhood.
+
+### Who got which part of the land?
+
+![Hvalimir has three sons. In this division of the land, Petrislav is Vladimir’s father and Dragimir and Miroslav are his paternal uncles.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-uncles-en.svg)
+
+This is the first of two accounts of how Dragimir was related to Vladimir. Later the writer describes their relationship differently.
+
+Leafing back in search of Hvalimir’s father, I came across another division of the land.
+
+## Two men named Hvalimir
+
+A few pages earlier, another father divides his lands among his sons. Again, one of the sons is called Hvalimir. He too gets Zeta.
+
+This time the father’s name is Prelimir. Among the places he set aside for Hvalimir were Crmnica, Budva and Grbalj. Two more places on the list are familiar. One is Oblik, where Vladimir would take refuge from Samuel. The other is Prapratna, where, in the story of Stefan Vojislav, a son knocked his father off his horse.[^jv7]
+
+If we start with the man who got Zeta and trace his line down the family tree, we’ll never reach Vladimir. The way to him runs through Hvalimir’s brother Boleslav, in Travunija.
+
+Boleslav took in a relative named Legec. A young woman called Lovica looked after him. The two married and had seven sons.
+
+When the seven boys were old enough to bear arms, messengers began coming to them in secret. Prelimir’s sons had so angered their subjects that, according to the chronicler, the people themselves asked the seven brothers to kill Prelimir’s sons. All seven were to strike at the same moment.
+
+Boleslav’s son Silvester escaped the slaughter with his mother Kastreka. They took refuge in Dubrovnik, Kastreka’s hometown.[^jv8]
+
+The very people who, in the story, had sent messengers to have Prelimir’s sons killed now set off for Dubrovnik in search of his grandson. In the meantime Legec and all seven of his sons had died. They needed a king.
+
+They brought Silvester back. His son Tugemir succeeded him, and after Tugemir came his own son, Hvalimir.
+
+That second Hvalimir would be Vladimir’s grandfather.[^jv9]
+
+### Which Hvalimir was Vladimir’s grandfather?
+
+**Prelimir’s son**
+
+![Hvalimir and Boleslav are Prelimir’s sons. In the Chronicle the line continues through Boleslav and Silvester.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-first-en.svg)
+
+The first shared his inheritance with Boleslav. The line to Vladimir runs through Boleslav’s son Silvester.
+
+**Tugemir’s son**
+
+![From Boleslav to Hvalimir, Vladimir’s grandfather.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-second-en.svg)
+
+The second was Boleslav’s great-grandson. His son was Petrislav and his grandson Vladimir.
+
+If I’d read only the chapters that mention Zeta, I’d have missed Kastreka. According to this family tree, Vladimir’s entire branch of the family came down to those two fugitives in Dubrovnik.
+
+I wanted to put at least a rough date beside their names to show when they lived. So I went back to Prelimir’s wedding.
+
+## How much time had passed since the wedding?
+
+In Onogošt, now Nikšić, Prelimir took in a župan, a local ruler who had fled Raška ahead of the Byzantine army. With him came two sons and a daughter, Prehvala. Prelimir sent word that he would marry Prehvala if the župan recognized his authority and swore allegiance to him.
+
+Which army had Prehvala’s father fled from? The writer says that Peter, tsar of Bulgaria, had died and the Byzantine emperor had conquered Bulgaria. After the wedding, that emperor dies too. Prelimir restores his father-in-law to power in Raška, and only then, in the story, are the four sons born, Boleslav among them.[^jv10]
+
+If that emperor was John Tzimiskes, we have two dates to go on. He took the Bulgarian capital, Preslav, in 971. He died in January 976.[^jv11]
+
+Vladimir was killed in 1016. By then he’d already had time to rule his land, lose it in war, marry and rule again.
+
+Now try fitting just the births into those forty years.
+
+### Five generations in forty years?
+
+976 · the emperor dies — 1016 · the prince dies
+
+Boleslav → Silvester → Tugemir → Hvalimir → Petrislav → Vladimir
+
+Six names, five gaps. Even allowing as much time as we can, the average age difference between father and son would be *eight years*.
+
+Boleslav has to grow up and have a son, Silvester. Then Silvester has to father Tugemir, Tugemir has to father Hvalimir, Hvalimir has to father Petrislav, and Petrislav has to father Vladimir.
+
+Even if we put Boleslav’s birth in 976 and Vladimir’s as late as the year he was killed, that leaves an average of eight years between the birth of each father and that of his son.[^jv12]
+
+Something is already amiss at Prelimir’s wedding. Prelimir sends his sons to ask for Prehvala’s hand. Two pages later, four sons are born to him. Were the ones who went to ask for her hand older children of his? Did the writer bring different stories together here? I don’t know where the confusion arose. That’s why I didn’t put dates of reign beside the names I took from the Chronicle.
+
+## Four lines on lead
+
+There’s one more possibility for Petrislav, though. A drawing survives of the seal of an archon of Duklja.
+
+On one side is the Mother of God with an image of Christ on her breast. On the other are four lines of Greek lettering. A crack runs down the middle from top to bottom.
+
+![Both sides of Peter’s seal. On the left is the Mother of God, on the right a Greek inscription in four lines.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-petar.jpg)
+
+Drawing of Peter’s seal published in 1884. The name begins in the first line on the right half of the image. For more on the drawing, see note 13.
+
+The French Byzantinist Gustave Schlumberger published the drawing in 1884. He lamented that the lead was crumbling so badly that in a few years there might be nothing left of the seal. On page 433, beside the drawing, he gave his reading of the name and title. Peter, archon of Duklja.[^jv13]
+
+By the next page we’re already back with Hvalimir and his three sons. Schlumberger thought the man on the seal was most likely Petrislav, the one who got Zeta. Judging by the look of the seal, the timing seemed right to him too.
+
+Before I drew a line between Peter and Vladimir on the family tree, I wanted to see how others had dated that piece of lead.
+
+Srđan Pirivatrić also thinks Peter was probably Vladimir’s father. In a reference work published by the Montenegrin Academy of Sciences and Arts, M. Šćekić argues that Peter more likely ruled in the ninth century. And according to a dating reported by Bojan Novaković, the seal could go back as far as the seventh or early eighth century.[^jv14]
+
+In the end I drew Peter off to one side. We have the name of a ruler of Duklja. I still can’t find anything outside the Chronicle to confirm who ruled Duklja immediately before Vladimir.
+
+## Two sons-in-law of the same tsar
+
+At one point in the Chronicle, whether Vladimir gets out of prison alive depends on whose son he is.
+
+When Samuel’s army entered Vladimir’s land, probably around 998, the prince and his men took refuge on Mount Oblik. According to the Chronicle, while Samuel kept part of his army at the foot of the hill, the local župan offered to hand Vladimir over. In return the tsar promised him wealth and standing.
+
+In the next scene Vladimir has gathered his men. If they stay on the hill, they’ll die of hunger or by the sword. He’s decided to go down and surrender. Here the chronicler puts into Vladimir’s mouth the words from the Gospel about the good shepherd who lays down his life for his flock. To the writer, the man we’re reading about is already a saint.[^jv15]
+
+They took him to Prespa, where Samuel had his court. There, as we’ve heard before, the tsar’s daughter Kosara went down with her maids to wash the prisoners’ heads and feet. She stopped to talk to Vladimir. He spoke so beautifully that his words seemed sweeter to her than honey.
+
+This time I noticed what she’d heard about him from other people. He was a king and came from a line of kings. When she asks her father to let her marry Vladimir, the writer brings up his ancestry again. Samuel too knows what family Vladimir comes from.[^jv16]
+
+He ordered that Vladimir be bathed and brought before him in royal robes. In front of the nobles he kissed him and gave him his daughter in marriage. After the wedding Vladimir went back to rule the land his father had ruled.
+
+Skylitzes’ history also tells of a daughter of Samuel’s who fell in love with one of her father’s prisoners. Only in that story she marries a different man.
+
+His name was Ashot, and he was the son of the Byzantine commander of Thessalonica. Samuel’s men had captured him, too. The tsar’s daughter fell in love with him and, in Skylitzes’ account, threatened to kill herself if her father wouldn’t let her marry Ashot. In the Chronicle, Kosara also tells her father she would sooner die than marry anyone else.
+
+Samuel freed Ashot, gave him his daughter in marriage and sent the couple to Dyrrachium to hold the city for him. An addition to Skylitzes’ text gives this daughter’s name as Miroslava.[^jv17]
+
+### Who left court with whom?
+
+![Samuel’s daughters. Kosara in the Chronicle married Vladimir. Miroslava in the addition to Skylitzes married Ashot.](https://bogdanvuckovic.com/assets/balkan/jovan-vladimir-court-en.svg)
+
+Skylitzes confirms both marriages. The sources for the names of Samuel’s daughters appear beside them. The full tree shows Vladimir’s branch.
+
+Ashot persuaded his wife to go over to the Byzantines with him. They boarded one of the ships patrolling the coast. Ashot took with him letters from Chryselios, a nobleman of Dyrrachium who offered to hand the city over to the Byzantine emperor in exchange for titles for himself and his two sons.[^jv18]
+
+The same writer comes to Vladimir some twenty pages later. He says explicitly that Vladimir too had married a daughter of Samuel’s. He doesn’t tell us how the two met.
+
+It’s hard to untangle how much of one wedding found its way into the story of the other. It’s easier to see what Samuel gained by marrying off his daughters. One son-in-law is to hold Dyrrachium for him. He sends the other to the neighboring land. The people there already know him as their prince, and now he returns to them as the tsar’s son-in-law too.[^jv19]
+
+## How Vladimir came home
+
+Samuel died in 1014. Kosara’s brother Gavril Radomir succeeded him. He ruled for less than a year. His cousin Ivan Vladislav, the son of his father’s brother, killed him. The new tsar invited Vladimir to Prespa too.
+
+Kosara knew who had killed her brother. According to the Chronicle, she went to court first to see what awaited them there. They received her with full honors. They swore her husband would be safe. As soon as he stepped out of the church at Prespa, the chronicler tells us, soldiers beheaded him at the door. It was May 22. The year is usually given as 1016.[^jv20]
+
+In Skylitzes’ account, trouble over Dyrrachium follows immediately. The chronicler stays with Kosara.
+
+He tells how she got permission from her cousin Ivan Vladislav to take her husband’s body away from Prespa. She brought him back to Krajina, where he had kept his court, and laid him in the church of St. Mary. She became a nun, and when she died they buried her beside him.[^jv21]
+
+When I finished the family tree, I still had one name to check. I’d written Jovan Vladimir on the chart, but both Skylitzes and the chronicler call him Vladimir.
+
+More than three and a half centuries after his death, the nobleman Karl Thopia restored a church near Elbasan in what is now Albania. The inscription above the entrance tells us who the church was dedicated to. Saint Jovan Vladimir.[^jv22]
+
+I went looking for his father on a seal. I found the name Jovan above a church door.
+
+## Sources and notes
+
+[^jv1]: **Whose name is missing from the address?**
+
+    The court compilation *On Ceremonies* gives a formula for addressing individual rulers. The quotation is from the Serbian translation in volume II of *Byzantine Sources for the History of the Peoples of Yugoslavia*, pp. 77–78, following the Bonn edition, I, p. 691, lines 8–13. The order in which rulers appear in the formula tells us nothing about the order of succession or how often letters were exchanged. Here archon means ruler.
+
+    [Introduction to the passage, p. 77](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=44) · [The formula, p. 78](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=45)
+
+[^jv2]: **The city of Duklja and three other towns**
+
+    Chapter 35 of *On the Administration of the Empire*, a work produced in the circle of Constantine VII Porphyrogenitus, names towns but no prince of Duklja. I give the names as they appear in Božidar Ferjančić’s translation. I don’t assume that the sites of all three towns have been identified.
+
+    [On the people of Duklja, p. 63](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37) · [The towns, p. 64](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=38) · [Bojan Novaković, Dioclea in De administrando imperio](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=1)
+
+[^jv3]: **Where Travunija begins**
+
+    The geographical description in chapter 30 of the same work follows the coast. The positions of Bar and Ulcinj relative to the fortresses of Dyrrachium don’t give us a precise boundary. The source uses Kotor as a landmark between the two lands. The map shows the present-day coastline and lakes. The three towns from chapter 35 are left off the map.
+
+    [The coastal lands, p. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Serbian Encyclopedia, Duklja](https://srpskaenciklopedija.rs/books/slovo-d/page/duklja) · [Natural Earth, coastline](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Natural Earth, lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+
+[^jv4]: **What Skylitzes knows about Vladimir**
+
+    John Skylitzes wrote in the second half of the eleventh century. In the translation in volume III of *Byzantine Sources*, Vladimir rules Trimalia and the nearby regions of Serbia. I use Duklja in the story because that is how historians have identified his territory. Skylitzes says that Dyrrachium was quiet. He describes no agreement by which Vladimir undertook to protect the city.
+
+    [Skylitzes, p. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Continued, p. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Srđan Pirivatrić, Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Liliana Simeonova on Dyrrachium and the road to Constantinople, p. 164](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=4)
+
+[^jv5]: **Where the family story comes from**
+
+    *Gesta regum Sclavorum*, vol. I, edited and translated by Dragana Kunčer, 2009. The text known as the Chronicle survives in late copies. Scholars disagree about when the work was written and how it draws on earlier writings. The author himself refers readers to a fuller account of Vladimir in another book. He calls him a king and tells his story as the life of a saint. In time the name Zeta displaced Duklja. The change of name alone can’t tell us whether all the boundaries coincided. In the historical narrative I call Vladimir a prince.
+
+    [Chapter XXXIV, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Croatian Encyclopedia on the name Zeta](https://www.enciklopedija.hr/clanak/duklja) · [Vladimir as a child, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [The writer refers readers to another book, p. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [D. Kunčer on the manuscripts, p. 8](https://istorijskizapisi.me/wp-content/uploads/2024/04/Zapisi-2023-3-4-Dragana-Kuncer.pdf#page=2)
+
+[^jv6]: **A storm on Lake Blato**
+
+    In chapter XXXV the writer says that Miroslav’s land passed to his “brother”, without repeating the name. The destination of the journey and the sentence that follows point to Petrislav. The Latin text reads *per Blatam* and *Gazeni*. The translation gives Gazena. Later we find a church with the same dedication in Krajina. The dedication alone doesn’t establish that the two were the same building. We can’t identify either site as Vladimir’s birthplace.
+
+    [Latin text, p. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Serbian translation, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Krajina and the court, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Petrislav in the reference entry on Peter](https://leks.canu.ac.me/web/lcd.php?OID=6234)
+
+[^jv7]: **Two divisions of Zeta**
+
+    A comparison of chapters XXX and XXXIV. The first Hvalimir’s father is Prelimir. The second’s is Tugemir. The labels on the chart distinguish the two within the story. The sequence in which they appear is no proof that there were two historical rulers of that name. The places Prelimir gives the first Hvalimir are part of the chronicler’s description of the land.
+
+    [The first division, p. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [The second division, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Oblik, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [Prapratna, p. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+[^jv8]: **Kastreka and Silvester**
+
+    Chapter XXXI links Boleslav’s son to Dubrovnik through his mother. The writer calls the city Lausium and Ragusium. The chart shows Kastreka and Boleslav as the parents, with no further information about a wedding. For Legec’s branch I follow the sentence in which the author expressly calls him Krešimir’s son. Lovica and their sons belong to this account.
+
+    [Krešimir and Prelimir, p. 115](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=131) · [Latin text, p. 120](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=136) · [The escape, p. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137)
+
+[^jv9]: **Who was called back from Dubrovnik?**
+
+    Chapters XXXII–XXXIV. The writer gives the sequence Silvester, Tugemir, Hvalimir. He places the beginning of Samuel’s rule in Tugemir’s time. The lower part of the chart shows relationships checked earlier and keeps the question mark between Dobroslav and Stefan Vojislav. In chapter XXXVI Dragimir is Vladimir’s paternal uncle. In XXXVII he is Vladimir’s brother. The full tree follows the first account.
+
+    [The return and the succession, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Uncle, p. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Brother, p. 139](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=155) · [On Stefan Vojislav’s origins and the later branches](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#stefan-vojislav)
+
+[^jv10]: **Sons at their father’s wedding**
+
+    In chapter XXX Prelimir sends his sons to arrange the marriage. After the emperor dies and the župan returns, the writer tells us that four sons were born to the king. The Latin reads *Post haec Proelimiro regi nati sunt quatuor filii*. The chart shows Prehvala as Prelimir’s wife. There is no separate confirmation of who the four sons’ mother was.
+
+    [The proposal, p. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Latin text, p. 118](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=134) · [The four sons, p. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135)
+
+[^jv11]: **Which emperor died?**
+
+    The Chronicle doesn’t name the Byzantine emperor in this episode. The case for identifying him as John I Tzimiskes rests on the campaign against Bulgaria after the death of Tsar Peter. Veliki Preslav fell in 971. Tzimiskes died on January 10, 976. These dates from other sources give us a way to test the story. On their own they don’t confirm the account of Raška and Prelimir.
+
+    [Chronicle, p. 117](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=133) · [Antiquity, Into the Tsar’s residence, the capture of Preslav](https://www.cambridge.org/core/journals/antiquity/article/into-the-tsars-residence-geophysical-survey-of-the-early-medieval-bulgarian-capital-of-veliki-preslav/6830B5C47E3EBE20146F20D6691583FA) · [Croatian Encyclopedia, John I Tzimiskes](https://www.enciklopedija.hr/clanak/ivan-i-cimiskes)
+
+[^jv12]: **How long is a generation?**
+
+    This calculation tests only a literal reading of the sequence in the Chronicle, assuming we’ve identified the emperor correctly. Six people give us five intervals between the birth of a father and the birth of his son. From 976 to 1016 is forty calendar years. Divide by five and you get eight. Vladimir was already an adult when he was executed, so the time available would be even shorter. This doesn’t tell us which name or event to leave out.
+
+    [Boleslav, p. 119](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=135) · [Silvester, p. 121](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=137) · [Tugemir, Hvalimir and Petrislav, p. 123](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=139) · [Vladimir, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [The question of the date of death](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^jv13]: **The seal in an old catalog**
+
+    Gustave Schlumberger, *Sigillographie de l’Empire byzantin*, Paris, 1884, pp. 433–434, item 4. The first page gives the drawing, a description of the seal’s condition and a reading of the inscription, including the final “amen”. Only on the second page does the author suggest identifying the man as Petrislav. The story uses a public-domain reproduction of the old drawing from Wikimedia Commons. I checked both pages of the book. I haven’t verified the present condition of the lead.
+
+    [Drawing and inscription, p. 433](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=445) · [Schlumberger’s proposal, p. 434](https://archive.org/download/sigillographiede00schl/sigillographiede00schl.pdf#page=446) · [The drawing and the source of the reproduction](https://commons.wikimedia.org/wiki/File:Peter_of_Diokleia.jpg)
+
+[^jv14]: **Three different proposals**
+
+    Srđan Pirivatrić considers it likely that Peter was Petrislav. In the *Lexicon of Montenegrin Dynasties*, M. Šćekić favors the 870s and 880s for Peter’s reign. In note 47, B. Novaković reports a much earlier date for the seal itself, attributing it to N. Oikonomides. In note 9, L. Simeonova gives a late date, citing the same 2005 catalog. These two second-hand accounts disagree. I don’t count them as two independent examinations of the lead.
+
+    [Pirivatrić on Vladimir](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Šćekić on Peter](https://leks.canu.ac.me/web/lcd.php?OID=6234) · [Novaković, p. 84, note 47](https://doiserbia.nb.rs/img/doi/0584-9888/2012/0584-98881249075N.pdf#page=10) · [Simeonova, p. 164, notes 8 and 9](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=4)
+
+[^jv15]: **Why Vladimir comes down from Oblik**
+
+    Chapter XXXVI gives the župan’s offer and then, after a gap in the text, the prince’s speech. The Gospel image of the good shepherd is part of the writer’s portrayal of the saint. We can’t verify the speech as eyewitness testimony. Pirivatrić dates the campaign to around 998. The Chronicle gives no such date.
+
+    [The siege, p. 125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141) · [The offer and the surrender, p. 127](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=143) · [Dating the campaign](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg)
+
+[^jv16]: **What Kosara heard about Vladimir**
+
+    The narrator tells us that both Kosara and Samuel knew of Vladimir’s royal descent. The account of the meeting in prison and the tsar’s welcome comes from the Chronicle. Skylitzes confirms that Vladimir married a daughter of the tsar.
+
+    [The prison, p. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145) · [The wedding and the return, p. 131](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=147) · [Skylitzes, p. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68)
+
+[^jv17]: **Ashot and Miroslava**
+
+    In Skylitzes, Ashot is the son of Gregory Taronites. The name of the tsar’s daughter, Miroslava, appears in an addition by Michael of Devol. In the main text, the story of the young woman’s threat concerns Ashot. On the chart I group the couples by the sources that describe how they met.
+
+    [Fighting near Thessalonica, pp. 88–89](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=54) · [Ashot’s wedding and the addition, p. 91](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=55) · [Discussion in note 60, p. 92](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56)
+
+[^jv18]: **Letters from Dyrrachium**
+
+    According to Skylitzes, Ashot and his wife go aboard the Byzantine ships. Ashot delivers Chryselios’ offer. The rank sought for the father and two sons was that of patrikios. The commentary accompanying the translation discusses when this happened and what part Chryselios played.
+
+    [The ships, p. 92](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56) · [The letters, p. 93](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=56) · [The surrender of the city, p. 94](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=57)
+
+[^jv19]: **What the two stories have in common**
+
+    Historians have remarked on the similarity between the two episodes. Elsewhere Skylitzes speaks explicitly of Vladimir’s marriage. This neither confirms the meeting in prison nor proves that one story was copied from the other. The Serbian translation of an addition to Skylitzes gives the form Teodorita. The name Kosara in the story and the family tree comes from the Chronicle.
+
+    [Skylitzes, p. 117, addition and note 133](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [Pirivatrić on the two accounts](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Simeonova on marriage and politics, p. 165](https://canupub.me/Docs/2017/276-1000-g-Sv-J-V/1000-god.%20Sv.%20Jovana%20Vladimira%20-%2014.%20Liliana%20Simeonova.pdf#page=5)
+
+[^jv20]: **A brother murdered and a summons to Prespa**
+
+    Gavril Radomir was Samuel’s son and Ivan Vladislav the son of Samuel’s brother Aaron. The Chronicle tells of Kosara’s departure and gives the day and month of the execution. Skylitzes records the oaths, the mediation of a senior churchman and the execution. The usual date is 1016.
+
+    [Skylitzes, pp. 108–109](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=64) · [The oaths, pp. 117–118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68) · [The execution and commentary](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69) · [Kosara sets out, p. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149) · [The date, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153)
+
+[^jv21]: **Vladimir’s court and grave**
+
+    In the Chronicle, Vladimir is first buried at Prespa. The story then moves to Krajina. It’s from this account that we learn how Kosara brought the body back, became a nun and was buried beside her husband. It can’t tell us where Vladimir was born.
+
+    [Latin text, p. 136](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=152) · [Krajina, p. 137](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=153) · [Dyrrachium in Skylitzes, p. 118](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=69)
+
+[^jv22]: **From Vladimir to Jovan Vladimir**
+
+    In later devotion to the saint, the ruler bears both names. Accounts of the restoration of the church near Elbasan in the 1380s mention inscriptions in three languages. I give the name in its modern Serbian form, following the published description. The date of the inscription tells us neither what he was called as a child nor when people began to venerate him as a saint.
+
+    [Glasnik, Timișoara, 2016, p. 59](https://www.dbsr.ro/cats/02-casopisi/glasnik3/cas-glasnik3-2016.pdf#page=59) · [Srđan Pirivatrić on the monastery near Elbasan](https://srpskaenciklopedija.rs/books/slovo-v/page/vladimir-sWg) · [Vladimir in the Latin text, p. 124](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=140) · [Skylitzes, p. 117](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=68)
+
+## Where did Stefan Vojislav come from?
 
 What happened in Duklja between the death of Jovan Vladimir and the victory over the army from Dyrrachium?
 
