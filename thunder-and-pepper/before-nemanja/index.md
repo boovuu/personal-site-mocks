@@ -47,7 +47,7 @@ Towards the end of the book, one of the scribes, Gligorije, left a few lines abo
 
 In Bijelo Polje, on the River Lim, Miroslav built the Church of Saint Peter. Take a look at how the prince introduced himself in the inscription above the door.
 
-![Prince Miroslav’s inscription in Bijelo Polje. The second line reads “son of Zavida”.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png)
+![Prince Miroslav’s inscription in Bijelo Polje. The second line reads “son of Zavida”.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png?v=f237607)
 
 Bijelo Polje · Church of Saint Peter on the Lim · [Miodrag Marković, Zograf 36 (2012), p. 23, fig. 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · Detail from the page · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 

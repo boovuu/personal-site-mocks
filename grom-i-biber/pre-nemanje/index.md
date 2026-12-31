@@ -47,7 +47,7 @@ Pri kraju knjige jedan od pisara, Gligorije, ostavio je nekoliko redova o svom p
 
 U Bijelom Polju, na Limu, Miroslav je podigao crkvu Svetog Petra. Pogledaj kako se knez predstavio u natpisu iznad vrata.
 
-![Natpis kneza Miroslava u Bijelom Polju. U drugom redu piše „sin Zavidin“.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png)
+![Natpis kneza Miroslava u Bijelom Polju. U drugom redu piše „sin Zavidin“.](https://bogdanvuckovic.com/assets/balkan/deda-natpis-daeeb5e0.png?v=f237607)
 
 Bijelo Polje · Crkva Svetog Petra na Limu · [Miodrag Marković, Zograf 36 (2012), str. 23, sl. 3](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · Izdvojeno sa stranice · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
