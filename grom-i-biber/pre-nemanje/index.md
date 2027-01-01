@@ -1992,3 +1992,143 @@ Godine označavaju vesti u analima. U drugoj car saznaje da je Ljudevit ubijen L
 [Kako je Maruša tražila biber?](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/) · [Ko prvi ulazi za Božić?](https://bogdanvuckovic.com/grom-i-biber/polozajnik/) · [Ko nasleđuje slavu?](https://bogdanvuckovic.com/grom-i-biber/slava/)
 
 [Peti serijal · 39 priča · Ko je živeo oko nas?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)
+
+## Od Stefana Nemanje unazad
+
+Ovo su savremene ilustracije izrađene uz pomoć veštačke inteligencije. Za dva vladara uzor su bile freske. Kod ostalih smo iz izvora uzeli pojedinost iz priče, a lica i odeću zamislili.
+
+### [Stefan Nemanja](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-nemanja)
+
+Studenica · Po uzoru na fresku
+
+![Sedobradi monah sa kupolastom krunom drži model crkve.](https://bogdanvuckovic.com/assets/balkan/likovi/nemanja.webp)
+
+Na glavi kruna, preko ramena monaški plašt. Tako su u Studenici prikazali svog ktitora. Slika koju danas vidimo obnovljena je 1568. godine. [Jelena Erdeljan, sl. 1](https://www.engramma.it/eOS/resources/images/500/e202/e202_Erdeljan.pdf#page=8)
+
+### [Desislava](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-desislava)
+
+Dubrovnik · 1189. · Zamišljeni lik
+
+![Kneginja sa ispravom u rukama. Iza nje su dve lađe.](https://bogdanvuckovic.com/assets/balkan/likovi/desislava.webp)
+
+Ako obe lađe istrunu u dubrovačkoj luci, gubitak je Desislavin. Ako ih grad izgubi u svojoj službi, duguje joj sto perpera. [Isprava od 20. avgusta, br. 201](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=283)
+
+### [Knez Miroslav](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-miroslav)
+
+Hum · XII vek · Zamišljeni lik
+
+![Knez drži zatvorenu knjigu. Povez je zamišljen.](https://bogdanvuckovic.com/assets/balkan/likovi/miroslav.webp)
+
+U ugovoru stoji da je Miroslav knez. Ko mu je bio otac otkrio nam je pisar pri kraju jevanđelja koje je knez naručio. [Zapis u Miroslavljevom jevanđelju](https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=12)
+
+### [Zavida](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-zavida)
+
+Duklja · XII vek · Zamišljeni lik
+
+![Putnik se preko ramena osvrće prema brdima. Kojim je putem išao, ne znamo.](https://bogdanvuckovic.com/assets/balkan/likovi/zavida.webp)
+
+Stefan Prvovenčani priča da je njegov deda posle svađe s braćom morao da se skloni u Duklju. Dedi ne beleži ime. Do Zavidinog imena stižemo preko Miroslava. [Stefan Prvovenčani, Život Svetog Simeona](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html)
+
+### [Župan Vukan](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-vukan)
+
+Lipljan · XI vek · Zamišljeni lik
+
+![Župan pruža otvorenu ruku. U daljini su dve prilike.](https://bogdanvuckovic.com/assets/balkan/likovi/vukan.webp)
+
+Vukan je caru predao dvadeset talaca. Ana Komnina izdvaja dvojicu njegovih nećaka, Uroša i Stefana Vukana. Obojica su na slici, iza strica. [Ana Komnina, Aleksijada, IX](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+### [Jakvinta](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-jakvinta)
+
+Skadar · XI vek · Zamišljeni lik
+
+![Jakvinta za trpezom, sa hlebom pred sobom.](https://bogdanvuckovic.com/assets/balkan/likovi/jakvinta.webp)
+
+Ko će sutra sedeti za čijom trpezom? Dok su Bodinovi rođaci još za stolom, Jakvinta već misli na to od koga će joj sinovi zavisiti kad kralj umre. [Letopis, str. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181)
+
+### [Konstantin Bodin](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-bodin)
+
+Drač · 1081. · Zamišljeni lik
+
+![Bodin posmatra obalu ispod sebe.](https://bogdanvuckovic.com/assets/balkan/likovi/bodin.webp)
+
+Ana Komnina opisuje kako je njen otac izgubio bitku kod Drača. Po njenom sudu, Bodin je čekao da vidi ko će pobediti. Izgled šlema je pretpostavka. [Ana Komnina, Aleksijada, IV](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp)
+
+### [Kralj Mihailo](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-mihailo)
+
+Ston · XI vek · Po uzoru na fresku
+
+![Vladar s ravnom krunom i plaštom ukrašenim rombovima nosi model crkve.](https://bogdanvuckovic.com/assets/balkan/likovi/mihailo.webp)
+
+Na zidu crkve u Stonu kralj drži model crkve. Po njemu su ovde nacrtani kruna i plašt. Da li je na fresci baš Bodinov otac Mihailo, još je otvoreno pitanje. [Freske u Stonu, Cvito Fisković](https://hrcak.srce.hr/en/clanak/240186)
+
+### [Stefan Vojislav](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-vojislav)
+
+Prapratna · XI vek · Zamišljeni lik
+
+![Vojislav kraj konja, s uzdom u ruci.](https://bogdanvuckovic.com/assets/balkan/likovi/vojislav.webp)
+
+Gojislav je oborio čoveka s konja pa tek po glasu prepoznao oca. Letopis oca zove Dobroslav. Vizantijski pisci pobednika nad carskom vojskom znaju kao Stefana Vojislava. [Letopis, str. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+### [Katakalon](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-katakalon)
+
+Dubrovački strateg · XI vek · Zamišljeni lik
+
+![Dubrovački strateg podiže ruku. Iza njega je brod.](https://bogdanvuckovic.com/assets/balkan/likovi/katakalon.webp)
+
+Na Katakalonov znak ljudi s brodova trebalo je da uhvate Vojislava. U zasedi su čekali i Vojislavljevi ljudi. [Kekavmen, Saveti i priče](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116)
+
+### [Jovan Vladimir](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-vladimir)
+
+Prespa · 1016. · Zamišljeni lik
+
+![Vladimir drži mali drveni krst.](https://bogdanvuckovic.com/assets/balkan/likovi/vladimir.webp)
+
+Car mu je kao jemstvo poslao zlatan krst. Vladimir je, kaže letopisac, tražio drveni. Na takvom je Hristos raspet. Oblik krsta na crtežu je zamišljen. [Letopis, str. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149)
+
+### [Kosara](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-kosara)
+
+Prespa · oko 1000. · Zamišljeni lik
+
+![Kosara nosi plitku posudu s vodom i platno.](https://bogdanvuckovic.com/assets/balkan/likovi/kosara.webp)
+
+Po Letopisu, Kosara je sa sluškinjama pošla da zarobljenicima opere glave i noge. Tako počinje priča o njenom susretu s Vladimirom. Skilica potvrđuje brak, a o susretu ćuti. [Letopis, str. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145)
+
+### [Petrislav](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-petrislav)
+
+Skadarsko jezero · X vek · Zamišljeni lik
+
+![Petrislav gleda preko jezera. Prizor je zamišljen.](https://bogdanvuckovic.com/assets/balkan/likovi/petrislav.webp)
+
+Na lađi je bio Petrislavljev brat Miroslav. Ko je posle brodoloma nasledio njegovu zemlju? Letopis kaže samo da je to bio brat. Po sledećoj rečenici sudimo da je posredi Petrislav. [Letopis, str. 123–125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141)
+
+### [Časlav](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-caslav)
+
+Iz Preslava · X vek · Zamišljeni lik
+
+![Časlav na putu, sa četvoricom pratilaca.](https://bogdanvuckovic.com/assets/balkan/likovi/caslav.webp)
+
+Koliko ih je krenulo iz Preslava? Ako je verovati carigradskom spisu, Časlav i još četvorica. Pisac ne kaže kako su se zvali. [O upravljanju carstvom, gl. 32](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=34)
+
+### [Strojimir](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-strojimir)
+
+IX vek · Zamišljeni lik
+
+![Muškarac drži o koncu mali zlatni pečatnjak s alkicom. Pečatnjak se vidi sa strane.](https://bogdanvuckovic.com/assets/balkan/likovi/strojimir.webp)
+
+U zlato je urezano Strojimirovo ime. Titule nema. Da li je pečatnjak pripadao baš Časlavljevom dedi ili nekom njegovom imenjaku, ne znamo. [Tibor Živković, Zlatni pečat Strojimira](https://www.iib.ac.rs/assets/files/IC55%282007%29-T.Zivkovic-TheGoldenSealOfStroimir.pdf#page=5)
+
+### [Vlastimir](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-vlastimir)
+
+Travunija · IX vek · Zamišljeni lik
+
+![Iza Vlastimira stoje njegova ćerka i Krajina.](https://bogdanvuckovic.com/assets/balkan/likovi/vlastimir.webp)
+
+Za mladoženju znamo i kako se zvao i čiji je bio sin. Bio je to Krajina, sin župana Beloja. Nevesta je u istom spisu ostala samo Vlastimirova kći. [O upravljanju carstvom, gl. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37)
+
+### [Ljudevit](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#portret-ljudevit)
+
+Sisak · 822. · Zamišljeni lik
+
+![Ljudevit na putu kroz rečni predeo.](https://bogdanvuckovic.com/assets/balkan/likovi/ljudevit.webp)
+
+U analima piše iz kog je grada Ljudevit pobegao. Ime grada u kojem ga je dočekao jedan od srpskih prvaka već ne znamo. Zato je iza njega ostala samo reka. [Franački kraljevski anali, 822.](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00177.jpg)

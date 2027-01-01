@@ -1992,3 +1992,143 @@ The years are the dates of the entries in the annals. In the second, the emperor
 [How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Who inherits the slava?](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · A family’s patron-saint feast
 
 [Series five · 39 stories · Who lived around us?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)
+
+## Before Stefan Nemanja
+
+These are modern illustrations made with the help of artificial intelligence. We based two rulers’ portraits on frescoes. For the others, we took a detail from each story’s sources and imagined the faces and clothing.
+
+### [Stefan Nemanja](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-nemanja)
+
+Studenica · Based on a fresco
+
+![A gray-bearded monk wearing a domed crown holds a model of a church.](https://bogdanvuckovic.com/assets/balkan/likovi/nemanja.webp)
+
+A crown on his head, a monk’s cloak over his shoulders. That’s how the fresco at Studenica shows the monastery’s founder. The painting we see today was restored in 1568. [Jelena Erdeljan, fig. 1](https://www.engramma.it/eOS/resources/images/500/e202/e202_Erdeljan.pdf#page=8)
+
+### [Desislava](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-desislava)
+
+Dubrovnik · 1189 · Imagined likeness
+
+![The princess holds a document in her hands. Two ships are visible behind her.](https://bogdanvuckovic.com/assets/balkan/likovi/desislava.webp)
+
+If both ships rot in Dubrovnik’s harbor, Desislava bears the loss. If the city loses the ships in its service, it owes her a hundred perpers. [Document dated August 20, no. 201](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=283)
+
+### [Prince Miroslav](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-miroslav)
+
+Hum · 12th century · Imagined likeness
+
+![The prince holds a closed book. We’ve imagined the binding.](https://bogdanvuckovic.com/assets/balkan/likovi/miroslav.webp)
+
+The treaty calls Miroslav a prince. Near the end of the Gospel book the prince commissioned, a scribe tells us who Miroslav’s father was. [Scribe’s note in the Miroslav Gospel](https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=12)
+
+### [Zavida](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-zavida)
+
+Duklja · 12th century · Imagined likeness
+
+![A traveler looks back over his shoulder toward the hills. We don’t know which route he took.](https://bogdanvuckovic.com/assets/balkan/likovi/zavida.webp)
+
+Stefan the First-Crowned tells how his grandfather had to take refuge in Duklja after a quarrel with his brothers. He never names his grandfather. It’s through Miroslav that we learn Zavida’s name. [Stefan the First-Crowned, Life of Saint Simeon](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html)
+
+### [Župan Vukan](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-vukan)
+
+Lipljan · 11th century · Imagined likeness
+
+![The župan holds out an open hand. Two figures stand in the distance.](https://bogdanvuckovic.com/assets/balkan/likovi/vukan.webp)
+
+Vukan handed twenty hostages over to the emperor. Anna Komnene singles out two of Vukan’s nephews, Uroš and Stefan Vukan. In the picture they stand behind their uncle. [Anna Komnene, The Alexiad, Book IX](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad09.asp)
+
+### [Jakvinta](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-jakvinta)
+
+Shkodër · 11th century · Imagined likeness
+
+![Jakvinta sits at the table with bread in front of her.](https://bogdanvuckovic.com/assets/balkan/likovi/jakvinta.webp)
+
+Who’ll be sitting at whose table tomorrow? Bodin’s relatives are still at the table, but Jakvinta is already wondering who her sons will depend on when the king dies. [Chronicle, p. 165](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=181)
+
+### [Constantine Bodin](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-bodin)
+
+Dyrrachium · 1081 · Imagined likeness
+
+![Bodin looks down at the coast.](https://bogdanvuckovic.com/assets/balkan/likovi/bodin.webp)
+
+Anna Komnene describes how her father lost the Battle of Dyrrachium. In her view, Bodin was waiting to see who would win. We can only guess what his helmet looked like. [Anna Komnene, The Alexiad, Book IV](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp)
+
+### [King Mihailo](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-mihailo)
+
+Ston · 11th century · Based on a fresco
+
+![A ruler in a flat-topped crown and a diamond-patterned cloak carries a model of a church.](https://bogdanvuckovic.com/assets/balkan/likovi/mihailo.webp)
+
+On a church wall in Ston, a king holds a model of a church. We based the crown and cloak in this portrait on the ones he wears. Whether the king in the fresco is Bodin’s father Mihailo is still an open question. [Cvito Fisković, The Frescoes of Ston](https://hrcak.srce.hr/en/clanak/240186)
+
+### [Stefan Vojislav](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-vojislav)
+
+Prapratna · 11th century · Imagined likeness
+
+![Vojislav stands beside a horse, reins in hand.](https://bogdanvuckovic.com/assets/balkan/likovi/vojislav.webp)
+
+Gojislav knocked a man off his horse. Only when he heard the man’s voice did he recognize his father. The Chronicle calls his father Dobroslav. Byzantine writers knew the man who defeated the imperial army as Stefan Vojislav. [Chronicle, p. 151](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=167)
+
+### [Katakalon](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-katakalon)
+
+Strategos of Dubrovnik · 11th century · Imagined likeness
+
+![The military commander of Dubrovnik raises his hand. A ship is visible behind him.](https://bogdanvuckovic.com/assets/balkan/likovi/katakalon.webp)
+
+At Katakalon’s signal, the men aboard the ships were to seize Vojislav. Vojislav’s own men were lying in wait too. [Kekaumenos, Advice and Stories](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=116)
+
+### [Jovan Vladimir](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-vladimir)
+
+Prespa · 1016 · Imagined likeness
+
+![Vladimir holds a small wooden cross.](https://bogdanvuckovic.com/assets/balkan/likovi/vladimir.webp)
+
+The tsar sent Vladimir a gold cross as a pledge. Vladimir asked for a wooden one, the chronicler tells us. Christ had been crucified on a wooden cross. We’ve imagined the shape of the cross in the drawing. [Chronicle, p. 133](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=149)
+
+### [Kosara](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-kosara)
+
+Prespa · c. 1000 · Imagined likeness
+
+![Kosara carries a shallow bowl of water and a cloth.](https://bogdanvuckovic.com/assets/balkan/likovi/kosara.webp)
+
+According to the Chronicle, Kosara went with her maids to wash the prisoners’ heads and feet. That’s how the story of her meeting with Vladimir begins. Skylitzes confirms the marriage but says nothing about how they met. [Chronicle, p. 129](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=145)
+
+### [Petrislav](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-petrislav)
+
+Lake Skadar · 10th century · Imagined likeness
+
+![Petrislav looks out across the lake. The scene is imagined.](https://bogdanvuckovic.com/assets/balkan/likovi/petrislav.webp)
+
+Petrislav’s brother Miroslav was aboard the ship. Who inherited Miroslav’s lands after the shipwreck? The Chronicle says only that it was his brother. The next sentence suggests it was Petrislav. [Chronicle, pp. 123–125](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=141)
+
+### [Časlav](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-caslav)
+
+From Preslav · 10th century · Imagined likeness
+
+![Časlav on the road with four companions.](https://bogdanvuckovic.com/assets/balkan/likovi/caslav.webp)
+
+How many set out from Preslav? If the account from Constantinople is to be believed, Časlav and four others. The author doesn’t name the other four. [On the Administration of the Empire, ch. 32](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=34)
+
+### [Strojimir](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-strojimir)
+
+9th century · Imagined likeness
+
+![A man holds a small gold seal on a cord. The seal and its little loop are seen from the side.](https://bogdanvuckovic.com/assets/balkan/likovi/strojimir.webp)
+
+Strojimir’s name is engraved in the gold. There’s no title. We don’t know whether the seal belonged to Časlav’s grandfather or to someone else of the same name. [Tibor Živković, The Golden Seal of Stroimir](https://www.iib.ac.rs/assets/files/IC55%282007%29-T.Zivkovic-TheGoldenSealOfStroimir.pdf#page=5)
+
+### [Vlastimir](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-vlastimir)
+
+Travunija · 9th century · Imagined likeness
+
+![Vlastimir’s daughter and Krajina stand behind him.](https://bogdanvuckovic.com/assets/balkan/likovi/vlastimir.webp)
+
+We know the groom’s name and who his father was. He was Krajina, son of Župan Beloje. In the same account, the bride is simply Vlastimir’s daughter. [On the Administration of the Empire, ch. 34](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=37)
+
+### [Ljudevit](https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/#portret-ljudevit)
+
+Sisak · 822 · Imagined likeness
+
+![Ljudevit travels through a riverside landscape.](https://bogdanvuckovic.com/assets/balkan/likovi/ljudevit.webp)
+
+The annals name the town Ljudevit fled from. We don’t know the name of the town where one of the Serb leaders took him in. That’s why all you see behind him is the river. [Royal Frankish Annals, 822](https://www.dmgh.de/mgh_ss_rer_germ_6/img/150/mgh_ss_rer_germ_6_00177.jpg)
