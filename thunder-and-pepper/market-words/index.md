@@ -233,3 +233,5 @@ We read Maruša’s words in a published transcription. Nella Lonza drew on Dubr
 ## Earlier series
 
 [Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Who inherits the slava?](https://bogdanvuckovic.com/thunder-and-pepper/slava/)
+
+[Series five · 39 stories · Who lived around us?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)

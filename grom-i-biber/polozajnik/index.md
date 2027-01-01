@@ -202,3 +202,5 @@ Među balkanskim izvorima koje smo pregledali iz vremena pre doseljavanja Sloven
 ## Prvi serijal
 
 [Ko nasleđuje slavu?](https://bogdanvuckovic.com/grom-i-biber/slava/) · [Kako je kumov hleb stigao u drugu kuću](https://bogdanvuckovic.com/grom-i-biber/slava/#kum)
+
+[Peti serijal · 39 priča · Ko je živeo oko nas?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)

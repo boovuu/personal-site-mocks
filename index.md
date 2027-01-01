@@ -139,6 +139,10 @@ What did the Slavs bring to the Balkans, and what did they find here? I look for
 
 [Ko je bio pre Nemanje? (13 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/)
 
+[Who lived around us? (Series five · 39 stories)](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)
+
+[Ko je živeo oko nas? (Peti serijal · 39 priča)](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)
+
 ## D.I.C.E.
 
 When I get stuck on a creative problem, I can ask AI for ten new ideas and get ten versions of the one I’m stuck on. I built D.I.C.E. to help me spot what I’ve missed and suggest one thing I can try right away.

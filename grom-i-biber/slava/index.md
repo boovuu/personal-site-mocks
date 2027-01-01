@@ -605,3 +605,5 @@ U celoj toj zdravici najviše mi se dopada što se čovek setio da i duž puta k
 U belešci iz Temnića objavljenoj 1877. izričito piše da se s imanjem prima i krsno ime. Iz starijih isprava znamo ko je dužan da pominje roditelja ili ktitora. Još tražim srednjovekovnu ispravu u kojoj piše čiju slavu novi domaćin preuzima s kućom.
 
 [Original](https://bogdanvuckovic.com/grom-i-biber/slava/)
+
+[Peti serijal · 39 priča · Ko je živeo oko nas?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)

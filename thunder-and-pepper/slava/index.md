@@ -603,3 +603,5 @@ What I love most about that toast is that someone thought to wish for flowers al
 An account from Temnić published in 1877 says explicitly that an heir takes on the slava of the person who left them the property. The older documents tell us who had to commemorate a parent or a founder. What I’m still looking for is a medieval deed that tells us whose slava the new owner had to celebrate.
 
 [Original](https://bogdanvuckovic.com/thunder-and-pepper/slava/)
+
+[Series five · 39 stories · Who lived around us?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)

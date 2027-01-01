@@ -1990,3 +1990,5 @@ The years are the dates of the entries in the annals. In the second, the emperor
 ## Earlier series
 
 [How did Maruša ask for pepper?](https://bogdanvuckovic.com/thunder-and-pepper/market-words/) · [Who comes in first on Christmas Day?](https://bogdanvuckovic.com/thunder-and-pepper/first-visitor/) · [Who inherits the slava?](https://bogdanvuckovic.com/thunder-and-pepper/slava/) · A family’s patron-saint feast
+
+[Series five · 39 stories · Who lived around us?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)

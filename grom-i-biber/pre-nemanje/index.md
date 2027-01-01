@@ -1990,3 +1990,5 @@ Godine označavaju vesti u analima. U drugoj car saznaje da je Ljudevit ubijen L
 ## Prethodni serijali
 
 [Kako je Maruša tražila biber?](https://bogdanvuckovic.com/grom-i-biber/reci-na-pijaci/) · [Ko prvi ulazi za Božić?](https://bogdanvuckovic.com/grom-i-biber/polozajnik/) · [Ko nasleđuje slavu?](https://bogdanvuckovic.com/grom-i-biber/slava/)
+
+[Peti serijal · 39 priča · Ko je živeo oko nas?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)
