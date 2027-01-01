@@ -1465,3 +1465,5 @@ Zamišljeni prizor · Pre Rimljana
 Kod ostataka Dijaninog hrama pronađeni su komadi posuđa iz kasnog bronzanog doba. Ženu koja oblikuje posudu smo zamislili. Ne znamo ko je to radio.
 
 [C. Sfameni i saradnici, Doclea in Late Antiquity, pasus posle slike 3 i beleške 4–6](https://epublishing.efa.gr/haemus/en/article/download/23/29?inline=1#figure03) · [Gde je bila Duklja pre Duklje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gradine)
+
+[I Marko slavi Đurđevdan · Šesti serijal · 4 priče](https://bogdanvuckovic.com/grom-i-biber/marko-kraljevic/)

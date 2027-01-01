@@ -142,6 +142,8 @@ What did the Slavs bring to the Balkans, and what did they find here? I look for
 [Who lived around us? (Series five · 39 stories)](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/)
 
 [Ko je živeo oko nas? (Peti serijal · 39 priča)](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/)
+[Marko celebrates St George’s Day too (Series six · 4 stories)](https://bogdanvuckovic.com/thunder-and-pepper/marko-kraljevic/)
+[I Marko slavi Đurđevdan (Šesti serijal · 4 priče)](https://bogdanvuckovic.com/grom-i-biber/marko-kraljevic/)
 
 ## D.I.C.E.
 
