@@ -81,7 +81,7 @@ Thessalonica lies on the Aegean. Mount Haemus is far to the north-east. The upri
 
 The sources disagree on the sequence of events in 1185 and 1186. We read about the levy and the insult in a Byzantine account. We don’t know how the brothers would have explained their intentions. The names given to the communities can’t tell us where each rebel came from.
 
-- [P. T. Bara, Eustathios and the siege of Thessalonica, section 2.4](https://www.etd.ceu.edu/2013/bara_peter-tamas.pdf#page=22)
+- [P. T. Bara, Eustathios and the siege of Thessalonica, section 2.4](https://openresearch.ceu.edu/bitstreams/f5ad8db3-9956-40d3-a603-deb69e175ca0/download#page=22)
 - [P. Stephenson, Byzantium’s Balkan Frontier, pp. 289–293, drawing on Choniates](https://www.cristoraul.org/BYZANTIUM/Byzantine-Balkan-Frontier.pdf#page=303)
 - [I. Komatina, the king of Sicily and Dubrovnik, pp. 16–18](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=8)
 - [Via Egnatia, Strabo’s description of the road](https://www.livius.org/articles/place/via-egnatia)
@@ -1001,3 +1001,467 @@ Finds from different periods confirm that people used this site long before the 
 - [L. Alberti, finds on both hills, pp. 27–28](https://www.archcalc.cnr.it/indice/Suppl_11/03_Alberti.pdf#page=9)
 - [C. Sfameni and colleagues, Doclea in Late Antiquity, paragraph after fig. 3 and notes 4–6](https://epublishing.efa.gr/haemus/en/article/download/23/29?inline=1#figure03)
 - [Č. Marković, the suggestion that the centre of the community moved, Leksikon arheologije Crne Gore (Lexicon of Montenegrin archaeology)](https://leks.canu.ac.me/web/arhcg.php?OID=6698)
+
+## Illustrations from the stories
+
+These are modern illustrations made with the help of artificial intelligence. The sources alongside them tell us about the people, events and objects. We’ve imagined the faces, clothing and scenes.
+
+### [Ban Kulin](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-kulin)
+
+Imagined scene · 1189
+
+![The ban holds the charter.](https://bogdanvuckovic.com/assets/balkan/likovi5/kulin.webp)
+
+Kulin promises the people of Dubrovnik they can stop wherever they like. What if someone wants to give him a gift along the way? The charter says it must be given freely.
+
+[Ban Kulin’s charter, text on the website of the Faculty of Law in Sarajevo](https://pfsa.unsa.ba/pf/wp-content/uploads/2026/10/Povelja_Kulina_bana_1189.pdf#page=1) · [Nine days in August](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1189)
+
+### [Prince Miroslav](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-miroslav)
+
+Imagined scene · 1186
+
+![The prince holds a closed book. We’ve imagined the binding.](https://bogdanvuckovic.com/assets/balkan/likovi5/miroslav.webp)
+
+The book he’s holding is the Miroslav Gospel. The treaty of 1186 tells us what peace with Dubrovnik meant for the people he ruled.
+
+[Latin text, Porčić, no. 1, lines 1–14](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=131) · [Where is a man from Hum allowed to shop?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1186)
+
+### [Archbishop Eustathios](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-evstatije)
+
+Imagined scene · 1185–86
+
+![Eustathios writes. Behind him the city walls rise along the shore.](https://bogdanvuckovic.com/assets/balkan/likovi5/evstatije.webp)
+
+What was the fall of Thessalonica like for those inside the walls? One of the men the Normans found there would write a book about it.
+
+[P. T. Bara, Eustathios and the siege of Thessalonica, section 2.4](https://openresearch.ceu.edu/bitstreams/f5ad8db3-9956-40d3-a603-deb69e175ca0/download#page=22) · [One king in two cities](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1185)
+
+### [Constantine Bodin](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-bodin)
+
+Imagined scene · 1081
+
+![Bodin looks towards the shore. We’ve imagined the shape of his helmet.](https://bogdanvuckovic.com/assets/balkan/likovi5/bodin.webp)
+
+Bodin withdrew. The idea that he was waiting to see who would win comes from Anna Komnene, daughter of the emperor who lost the battle that day.
+
+[Anna Komnene, Alexiad IV, passage on the battle near Durrës](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp) · [The king who stayed out of the fight](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1081)
+
+### [Nikephoros Basilakes](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-vasilakije)
+
+Imagined scene · 1078
+
+![Basilakes holds a helmet under his arm. The lake lies in the distance.](https://bogdanvuckovic.com/assets/balkan/likovi5/vasilakije.webp)
+
+He arrived in Ohrid as an imperial governor. He meant to leave as emperor. The archbishop stood in his way.
+
+[The Continuator of John Skylitzes, in Byzantine Sources III, p. 186, note 43](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=103) · [Four names in one army](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1078)
+
+### [Basil II](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-vasilije)
+
+Imagined scene · 1018
+
+![The emperor stands over a chest of gold coins and cloth.](https://bogdanvuckovic.com/assets/balkan/likovi5/vasilije.webp)
+
+Skylitzes doesn’t say here what became of the pearls. He does tell us that the emperor used the gold coins from the treasury in Ohrid to pay his troops.
+
+[John Skylitzes, Byzantine Sources III, pp. 128–130, notes 166–176](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=74) · [Who got the emperor’s gold?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#1018)
+
+### [A Narentine with an oar](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-neretljanin)
+
+Imagined scene · c. 950
+
+![An older man carries an oar. A boat floats behind him.](https://bogdanvuckovic.com/assets/balkan/likovi5/neretljanin.webp)
+
+The writer in Constantinople says that two Narentine districts had ships. We can only imagine what one of the oarsmen looked like.
+
+[On the Administration of the Empire, chapter 30, Byzantine Sources II, pp. 34–35](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Where does Croatia begin?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#950)
+
+### [Prince Zaharija](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-zaharija)
+
+Imagined scene · c. 924
+
+![A rider looks back. We don’t know which route Zaharija took.](https://bogdanvuckovic.com/assets/balkan/likovi5/zaharija.webp)
+
+Twice the account mentions people fleeing to Croatia. The prince went first. When the Bulgarians began taking people away to Bulgaria, some escaped to Croatia too.
+
+[On the Administration of the Empire, chapter 32, Byzantine Sources II, pp. 56–58, note 189](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=34) · [Where did Zaharija flee?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#924)
+
+### [Asparukh](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-asparuh)
+
+Imagined scene · c. 681
+
+![Asparukh holds the reins beside a broad river.](https://bogdanvuckovic.com/assets/balkan/likovi5/asparuh.webp)
+
+When Asparukh’s men crossed the Danube, Slavs were already living near present-day Varna. Theophanes also tells us where the Bulgars resettled some of them.
+
+[F. Curta, The Making of the Slavs, passage on Theophanes and Varna](https://s3.amazonaws.com/arena-attachments/2735566/36fe75caa519b7645dd2191808522bb7.pdf?1537391013=#page=131) · [Who was there when Asparukh arrived?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#681)
+
+### [Kouver](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-kuver)
+
+Imagined scene · 680s
+
+![Kouver gestures with one hand. A line of travellers follows in the distance.](https://bogdanvuckovic.com/assets/balkan/likovi5/kuver.webp)
+
+Kouver arranged for his people to get grain. Their hosts told them how close they were to Thessalonica. That was when the group began to split up.
+
+[Going to the Drougoubitai for grain, p. 213 and notes 58–60a](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=118) · [How much further to Thessalonica?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#kuver)
+
+### [Grain for Thessalonica](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-zito)
+
+Imagined scene · 670s
+
+![A woman pours grain into a sieve. A ship lies offshore.](https://bogdanvuckovic.com/assets/balkan/likovi5/zito.webp)
+
+We know why the people of Thessalonica sailed to Thessaly and who supplied the grain. We can only imagine who met them on the shore.
+
+[The return with grain, pp. 206–207, no. 96](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=115) · [Going to the Slavs for grain](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#solun)
+
+### [Nemesion](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-nemesion)
+
+Imagined scene · 602
+
+![Nemesion holds a folded letter to his chest.](https://bogdanvuckovic.com/assets/balkan/likovi5/nemesion.webp)
+
+If Paul says he took only his own belongings from the bishop’s house, find out whose they really were. Those were the instructions Nemesion carried.
+
+[Gregory the Great, Letters XII, 30 and 31 in this edition, Latin text](https://la.wikisource.org/wiki/Epistolae_(Gregorius_Magnus)/XII) · [Who threw the bishop out of his house?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#602)
+
+### [A woman from the area around Durrës](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-drac)
+
+Imagined scene · 548
+
+![A woman holding a spindle turns towards the shore.](https://bogdanvuckovic.com/assets/balkan/likovi5/drac.webp)
+
+Procopius mentions the people of Durrës. We’ve imagined one of them, a woman whose spindle falls still for a moment.
+
+[Procopius, Gothic War III, 29, in Byzantine Sources I, pp. 38–39](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=31) · [As far as the people around Durrës](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#548)
+
+### [Anastasius I](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-anastasije)
+
+Imagined scene · 491
+
+![Anastasius in profile, wearing a diadem and holding a scroll.](https://bogdanvuckovic.com/assets/balkan/likovi5/anastasije.webp)
+
+Staying in Durrës would tell us where he was born. To see how he became emperor, we have to follow him to Constantinople.
+
+[Anastasius I, his birthplace and election as emperor, Croatian Encyclopaedia](https://www.enciklopedija.hr/clanak/anastazije-i) · [A man from Durrës](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#491)
+
+### [Sidimund](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-sidimund)
+
+Imagined scene · c. 479
+
+![Sidimund speaks from a doorway.](https://bogdanvuckovic.com/assets/balkan/likovi5/sidimund.webp)
+
+Sidimund told his neighbours the Goths were coming with the emperor’s blessing. He left out who’d asked him to tell them that.
+
+[J. B. Bury, History of the Later Roman Empire I, XII, text accompanying notes 104–105](https://penelope.uchicago.edu/Thayer/e/roman/texts/secondary/burlat/12%2A.html) · [The man Durrës trusted](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#479)
+
+### [A merchant from Viminacium](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-trgovac)
+
+Imagined scene · 448/449
+
+![A well-dressed man raises his hand in greeting.](https://bogdanvuckovic.com/assets/balkan/likovi5/trgovac.webp)
+
+Priscus was startled when this man greeted him in Greek. From his clothes and haircut, he’d never have taken him for one of the captives from the empire.
+
+[Priscus, fragment 8, Byzantine Sources I, pp. 15–16](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=19) · [How come you speak Greek?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#prisk)
+
+### [Priscus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-prisk)
+
+Imagined scene · 448/449
+
+![Priscus looks into a cup. A bowl of millet sits in front of him.](https://bogdanvuckovic.com/assets/balkan/likovi5/prisk.webp)
+
+Priscus wrote down the names of two drinks on his journey. The envoys were served medos. Their servants carried kamon, a drink made from barley.
+
+[Priscus and the editors’ interpretation, Byzantine Sources I, p. 15, notes 19–20](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=19) · [What did they pour instead of wine?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#medos)
+
+### [Constantius](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-konstancije)
+
+Imagined scene · c. 441
+
+![Constantius holds a gold vessel wrapped in cloth.](https://bogdanvuckovic.com/assets/balkan/likovi5/konstancije.webp)
+
+The scribe knew whose ransom the gold was to pay. Everything depended on whether the bishop survived the fall of the city.
+
+[Priscus, the arrangement during the siege, Byzantine Sources I, pp. 9–10](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=16) · [Who was the gold for?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#441)
+
+### [A menorah in the plaster](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-stobi)
+
+Based on an archaeological find · c. 400
+
+![The incised menorah and mosaic tiles shown together.](https://bogdanvuckovic.com/assets/balkan/likovi5/stobi.webp)
+
+Beneath the church floor, archaeologists found a mosaic. On the wall they spotted a much smaller clue. Someone had scratched a seven-branched lampstand into the plaster.
+
+[National Institution Stobi, the excavations, the menorah and Alexander’s inscription](https://stobi.mk/en/stobi-2/the-city/the-synagogue-basilica/) · [Beneath the church floor](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#stobi)
+
+### [Jerome of Stridon](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-jeronim)
+
+Imagined scene · c. 392
+
+![Jerome pauses over an open book.](https://bogdanvuckovic.com/assets/balkan/likovi5/jeronim.webp)
+
+Jerome saved his own entry for the end of his book on distinguished writers. Only then did he tell his readers whose son he was and where he was born.
+
+[Jerome, On Illustrious Men, chapter 135, the last in the book](https://www.newadvent.org/fathers/2708.htm) · [Where was Stridon?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#stridon)
+
+### [Crossing the Danube](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-dunav)
+
+Imagined scene · 376–378
+
+![A woman in a boat clutches a bundle.](https://bogdanvuckovic.com/assets/balkan/likovi5/dunav.webp)
+
+Ammianus says people were ferried across even at night. There’s no individual account of the woman in this boat or what she took with her.
+
+[Ammianus Marcellinus, Roman History XXXI, 4–5 and 12–13](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31%2A.html) · [Who opened the way across the Danube?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#376)
+
+### [Galerius](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-galerije)
+
+Imagined scene · 311
+
+![Galerius wears a laurel wreath and rests a hand on a document.](https://bogdanvuckovic.com/assets/balkan/likovi5/galerije.webp)
+
+An imperial edict of 311 allowed Christians to gather again. In return, the emperor asked them to pray for him too.
+
+[Lactantius, the edict and the release from prison, chs. 34–35](https://www.newadvent.org/fathers/0705.htm) · [Who should Donatus pray for?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#311)
+
+### [Romula](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-romula)
+
+Imagined scene · c. 303
+
+![Romula holds out a shallow dish of meat.](https://bogdanvuckovic.com/assets/balkan/likovi5/romula.webp)
+
+Who fasted while the others feasted? Lactantius tells us. He was a Christian who had little good to say about Galerius’s mother.
+
+[Lactantius, the origins and feasts of Galerius’s mother, chs. 9 and 11](https://www.newadvent.org/fathers/0705.htm) · [Who ate at Romula’s table?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#romula)
+
+### [Claudius Tiberius Polycharmus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-poliharm)
+
+Imagined scene · 2nd–3rd centuries
+
+![Polycharmus looks up at a tiled roof.](https://bogdanvuckovic.com/assets/balkan/likovi5/poliharm.webp)
+
+His heirs had the right to use the upstairs rooms. They also had to look after the roof tiles above them. Both provisions fit on a single column.
+
+[Polycharmus’s deed of gift, translation of the Greek inscription, no. 46](https://philipharland.com/greco-roman-associations/46-donation-of-a-judean-synagogue/) · [Who fixes the roof?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#poliharm)
+
+### [Marcus Flavius Balbinus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-balbin)
+
+Imagined scene · Doclea
+
+![An imagined gilded statue of fifteen-year-old Balbinus on horseback.](https://bogdanvuckovic.com/assets/balkan/likovi5/balbin.webp)
+
+The city council voted to put up a monument. His parents paid extra for the gilding. We can only imagine what the statue looked like.
+
+[Munro et al., On the Roman Town of Doclea, pp. 38–41, especially inscription 23](https://tpsalomonreinach.mom.fr/files/original/a106dce5decef6401e5ee0163d79c617cc983f40.pdf#page=43) · [Fifteen years](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#dokleja)
+
+### [Gaius, son of Epicadus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-gaj)
+
+Imagined scene · 1st–2nd centuries CE
+
+![Gaius rests a hand on a stone slab.](https://bogdanvuckovic.com/assets/balkan/likovi5/gaj.webp)
+
+Gaius had already set aside money for the monument. His sons added some of their own. All four sons’ names survive on the stone.
+
+[Gaius’ inscription, Heidelberg, HD029751, ILJug 1853](https://edh.ub.uni-heidelberg.de/edh/inschrift/HD029751) · [Four names on a father’s grave](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gaj)
+
+### [Temeia, daughter of Glavus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-temeja)
+
+Imagined scene · 1st–2nd centuries CE
+
+![Temeia beside a stone slab.](https://bogdanvuckovic.com/assets/balkan/likovi5/temeja.webp)
+
+Her son Epicadus had his mother’s name carved on the monument, along with her father’s. That’s how we know the name of his maternal grandfather.
+
+[Agirrus, Temeia and their son Epicadus, Heidelberg, HD029748, ILJug 1852](https://edh.ub.uni-heidelberg.de/edh/inschrift/HD029748) · [What was the mother’s name?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#temeja)
+
+### [The son of Plassus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-talanio)
+
+Imagined scene · 1st century CE
+
+![A soldier of the Fifth Cohort of Dalmatians holds a helmet.](https://bogdanvuckovic.com/assets/balkan/likovi5/talanio.webp)
+
+It’s easy to read the father’s name. So little of the soldier’s own name survives that the reading ‘Talanio’ still comes with a question mark.
+
+[O. Pelcer-Vujačić, Latin inscription and interpretation of the word Docleas, p. 71](https://istorijskizapisi.me/wp-content/uploads/2021/01/O-Pelcer-Vujacic-Prilog-proucavanju-ilirskog-identiteta-u.pdf#page=3) · [Whose son was buried on the Rhine?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#majnc)
+
+### [Pliny the Elder](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-plinije)
+
+Imagined scene · 1st century CE
+
+![Pliny sits before a wheel of cheese and a pair of writing tablets.](https://bogdanvuckovic.com/assets/balkan/likovi5/plinije.webp)
+
+For one cheese, Pliny tells us what kind of milk went into it. For Docleate cheese, he tells us where it came from. We’ve had to imagine its shape.
+
+[Pliny the Elder, Natural History XI, 240–241, the passage on cheeses](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/11%2A.html#240) · [What was their cheese called in Rome?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#sir)
+
+### [Octavian](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-oktavijan)
+
+Imagined scene · 35–33 BCE
+
+![The young Octavian holds a closed pair of writing tablets.](https://bogdanvuckovic.com/assets/balkan/likovi5/oktavijan.webp)
+
+One word in Appian’s account of the tribute raises another question. If it was overdue, how long had the Docleatae owed it to Rome?
+
+[Appian, Illyrian Wars 16, English translation, Livius](https://www.livius.org/sources/content/appian/appians-histories?level=11.4) · [What did the Docleatae owe Rome?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#danak)
+
+### [Agron](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-agron)
+
+Imagined scene · c. 231 BCE
+
+![Agron holds a shallow bowl. In the distance a ship is on its way back.](https://bogdanvuckovic.com/assets/balkan/likovi5/agron.webp)
+
+It was his men who fought at Medion. Agron celebrated only once his commanders had come home and told him what had happened.
+
+[Polybius, Histories II, 2.4–4.7, the siege and the fleet’s return](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#2.4) · [Whose name would go on the shields?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#agron)
+
+### [Teuta](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-teuta)
+
+Imagined scene · c. 230 BCE
+
+![Teuta gestures with an open hand as she speaks to the two envoys.](https://bogdanvuckovic.com/assets/balkan/likovi5/teuta.webp)
+
+This is how we imagined Teuta facing the two Romans. Polybius tells us what she said to them. In Appian’s account, the envoys came under attack on the way there.
+
+[Polybius II, 4–8, Teuta, the merchants and the Roman envoys](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#8.1) · [Who could a merchant complain to?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#teuta)
+
+### [Gentius](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-gencije)
+
+Imagined scene · 168 BCE
+
+![An imagined profile of Gentius beside an enlarged rendering of the ship on his coin.](https://bogdanvuckovic.com/assets/balkan/likovi5/gencije.webp)
+
+We drew the ship beside the king’s face after the one on his bronze coins. The money he’s bargaining for in the story is silver.
+
+[M. Šašel Kos, pp. 180–181, Gentius’ strongholds and a photograph of the coin, fig. 9](https://pressto.amu.edu.pl/index.php/seg/article/download/2504/2487/4682#page=13) · [Money under Gentius’ seal](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#pecat)
+
+### [Pleuratus, Agron’s father](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-pleurat1)
+
+Imagined scene · c. 231 BCE
+
+![Pleuratus in an ochre cloak.](https://bogdanvuckovic.com/assets/balkan/likovi5/pleurat1.webp)
+
+When Polybius mentions Agron, he tells us who his father was. That’s just what we’re missing for Scerdilaidas.
+
+[Polybius, Histories II, 2.4–4.7, the siege and the fleet’s return](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#2.4) · [Whose name would go on the shields?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#agron)
+
+### [Demetrius of Pharos](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-demetrije)
+
+Imagined scene · 229–228 BCE
+
+![Demetrius looks back, holding a ship’s rope.](https://bogdanvuckovic.com/assets/balkan/likovi5/demetrije.webp)
+
+He commanded the Illyrian garrison on Corfu. When the Romans sailed in, Demetrius handed the city over to them.
+
+[Polybius II, 10–12, the battle, the surrender of Corfu and the terms of peace](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#10.1) · [Why did they lash the boats together in fours?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#risan)
+
+### [Triteuta and Pinnes](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-triteuta)
+
+Imagined scene · 228–217 BCE
+
+![Triteuta rests a hand on her son’s shoulder.](https://bogdanvuckovic.com/assets/balkan/likovi5/triteuta.webp)
+
+While Pinnes was a child, Teuta ruled in his name. Here he is with his mother. Her name was Triteuta.
+
+[Cassius Dio, fragments 49 and 53, the two women and the boy](https://www.attalus.org/translate/extracts.html#4.53) · [Two queens with similar names](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#pines)
+
+### [Scerdilaidas and his son Pleuratus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-skerdilaida)
+
+Imagined scene · 200–196 BCE
+
+![Scerdilaidas and his son Pleuratus, the father of Gentius.](https://bogdanvuckovic.com/assets/balkan/likovi5/skerdilaida.webp)
+
+When Livy mentions Pleuratus, he tells us who his father was. That gives us a link we can draw on the family tree. We still can’t draw one between Scerdilaidas and Agron.
+
+[Livy XXXI, 27–28, the son of Scerdilaidas in the Roman camp](https://www.thelatinlibrary.com/livy/liv.31.shtml#27) · [Was Agron the brother of Gentius’ grandfather?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#pleurat)
+
+### [Eurydice](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-euridika)
+
+Imagined scene · 168 BCE
+
+![Eurydice in a red cloak, her grey hair gathered in a bun.](https://bogdanvuckovic.com/assets/balkan/likovi5/euridika.webp)
+
+Gentius and Plator had the same parents. They shared a mother with Caravantius. Livy gives us her name.
+
+[Livy XLIV, 30–31, the family and Shkodër](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Money under Gentius’ seal](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#pecat)
+
+### [Plator](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-plator)
+
+Imagined scene · 168–167 BCE
+
+![Plator in a light-coloured cloak fastened at the shoulder with a clasp.](https://bogdanvuckovic.com/assets/balkan/likovi5/plator.webp)
+
+Why would Gentius fear his brother’s marriage? If the story Livy tells is true, Plator would have had a Dardanian ruler for a father-in-law.
+
+[Livy, Book XLIV, 30–32, the family and their capture](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Who were the Romans looking for after the king surrendered?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gencije)
+
+### [Etuta](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-etuta)
+
+Imagined scene · 168–167 BCE
+
+![An imagined portrait of the daughter of Monunius.](https://bogdanvuckovic.com/assets/balkan/likovi5/etuta.webp)
+
+In one passage Livy calls her Etuta. When he comes to the capture of the king’s wife, the very same edition gives her name as Etleva. Was it the same woman?
+
+[Livy, Book XLIV, 30–32, the family and their capture](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Who were the Romans looking for after the king surrendered?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gencije)
+
+### [Caravantius](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-karavantije)
+
+Imagined scene · 168–167 BCE
+
+![Caravantius looks back. Behind him are the ramparts.](https://bogdanvuckovic.com/assets/balkan/likovi5/karavantije.webp)
+
+At Meteon, Perpenna found Gentius’ half-brother Caravantius along with the king’s wife and sons.
+
+[Livy, Book XLIV, 30–32, the family and their capture](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Who were the Romans looking for after the king surrendered?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gencije)
+
+### [The sons of Gentius](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-sinovi)
+
+Imagined scene · 168–167 BCE
+
+![Gentius’ sons side by side. We’ve had to guess at their ages.](https://bogdanvuckovic.com/assets/balkan/likovi5/sinovi.webp)
+
+Scerdilaidas and Pleuratus. One bore his grandfather’s name, the other his great-grandfather’s. Two names from the top of the family tree turn up again at the bottom.
+
+[Livy, Book XLIV, 30–32, the family and their capture](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Who were the Romans looking for after the king surrendered?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gencije)
+
+### [Perseus](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-persej)
+
+Imagined scene · 168 BCE
+
+![Perseus holds a hand over coins and tied bags.](https://bogdanvuckovic.com/assets/balkan/likovi5/persej.webp)
+
+Give Gentius ten talents at once. Take your time with the rest and stop at the border. That’s how Livy describes Perseus’ orders.
+
+[Livy XLIV, 23 and 27, the payment and the order to halt delivery](https://www.thelatinlibrary.com/livy/liv.44.shtml#27) · [Money under Gentius’ seal](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#pecat)
+
+### [Perpenna](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-perpena)
+
+Imagined scene · 168–167 BCE
+
+![A Roman envoy in a light-coloured toga. Stone ramparts stand in the distance.](https://bogdanvuckovic.com/assets/balkan/likovi5/perpena.webp)
+
+Perpenna had been Gentius’ prisoner. As soon as the king surrendered, it was Perpenna who went to round up his family.
+
+[Livy, Book XLIV, 30–32, the family and their capture](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Who were the Romans looking for after the king surrendered?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gencije)
+
+### [The belt from Gostilj](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-pojas)
+
+Based on an archaeological find · c. 200 BCE
+
+![Two hands hold a belt fitting showing a horseman and a foot soldier. A free interpretation of the drawing in Martina Blečić’s study.](https://bogdanvuckovic.com/assets/balkan/likovi5/pojas.webp)
+
+A man lies beneath the horse. A bird flies between the fighters. We can even make out a snake in the drawing of the belt fitting. We still don’t know who owned the belt.
+
+[M. Blečić, drawing of the belt fitting with the horseman, fig. 13, and dating](https://hrcak.srce.hr/file/45268#page=19) · [What was left of the belt?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gostilj)
+
+### [Whose hands are these?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#portret-trijebac)
+
+Imagined scene · Before the Romans
+
+![A woman shapes the rim of a clay pot with her fingers.](https://bogdanvuckovic.com/assets/balkan/likovi5/trijebac.webp)
+
+Archaeologists found pieces of Late Bronze Age pottery near the remains of the Temple of Diana. We’ve imagined the woman shaping this pot. We don’t know who made the pottery.
+
+[C. Sfameni and colleagues, Doclea in Late Antiquity, paragraph after fig. 3 and notes 4–6](https://epublishing.efa.gr/haemus/en/article/download/23/29?inline=1#figure03) · [Where was Duklja before Duklja?](https://bogdanvuckovic.com/thunder-and-pepper/who-lived-around-us/#gradine)

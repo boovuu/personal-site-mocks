@@ -81,7 +81,7 @@ Solun je na Egeju. Hem je daleko na severoistoku. Pobuna i normanski pohod dogod
 
 Izvori se razilaze oko redosleda događaja 1185. i 1186. O nametu i uvredi čitamo u vizantijskom prikazu. Ne znamo kako bi braća objasnila svoje namere. Imena zajednica ne utvrđuju poreklo svakog ustanika.
 
-- [P. T. Bara, Evstatije i opsada Soluna, odeljak 2.4](https://www.etd.ceu.edu/2013/bara_peter-tamas.pdf#page=22)
+- [P. T. Bara, Evstatije i opsada Soluna, odeljak 2.4](https://openresearch.ceu.edu/bitstreams/f5ad8db3-9956-40d3-a603-deb69e175ca0/download#page=22)
 - [P. Stephenson, Byzantium’s Balkan Frontier, str. 289–293, prema Honijatu](https://www.cristoraul.org/BYZANTIUM/Byzantine-Balkan-Frontier.pdf#page=303)
 - [I. Komatina, sicilijanski kralj i Dubrovnik, str. 16–18](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=8)
 - [Via Egnatia, Strabonov opis puta](https://www.livius.org/articles/place/via-egnatia)
@@ -1001,3 +1001,467 @@ Nalazi iz različitih epoha potvrđuju da su ljudi koristili ovo mesto mnogo pre
 - [L. Alberti, nalazi na oba brda, str. 27–28](https://www.archcalc.cnr.it/indice/Suppl_11/03_Alberti.pdf#page=9)
 - [C. Sfameni i saradnici, Doclea in Late Antiquity, pasus posle slike 3 i beleške 4–6](https://epublishing.efa.gr/haemus/en/article/download/23/29?inline=1#figure03)
 - [Č. Marković, pretpostavka o premeštanju središta zajednice, Leksikon arheologije Crne Gore](https://leks.canu.ac.me/web/arhcg.php?OID=6698)
+
+## Ilustracije uz priče
+
+Ovo su savremene ilustracije izrađene uz pomoć veštačke inteligencije. Izvori uz slike govore o ljudima, događajima i predmetima. Lica, odeću i prizore smo zamislili.
+
+### [Ban Kulin](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-kulin)
+
+Zamišljeni prizor · 1189
+
+![Ban s poveljom u ruci.](https://bogdanvuckovic.com/assets/balkan/likovi5/kulin.webp)
+
+Kulin obećava Dubrovčanima da mogu da zastanu gde hoće. Ako bi neko usput poželeo da daruje bana, u povelji piše da to čini po svojoj volji.
+
+[Povelja Kulina bana, tekst na Pravnom fakultetu u Sarajevu](https://pfsa.unsa.ba/pf/wp-content/uploads/2026/10/Povelja_Kulina_bana_1189.pdf#page=1) · [Devet dana u avgustu](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1189)
+
+### [Knez Miroslav](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-miroslav)
+
+Zamišljeni prizor · 1186
+
+![Knez drži zatvorenu knjigu. Povez je zamišljen.](https://bogdanvuckovic.com/assets/balkan/likovi5/miroslav.webp)
+
+Knjiga u njegovim rukama je Miroslavljevo jevanđelje. U dubrovačkom ugovoru iz 1186. vidi se šta je mir s gradom doneo ljudima iz njegove zemlje.
+
+[Latinski tekst, Porčić, br. 1, redovi 1–14](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=131) · [Gde sme da kupuje čovek iz Huma?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1186)
+
+### [Arhiepiskop Evstatije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-evstatije)
+
+Zamišljeni prizor · 1185–86
+
+![Evstatije piše. Iza njega se na obali vide zidine.](https://bogdanvuckovic.com/assets/balkan/likovi5/evstatije.webp)
+
+Kako je izgledao pad Soluna iznutra? Među ljudima koje su Normani zatekli u gradu bio je i čovek koji će o tome napisati knjigu.
+
+[P. T. Bara, Evstatije i opsada Soluna, odeljak 2.4](https://openresearch.ceu.edu/bitstreams/f5ad8db3-9956-40d3-a603-deb69e175ca0/download#page=22) · [Jedan kralj u dva grada](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1185)
+
+### [Konstantin Bodin](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-bodin)
+
+Zamišljeni prizor · 1081
+
+![Bodin pod šlemom gleda prema obali. Oblik šlema je zamišljen.](https://bogdanvuckovic.com/assets/balkan/likovi5/bodin.webp)
+
+Bodin se povukao. Da je čekao da vidi ko će pobediti, sud je Ane Komnine, ćerke cara koji je tog dana izgubio bitku.
+
+[Ana Komnina, Aleksijada IV, odlomak o bici kod Drača](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad04.asp) · [Kralj koji je ostao po strani](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1081)
+
+### [Nićifor Vasilakije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-vasilakije)
+
+Zamišljeni prizor · 1078
+
+![Vasilakije drži šlem pod miškom. U daljini je jezero.](https://bogdanvuckovic.com/assets/balkan/likovi5/vasilakije.webp)
+
+U Ohrid je stigao kao carski namesnik. Hteo je da odatle ode kao car. Na putu mu se isprečio arhiepiskop.
+
+[Nastavljač Jovana Skilice, u Vizantijskim izvorima III, str. 186, nap. 43](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=103) · [Četiri imena u jednoj vojsci](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1078)
+
+### [Vasilije II](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-vasilije)
+
+Zamišljeni prizor · 1018
+
+![Car nad kovčegom sa zlatnicima i tkaninom.](https://bogdanvuckovic.com/assets/balkan/likovi5/vasilije.webp)
+
+Šta je bilo s biserima, Skilica ovde ne kaže. Za zlatnike iz ohridske riznice kaže da je car njima isplatio vojsku.
+
+[Jovan Skilica, Vizantijski izvori III, str. 128–130, beleške 166–176](https://macedonia.kroraina.com/viinj/viinj_3.pdf#page=74) · [Ko je dobio carsko zlato?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#1018)
+
+### [Neretljanin s veslom](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-neretljanin)
+
+Zamišljeni prizor · oko 950
+
+![Stariji čovek nosi veslo. Iza njega je čamac.](https://bogdanvuckovic.com/assets/balkan/likovi5/neretljanin.webp)
+
+Za dve županije Neretljana pisac iz Carigrada kaže da imaju lađe. Kako je izgledao jedan od veslača, možemo samo da zamislimo.
+
+[O upravljanju carstvom, glava 30, Vizantijski izvori II, str. 34–35](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=23) · [Gde počinje Hrvatska?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#950)
+
+### [Knez Zaharija](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-zaharija)
+
+Zamišljeni prizor · oko 924
+
+![Jahač se osvrće. Put kojim je Zaharija išao nije poznat.](https://bogdanvuckovic.com/assets/balkan/likovi5/zaharija.webp)
+
+U spisu se pominju dva bekstva u Hrvatsku. Najpre je otišao knez. Kad je počelo odvođenje ljudi u Bugarsku, za njim su pobegli i neki od njih.
+
+[O upravljanju carstvom, glava 32, Vizantijski izvori II, str. 56–58, nap. 189](https://macedonia.kroraina.com/viinj/viinj_2.pdf#page=34) · [Kuda je pobegao Zaharija?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#924)
+
+### [Asparuh](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-asparuh)
+
+Zamišljeni prizor · oko 681
+
+![Asparuh drži uzde kraj široke reke.](https://bogdanvuckovic.com/assets/balkan/likovi5/asparuh.webp)
+
+Kad su Asparuhovi ljudi prešli Dunav, kod današnje Varne već je bilo Slovena. Teofan piše i kuda su neke od njih premestili.
+
+[F. Curta, The Making of the Slavs, odlomak o Teofanu i Varni](https://s3.amazonaws.com/arena-attachments/2735566/36fe75caa519b7645dd2191808522bb7.pdf?1537391013=#page=131) · [Koga je Asparuh zatekao?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#681)
+
+### [Kuver](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-kuver)
+
+Zamišljeni prizor · 680-e
+
+![Kuver pokazuje rukom. U daljini se vidi povorka.](https://bogdanvuckovic.com/assets/balkan/likovi5/kuver.webp)
+
+Kuver je za svoje ljude obezbedio žito. Kod onih koji su im dali hranu saznali su i koliko su blizu Soluna. Tu su počeli da se razilaze.
+
+[Po žito kod Draguvita, str. 213 i nap. 58–60a](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=118) · [Koliko još ima do Soluna?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#kuver)
+
+### [Žito za Solun](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-zito)
+
+Zamišljeni prizor · 670-e
+
+![Žena sipa zrnevlje u sito. Iza nje je brod.](https://bogdanvuckovic.com/assets/balkan/likovi5/zito.webp)
+
+Zapisano je po šta su Solunjani otplovili u Tesaliju i od koga su dobili žito. Ko ih je dočekao na obali, možemo samo da zamislimo.
+
+[Povratak sa žitom, str. 206–207, br. 96](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=115) · [Po žito kod Slovena](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#solun)
+
+### [Nemesion](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-nemesion)
+
+Zamišljeni prizor · 602
+
+![Nemesion privija presavijeno pismo uz grudi.](https://bogdanvuckovic.com/assets/balkan/likovi5/nemesion.webp)
+
+Ako Pavle kaže da je iz episkopskog doma odneo samo svoje stvari, treba proveriti čije su zaista bile. To uputstvo nosio je Nemesion.
+
+[Grgur Veliki, Pisma XII, 30 i 31 u ovom izdanju, latinski tekst](https://la.wikisource.org/wiki/Epistolae_(Gregorius_Magnus)/XII) · [Ko je izbacio episkopa iz kuće?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#602)
+
+### [Žena iz okoline Drača](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-drac)
+
+Zamišljeni prizor · 548
+
+![Žena s vretenom okreće glavu prema obali.](https://bogdanvuckovic.com/assets/balkan/likovi5/drac.webp)
+
+Prokopije pominje stanovnike Drača. Među njima smo zamislili ženu kojoj je na trenutak zastalo vreteno.
+
+[Prokopije, Gotski rat III, 29, u Vizantijskim izvorima I, str. 38–39](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=31) · [Do ljudi oko Drača](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#548)
+
+### [Anastasije I](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-anastasije)
+
+Zamišljeni prizor · 491
+
+![Anastasije u profilu, s dijademom i svitkom.](https://bogdanvuckovic.com/assets/balkan/likovi5/anastasije.webp)
+
+Da smo ostali u Draču, znali bismo gde se rodio. Da vidimo kako je postao car, moramo za njim u Carigrad.
+
+[Anastasije I, rodno mesto i izbor za cara, Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/anastazije-i) · [Jedan čovek iz Drača](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#491)
+
+### [Sidimund](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-sidimund)
+
+Zamišljeni prizor · oko 479
+
+![Sidimund govori na vratima.](https://bogdanvuckovic.com/assets/balkan/likovi5/sidimund.webp)
+
+Kad je Sidimund susedima rekao da Goti dolaze s carevim odobrenjem, izostavio je ko ga je zamolio da im to kaže.
+
+[J. B. Bury, History of the Later Roman Empire I, XII, uz nap. 104–105](https://penelope.uchicago.edu/Thayer/e/roman/texts/secondary/burlat/12%2A.html) · [Čovek kome je Drač poverovao](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#479)
+
+### [Trgovac iz Viminacijuma](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-trgovac)
+
+Zamišljeni prizor · 448/449
+
+![Čovek u dobroj odeći podiže ruku u znak pozdrava.](https://bogdanvuckovic.com/assets/balkan/likovi5/trgovac.webp)
+
+Prisk se začudio kad ga je ovaj čovek pozdravio na grčkom. Po odeći i frizuri ga nikad ne bi ubrojao među zarobljenike iz Carstva.
+
+[Prisk, odlomak 8, Vizantijski izvori I, str. 15–16](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=19) · [Otkud ti znaš grčki?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#prisk)
+
+### [Prisk](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-prisk)
+
+Zamišljeni prizor · 448/449
+
+![Prisk gleda u čašu. Pred njim je proso.](https://bogdanvuckovic.com/assets/balkan/likovi5/prisk.webp)
+
+Dva imena su ostala u beleškama s puta. Poslanstvu su sipali medos, a posluga je sa sobom nosila kamon, piće od ječma.
+
+[Prisk i tumačenje priređivača, Vizantijski izvori I, str. 15, nap. 19–20](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=19) · [Šta su sipali umesto vina?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#medos)
+
+### [Konstancije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-konstancije)
+
+Zamišljeni prizor · oko 441
+
+![Konstancije u platnu drži zlatnu posudu.](https://bogdanvuckovic.com/assets/balkan/likovi5/konstancije.webp)
+
+Pisar je znao koga treba da otkupi zlatom. Sve je zavisilo od toga hoće li episkop biti živ kad grad padne.
+
+[Prisk, dogovor prilikom opsade, Vizantijski izvori I, str. 9–10](https://macedonia.kroraina.com/viinj/viinj_1.pdf#page=16) · [Za koga je bilo zlato?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#441)
+
+### [Menora u malteru](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-stobi)
+
+Po uzoru na nalaz · oko 400
+
+![Urezana menora i kockice mozaika prikazane zajedno.](https://bogdanvuckovic.com/assets/balkan/likovi5/stobi.webp)
+
+Ispod poda crkve našli su mozaik. Trag koji je ostao na zidu bio je mnogo sitniji. Neko je u malter urezao sedmokraki svećnjak.
+
+[Nacionalna ustanova Stobi, iskopavanja, menora i Aleksandrov natpis](https://stobi.mk/en/stobi-2/the-city/the-synagogue-basilica/) · [Ispod poda crkve](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#stobi)
+
+### [Jeronim iz Stridona](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-jeronim)
+
+Zamišljeni prizor · oko 392
+
+![Jeronim zastaje nad otvorenom knjigom.](https://bogdanvuckovic.com/assets/balkan/likovi5/jeronim.webp)
+
+Na kraju knjige o znamenitim piscima Jeronim je došao do sebe. Tek tu je čitaocu rekao čiji je sin i gde se rodio.
+
+[Jeronim, O znamenitim ljudima, poslednje poglavlje 135](https://www.newadvent.org/fathers/2708.htm) · [Gde je bio Stridon?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#stridon)
+
+### [Prelazak preko Dunava](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-dunav)
+
+Zamišljeni prizor · 376–378
+
+![Putnica u čamcu steže zavežljaj.](https://bogdanvuckovic.com/assets/balkan/likovi5/dunav.webp)
+
+Amijan kaže da su ih prevozili i noću. Za ženu u čamcu i ono što je ponela sa sobom nema zasebnog zapisa.
+
+[Amijan Marcelin, Rimska istorija XXXI, 4–5 i 12–13](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31%2A.html) · [Ko je otvorio prelaz preko Dunava?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#376)
+
+### [Galerije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-galerije)
+
+Zamišljeni prizor · 311
+
+![Galerije s lovorovim vencem i ispravom.](https://bogdanvuckovic.com/assets/balkan/likovi5/galerije.webp)
+
+U carskom proglasu iz 311. hrišćani su dobili dozvolu da se ponovo okupljaju. Zauzvrat je car tražio da se mole i za njega.
+
+[Laktancije, proglas i izlazak iz tamnice, gl. 34–35](https://www.newadvent.org/fathers/0705.htm) · [Za koga da se moli Donat?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#311)
+
+### [Romula](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-romula)
+
+Zamišljeni prizor · oko 303
+
+![Romula pruža plitak sud s mesom.](https://bogdanvuckovic.com/assets/balkan/likovi5/romula.webp)
+
+Ko je za vreme gozbe postio? O tome je pisao Laktancije, hrišćanin koji je Galerijevoj majci mnogo toga zamerao.
+
+[Laktancije, poreklo i gozbe Galerijeve majke, gl. 9 i 11](https://www.newadvent.org/fathers/0705.htm) · [Ko je jeo za Romulinim stolom?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#romula)
+
+### [Klaudije Tiberije Poliharm](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-poliharm)
+
+Zamišljeni prizor · II–III vek
+
+![Poliharm gleda prema krovu pokrivenom crepom.](https://bogdanvuckovic.com/assets/balkan/likovi5/poliharm.webp)
+
+Naslednicima je ostavio pravo na sprat. Ostavio im je i brigu o crepu iznad tih soba. Obe odredbe stale su na isti stub.
+
+[Poliharmova darovnica, prevod grčkog natpisa, br. 46](https://philipharland.com/greco-roman-associations/46-donation-of-a-judean-synagogue/) · [Ko popravlja krov?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#poliharm)
+
+### [Marko Flavije Balbin](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-balbin)
+
+Zamišljeni prizor · Dokleja
+
+![Zamišljeni pozlaćeni kip petnaestogodišnjeg Balbina na konju.](https://bogdanvuckovic.com/assets/balkan/likovi5/balbin.webp)
+
+Odluku o spomeniku donelo je gradsko veće. Za pozlatu su doplatili njegovi roditelji. Kako je kip izgledao možemo samo da zamislimo.
+
+[Munro i saradnici, On the Roman Town of Doclea, str. 38–41, posebno natpis 23](https://tpsalomonreinach.mom.fr/files/original/a106dce5decef6401e5ee0163d79c617cc983f40.pdf#page=43) · [Petnaest godina](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#dokleja)
+
+### [Gaj, Epikadov sin](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-gaj)
+
+Zamišljeni prizor · I–II vek
+
+![Gaj spušta ruku na kamenu ploču.](https://bogdanvuckovic.com/assets/balkan/likovi5/gaj.webp)
+
+Gaj je unapred ostavio novac za spomenik. Njegovi sinovi su dodali svoj deo. Na kamenu su ostala imena sve četvorice.
+
+[Gajev natpis, Hajdelberg, HD029751, ILJug 1853](https://edh.ub.uni-heidelberg.de/edh/inschrift/HD029751) · [Četiri imena na očevom grobu](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gaj)
+
+### [Temeja, Glavova kći](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-temeja)
+
+Zamišljeni prizor · I–II vek
+
+![Temeja kraj kamene ploče.](https://bogdanvuckovic.com/assets/balkan/likovi5/temeja.webp)
+
+Sin joj se zvao Epikad. Pošto je uz majčino ime na spomeniku dao da se ukleše i čija je kći, znamo kako mu se zvao deda po majci.
+
+[Agiro, Temeja i sin Epikad, Hajdelberg, HD029748, ILJug 1852](https://edh.ub.uni-heidelberg.de/edh/inschrift/HD029748) · [Kako se zvala majka?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#temeja)
+
+### [Plasusov sin](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-talanio)
+
+Zamišljeni prizor · I vek
+
+![Vojnik Pete kohorte Dalmatinaca sa šlemom.](https://bogdanvuckovic.com/assets/balkan/likovi5/talanio.webp)
+
+Ocu čitamo ime bez muke. Vojnikovo ime je toliko oštećeno da je uz čitanje „Talanio“ ostao znak pitanja.
+
+[O. Pelcer-Vujačić, latinski natpis i tumačenje reči Docleas, str. 71](https://istorijskizapisi.me/wp-content/uploads/2021/01/O-Pelcer-Vujacic-Prilog-proucavanju-ilirskog-identiteta-u.pdf#page=3) · [Čiji je sin sahranjen na Rajni?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#majnc)
+
+### [Plinije Stariji](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-plinije)
+
+Zamišljeni prizor · I vek
+
+![Plinije pred kolutom sira i pločicama za pisanje.](https://bogdanvuckovic.com/assets/balkan/likovi5/plinije.webp)
+
+Uz jedan sir Plinije je naveo od kojeg se mleka pravi. Uz dokleatski je zapisao odakle stiže. Oblik sira na slici smo izmislili.
+
+[Plinije Stariji, Istorija prirode XI, 240–241, pasus o sirevima](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/11%2A.html#240) · [Kako se u Rimu zvao njihov sir?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#sir)
+
+### [Oktavijan](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-oktavijan)
+
+Zamišljeni prizor · 35–33. pre n. e.
+
+![Mladi Oktavijan drži zatvorene pločice.](https://bogdanvuckovic.com/assets/balkan/likovi5/oktavijan.webp)
+
+Čim je Apijan napisao da je danak bio zaostao, otvorilo se još jedno pitanje. Otkad su ga Dokleati dugovali Rimu?
+
+[Apijan, Ilirski ratovi 16, engleski prevod, Livius](https://www.livius.org/sources/content/appian/appians-histories?level=11.4) · [Šta su Dokleati dugovali Rimu?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#danak)
+
+### [Agron](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-agron)
+
+Zamišljeni prizor · oko 231. pre n. e.
+
+![Agron drži plitku posudu. U daljini se vraća lađa.](https://bogdanvuckovic.com/assets/balkan/likovi5/agron.webp)
+
+Kod Mediona su se borili njegovi ljudi. Agron je slavio tek pošto su se zapovednici vratili kući i ispričali mu šta se dogodilo.
+
+[Polibije, Istorije II, 2.4–4.7, opsada i povratak flote](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#2.4) · [Čije će ime pisati na štitovima?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#agron)
+
+### [Teuta](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-teuta)
+
+Zamišljeni prizor · oko 230. pre n. e.
+
+![Teuta otvorenim dlanom prati reči pred dvojicom poslanika.](https://bogdanvuckovic.com/assets/balkan/likovi5/teuta.webp)
+
+Ovako smo zamislili Teutu pred dvojicom Rimljana. Šta im je odgovorila čitamo kod Polibija. Kod Apijana su poslanici napadnuti još na putu.
+
+[Polibije II, 4–8, Teuta, trgovci i rimski poslanici](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#8.1) · [Kome da se žali trgovac?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#teuta)
+
+### [Gencije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-gencije)
+
+Zamišljeni prizor · 168. pre n. e.
+
+![Zamišljeni profil Gencija. Uz njega je uvećan motiv lađe s novčića.](https://bogdanvuckovic.com/assets/balkan/likovi5/gencije.webp)
+
+Na Gencijevom bronzanom novcu vidi se lađa. Po njoj smo nacrtali ovu kraj kraljevog lica. U priči se pregovara o srebru.
+
+[M. Šašel Kos, str. 180–181, Gencijeva uporišta i fotografija novca, slika 9](https://pressto.amu.edu.pl/index.php/seg/article/download/2504/2487/4682#page=13) · [Novac pod Gencijevim pečatom](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#pecat)
+
+### [Pleurat, Agronov otac](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-pleurat1)
+
+Zamišljeni prizor · oko 231. pre n. e.
+
+![Pleurat u oker ogrtaču.](https://bogdanvuckovic.com/assets/balkan/likovi5/pleurat1.webp)
+
+Uz Agronovo ime Polibije je zabeležio i čiji je sin bio. Za Skerdilaidu nam nedostaje upravo taj podatak.
+
+[Polibije, Istorije II, 2.4–4.7, opsada i povratak flote](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#2.4) · [Čije će ime pisati na štitovima?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#agron)
+
+### [Demetrije sa Hvara](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-demetrije)
+
+Zamišljeni prizor · 229–228. pre n. e.
+
+![Demetrije se osvrće držeći brodsko uže.](https://bogdanvuckovic.com/assets/balkan/likovi5/demetrije.webp)
+
+Zapovedao je ilirskom posadom na Krfu. Kad su doplovili Rimljani, Demetrije im je predao grad.
+
+[Polibije II, 10–12, bitka, predaja Krfa i uslovi mira](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html#10.1) · [Zašto su vezali lađe po četiri?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#risan)
+
+### [Triteuta i Pines](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-triteuta)
+
+Zamišljeni prizor · 228–217. pre n. e.
+
+![Triteuta drži ruku na sinovljevom ramenu.](https://bogdanvuckovic.com/assets/balkan/likovi5/triteuta.webp)
+
+Dok je Pines bio mali, u njegovo ime vladala je Teuta. Na slici je sa svojom majkom. Zvala se Triteuta.
+
+[Kasije Dion, odlomci 49 i 53, dve žene i dečak](https://www.attalus.org/translate/extracts.html#4.53) · [Dve kraljice sličnog imena](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#pines)
+
+### [Skerdilaida i njegov sin Pleurat](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-skerdilaida)
+
+Zamišljeni prizor · 200–196. pre n. e.
+
+![Skerdilaida i njegov sin Pleurat, Gencijev otac.](https://bogdanvuckovic.com/assets/balkan/likovi5/skerdilaida.webp)
+
+Uz Pleuratovo ime Livije je dopisao čiji je sin. Zato ovu dvojicu možemo da povežemo u rodoslovu. Za vezu Skerdilaide i Agrona to još ne možemo.
+
+[Tit Livije XXXI, 27–28, Skerdilaidin sin u rimskom logoru](https://www.thelatinlibrary.com/livy/liv.31.shtml#27) · [Da li je Agron bio brat Gencijevog dede?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#pleurat)
+
+### [Euridika](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-euridika)
+
+Zamišljeni prizor · 168. pre n. e.
+
+![Euridika u crvenom ogrtaču, sa sedom kosom skupljenom u punđu.](https://bogdanvuckovic.com/assets/balkan/likovi5/euridika.webp)
+
+Gencije i Plator imali su istog oca i majku. S Karavantijem ih je vezivala majka. Livije joj je sačuvao ime.
+
+[Tit Livije XLIV, 30–31, porodica i Skadar](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Novac pod Gencijevim pečatom](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#pecat)
+
+### [Plator](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-plator)
+
+Zamišljeni prizor · 168–167. pre n. e.
+
+![Plator u svetlom ogrtaču s kopčom na ramenu.](https://bogdanvuckovic.com/assets/balkan/likovi5/plator.webp)
+
+Zašto bi se Gencije plašio bratovljeve ženidbe? Ako je verovati priči koju prenosi Livije, Plator bi za tasta dobio dardanskog vladara.
+
+[Tit Livije, knjiga XLIV, 30–32, porodica i zarobljavanje](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Koga su tražili posle kraljeve predaje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gencije)
+
+### [Etuta](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-etuta)
+
+Zamišljeni prizor · 168–167. pre n. e.
+
+![Zamišljeni lik Monunijeve kćeri.](https://bogdanvuckovic.com/assets/balkan/likovi5/etuta.webp)
+
+Na jednom mestu Livije je zove Etuta. Kad stigne do zarobljavanja kraljeve žene, u istom izdanju čitamo Etleva. Da li je posredi ista žena?
+
+[Tit Livije, knjiga XLIV, 30–32, porodica i zarobljavanje](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Koga su tražili posle kraljeve predaje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gencije)
+
+### [Karavantije](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-karavantije)
+
+Zamišljeni prizor · 168–167. pre n. e.
+
+![Karavantije se osvrće. Iza njega su bedemi.](https://bogdanvuckovic.com/assets/balkan/likovi5/karavantije.webp)
+
+U Meteonu je Perpena uz kraljevu ženu i sinove pronašao i Gencijevog polubrata Karavantija.
+
+[Tit Livije, knjiga XLIV, 30–32, porodica i zarobljavanje](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Koga su tražili posle kraljeve predaje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gencije)
+
+### [Gencijevi sinovi](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-sinovi)
+
+Zamišljeni prizor · 168–167. pre n. e.
+
+![Gencijevi sinovi jedan uz drugog. Njihov uzrast na slici je zamišljen.](https://bogdanvuckovic.com/assets/balkan/likovi5/sinovi.webp)
+
+Skerdilaid i Pleurat. Jedan je dobio dedino ime, drugi pradedino. Tako se na dnu rodoslova ponavljaju dva imena s njegovog vrha.
+
+[Tit Livije, knjiga XLIV, 30–32, porodica i zarobljavanje](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Koga su tražili posle kraljeve predaje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gencije)
+
+### [Persej](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-persej)
+
+Zamišljeni prizor · 168. pre n. e.
+
+![Persej drži ruku iznad novca i zavezanih kesa.](https://bogdanvuckovic.com/assets/balkan/likovi5/persej.webp)
+
+Deset talenata neka odmah predaju Genciju. S ostatkom neka idu polako i stanu na granici. Tako Livije prenosi Persejevo naređenje.
+
+[Tit Livije XLIV, 23 i 27, račun i zaustavljanje novca](https://www.thelatinlibrary.com/livy/liv.44.shtml#27) · [Novac pod Gencijevim pečatom](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#pecat)
+
+### [Perpena](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-perpena)
+
+Zamišljeni prizor · 168–167. pre n. e.
+
+![Rimski poslanik u svetloj togi. U daljini su kameni bedemi.](https://bogdanvuckovic.com/assets/balkan/likovi5/perpena.webp)
+
+Gencije je držao Perpenu u zatvoru. Čim se kralj predao, upravo je Perpena pošao po njegovu porodicu.
+
+[Tit Livije, knjiga XLIV, 30–32, porodica i zarobljavanje](https://www.thelatinlibrary.com/livy/liv.44.shtml#30) · [Koga su tražili posle kraljeve predaje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gencije)
+
+### [Pojas iz Gostilja](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-pojas)
+
+Po uzoru na nalaz · oko 200. pre n. e.
+
+![Dve ruke drže okov s konjanikom i pešakom. Slobodna interpretacija crteža iz rada Martine Blečić.](https://bogdanvuckovic.com/assets/balkan/likovi5/pojas.webp)
+
+Ispod konja leži čovek. Između boraca leti ptica. Na crtežu okova možemo da razaznamo i zmiju, a još ne znamo čiji je bio pojas.
+
+[M. Blečić, crtež okova sa konjanikom, slika 13, i datovanje](https://hrcak.srce.hr/file/45268#page=19) · [Šta je ostalo od jednog pojasa?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gostilj)
+
+### [Čije su ovo ruke?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#portret-trijebac)
+
+Zamišljeni prizor · Pre Rimljana
+
+![Žena prstima oblikuje obod glinene posude.](https://bogdanvuckovic.com/assets/balkan/likovi5/trijebac.webp)
+
+Kod ostataka Dijaninog hrama pronađeni su komadi posuđa iz kasnog bronzanog doba. Ženu koja oblikuje posudu smo zamislili. Ne znamo ko je to radio.
+
+[C. Sfameni i saradnici, Doclea in Late Antiquity, pasus posle slike 3 i beleške 4–6](https://epublishing.efa.gr/haemus/en/article/download/23/29?inline=1#figure03) · [Gde je bila Duklja pre Duklje?](https://bogdanvuckovic.com/grom-i-biber/ko-je-ziveo-oko-nas/#gradine)
