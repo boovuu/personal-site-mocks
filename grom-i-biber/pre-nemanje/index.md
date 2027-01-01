@@ -1,13 +1,133 @@
 ---
-title: "Ko je Petrislavu ostavio Zetu? · Grom i biber"
-description: "U Letopisu su četvorica Petrislava. Jedan živi u Rimu, drugi dobija Zetu. Kako od jednog stižemo do drugog?"
+title: "Kome je Stefan Nemanja bio ujak? · Grom i biber"
+description: "Dok veliki župan traži od Barana osamsto perpera, njihov knez ne može da im pomogne. Da li mu je rođeni ujak vezao ruke?"
 canonical: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 source: "https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/"
 ---
 
-# Ko je Petrislavu ostavio Zetu?
+# Kome je Stefan Nemanja bio ujak?
 
 Bogdan Vučković · Grom i biber · Četvrti serijal
+
+Barani duguju novac velikom županu. Šta s tim imaju ujaci njihovog kneza?
+
+[Prošireni rodoslov od Petrislava do kneza Mihaila](https://bogdanvuckovic.com/assets/balkan/ujak-tree-sr.svg)
+
+Barani su pod pritiskom obećali velikom županu osamsto perpera. Godinu dana kasnije župan traži da mu plate, a oni su ostali bez prihoda sa svojih polja. Zašto im njihov knez Mihailo ne pritekne u pomoć?
+
+Negde početkom osamdesetih godina XII veka Grgur, episkop Bara, piše splitskom kanoniku Gvalteriju. Knezu je, kaže, stalo do dukljanske crkve, ali sada ne može da im pomogne. Pritiskaju ga *ujaci*. Grgur ih ne imenuje.[^uj1]
+
+## Dva broda kneginje Desislave
+
+Nekoliko godina kasnije, 20. avgusta 1189, kneginja Desislava ustupa Dubrovčanima dva svoja broda. Ako brodovi istrunu dok stoje u gradu, gubitak je njen. Ako ih Dubrovčani izgube u svojoj službi, duguju joj sto perpera. Desislava se predstavlja kao žena velikog kneza Mihaila.
+
+Ko je prvi na spisku svedoka? Grgur, onaj isti episkop iz Bara.[^uj2]
+
+Dubrovnik · 20. avgust 1189.
+
+> d Michaheli Bodini
+
+Beleška na poleđini Desislavine isprave, prema čitanju Nebojše Porčića. [Pogledaj obe strane, tabla 85](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=450)
+
+Na poleđini pergamenta ostala je kratka beleška. Posle Mihailovog imena piše *Bodini*. Istoričar Predrag Komatina uporedio je kako je isti dubrovački notar beležio imena drugih ljudi. Tamo gde bismo mi danas očekivali prezime, on je neretko upisivao ime oca.
+
+Ako je tako zapisao i kneza, otac mu se zvao Bodin. Da li je to kralj Bodin sa starog rodoslova? Kad je oko 1105. dovršen nastavak Skiličine istorije, kralj je već bio mrtav. Da se za njega udala sestra Stefana Nemanje, morala bi, po Komatininoj računici, biti bar 25 godina starija od brata. Komatina zato smatra verovatnijim da je knežev otac bio neki mlađi Bodin, možda kraljev unuk. Za tog unuka nemamo zasebnu potvrdu.[^uj3]
+
+## Gde da upišemo sestru?
+
+Vratimo se sad u Bar. Ko je veliki župan koji od grada traži novac? U to vreme Raškom vlada Stefan Nemanja. U njemu i njegovoj braći Ivana Ravić i Predrag Komatina prepoznaju Mihailove ujake. Ako su u pravu, kneževa majka bila je njihova sestra.
+
+Tibor Živković je sestru Stefana Nemanje potražio jedno koleno ranije, u priči o ženidbi dukljanskog vladara Gradihne. U *Letopisu popa Dukljanina* piše da se Gradihna oženio dok je boravio u Raškoj. Sa ženom kojoj pisac ne beleži ime dobio je Radoslava, Lobaša i Vladimira. Živković pretpostavlja da se upravo za Gradihnu udala sestra Stefana Nemanje i da je Radoslav bio Mihailov otac. Stefan Nemanja bi onda bio ujak Radoslavu.[^uj4]
+
+### Dva tumačenja Grgurovog pisma
+
+**Kneževa majka**
+
+![Prva pretpostavka. Ako mu je majka bila sestra Stefana Nemanje, ujak je samom knezu Mihailu. Komatina predlaže da se knežev otac zvao Bodin.](https://bogdanvuckovic.com/assets/balkan/ujak-mother-sr.svg)
+
+Ako je sestra Stefana Nemanje rodila Mihaila, veliki župan pritiska sopstvenog sestrića.
+
+**Kneževa baka**
+
+![Živkovićeva pretpostavka. Ako je Gradihnina žena bila sestra Stefana Nemanje i Radoslav knežev otac, Stefan Nemanja je ujak Mihailovom ocu.](https://bogdanvuckovic.com/assets/balkan/ujak-grandmother-sr.svg)
+
+Ako se njegova sestra udala za Gradihnu i Radoslav je Mihailov otac, Stefan Nemanja bio bi brat kneževe bake po ocu. Zašto bi ga Grgur zvao ujakom?
+
+Puna linija označava vezu zapisanu u ispravi. Isprekidana označava pretpostavku, a tačkasta ono što priča Letopis.
+
+## Ko je bila Zavidina majka?
+
+Možemo li iz Duklje da pratimo porodicu Stefana Nemanje još jedno koleno unazad? Za početak nam treba ime njegovog oca. Tu nam pomaže njegov brat Miroslav. Na crkvi u Bijelom Polju piše da je Miroslav Zavidin sin. To je zabeležio i pisar koji je za njega ukrasio jevanđelje. Pošto ugovor s Dubrovnikom iz 1186. zove Miroslava i Stefana Nemanju braćom, istoričari uglavnom zaključuju da je Zavida obojici bio otac.[^uj5]
+
+A gde se Zavida rodio? Stefan Prvovenčani je slušao kako su njegovom dedi braća oduzela zemlju. Deda se sklonio u Duklju, „u mesto rođenja svojega“. Tu mu se rodio Stefan Nemanja.[^uj6]
+
+Znamo, dakle, gde se po porodičnom predanju rodio Zavida. Njegovoj majci još ne znamo ni ime. Da li je i ona bila iz Duklje? O tome njen praunuk ništa ne kaže.
+
+### Zavida i njegovi roditelji
+
+![Zavidini roditelji ostaju bez imena. Miroslav je izričito Zavidin sin. Preko bratstva sa Miroslavom zaključuje se da je i Stefan Nemanja bio Zavidin sin.](https://bogdanvuckovic.com/assets/balkan/ujak-zavida-sr.svg)
+
+Ugovor zove Miroslava i Stefana Nemanju braćom. Na crkvi u Bijelom Polju ime oca stoji uz Miroslavljevo ime.
+
+## Za koga se udala Vukanova kći?
+
+Među Gradihninim sinovima upravo smo sreli Vladimira. Na ranijem rodoslovu pored Vukanove kćeri stoji jedan drugi Vladimir, sin Bodinovog brata.
+
+U latinskom tekstu *Letopisa* pojavljuje se i Mihalja, sin kralja Vladimira. Je li ga rodila Vukanova kći? I je li on, nekoliko decenija kasnije, onaj isti čovek čija je žena raspolagala dvama brodovima? Dok ne saznamo i jedno i drugo, ostavićemo te grane razdvojene.[^uj7]
+
+### Dvojica Vladimira u Letopisu
+
+![U Letopisu kralj Vladimir ženi Vukanovu ćerku. Njegov sin Mihalja nije pouzdano povezan sa Mihailom iz Bara. Gradihnin sin je drugi Vladimir.](https://bogdanvuckovic.com/assets/balkan/ujak-vladimir-sr.svg)
+
+Prati granu kralja Vladimira. Gradihnin sin istog imena prikazan je odvojeno.
+
+Kad se vratim Grgurovom pismu, pitam se koliko je toga Gvalterije već znao. Grgur mu je napisao tačno koliko novca duguju. A za ljude od kojih zavisi hoće li im knez priteći u pomoć bilo mu je dovoljno da napiše jednu reč. Ujaci.
+
+## Izvori i beleške
+
+[^uj1]: **Zašto se veliki župan povezuje sa ujacima?**
+
+    Grgur prvo opisuje nevolje Bara s velikim županom. Zatim objašnjava zašto ni knez Mihailo ne može da im pomogne. Za kneza piše *ab avunculis molestatus*. Ujake ne imenuje. Ivana Ravić povezuje dve vesti i prepoznaje Stefana Nemanju i njegovu braću. Ona pismo datuje u 1183. ili 1184. Starije izdanje ga okvirno stavlja u 1180. U napomeni 11 beleži da je ključni red izostao iz Smičiklasovog izdanja. Za čitanje je upotrebljen snimak starije štampe.
+
+    [Grgurovo pismo, latinski tekst, str. 67](https://www.ucg.ac.me/skladiste/blog_23602/objava_112029/fajlovi/monumenta_montenegrina_knj_4_compressed_1.pdf#page=71) · [I. Ravić, Stari srpski arhiv 10, str. 183–190, nap. 11](https://www.academia.edu/5916469/I_Ravi%C4%87_Pismo_barskog_episkopa_Grgura_splitskom_kanoniku_Gvalteriju_The_letter_of_the_bishop_Gregory_of_Antivari_to_Gualterius_the_canon_of_Spalato_SSA_10_2011_)
+
+[^uj2]: **Šta je pisalo na pergamentu?**
+
+    Državni arhiv u Dubrovniku, Diplomata et acta, XII vek, br. 33. Pergament ima oko 15 × 17 cm. Nebojša Porčić objavljuje tekst i snimke. Ostavlja otvoreno da li je sačuvan original ili savremeni prepis. Naknadnu belešku verovatno je napisao isti notar. Na snimku je teško razaznati svako slovo. Ovde pratimo Porčićev prepis. Početna skraćenica dopušta više čitanja.
+
+    [N. Porčić, Dokumenti, br. 201, str. 282–284](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=283) · [Tabla 85, obe strane dokumenta](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=450) · [Diplomatički zbornik, Dodaci I, br. 13, str. 53–54](https://dizbi.hazu.hr/d17b118n/main/v/g4/ko6/vg4ko6c753nr.pdf#page=79)
+
+[^uj3]: **Koji Bodin?**
+
+    Predrag Komatina upoređuje kako dubrovački notar Marin beleži imena ljudi u drugim ispravama. Po njegovom tumačenju, Bodini ovde upućuje na oca. Kralj Bodin bi teško mogao da bude taj otac zbog vremena kad je živeo. Mogućnost da je postojao mlađi Bodin iz iste kuće ostaje pretpostavka. I identifikacija Mihailove majke u tom radu počiva na tumačenju Grgurovog pisma.
+
+    [P. Komatina, Istorijski časopis 75 (2026), str. 39–42](https://www.iib.ac.rs/istorijskicasopis/assets/files/IC2675035K.pdf#page=5) · [Podaci o radu i DOI](https://www.iib.ac.rs/istorijskicasopis/IC2675035K.html)
+
+[^uj4]: **Kako je sestra postala baka?**
+
+    Letopis u poglavlju XLV kaže gde se Gradihna oženio i navodi tri sina. Ne kaže čija je njegova žena ćerka. Živković predlaže da bi to mogla biti Zavidina ćerka i da je knez Mihailo Radoslavljev sin. Tako bi sestra Stefana Nemanje bila kneževa baka po ocu. Reč „ujaci“ tada bi morala da se odnosi i na braću očeve majke.
+
+    [Gesta I, XLV, str. 174–175](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=190) · [T. Živković, Portreti srpskih vladara, str. 144–145](https://books.google.com/books/about/Portreti_srpskih_vladara.html?id=d-KTAAAACAAJ) · [T. Živković, Sinovi Zavidini, str. 9–10, tekstualni prepis](https://pdfcoffee.com/sinovi-zavidini-tibor-zivkovic-pdf-free.html) · [B. Szefliński, str. 10–11, nap. 33–36](https://pressto.amu.edu.pl/index.php/bp/article/download/6315/6332#page=7)
+
+[^uj5]: **Ko je bio Zavidin sin?**
+
+    Na crkvi Svetog Petra u Bijelom Polju i u belešci u Miroslavljevom jevanđelju stoji da je Miroslav Zavidin sin. U ugovoru iz 1186. Miroslav i Stracimir su braća Stefana Nemanje. Iz tih se izvora obično zaključuje da im je otac bio isti. Među istoričarima ima i drugačijih tumačenja stepena srodstva. Za Zavidinog oca predlagani su i Vukan i Uroš I.
+
+    [M. Marković, slika 3, natpis u Bijelom Polju](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · [I. Komatina, prevod ugovora s Dubrovnikom, str. 25–26](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=17) · [Kako se zvao deda Stefana Nemanje?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#nemanjin-deda)
+
+[^uj6]: **Čiji je rodni kraj Duklja?**
+
+    Stefan Prvovenčani govori o ocu Stefana Nemanje pa tek onda o rođenju deteta. Kaže i da je to slušao. Sava pominje Zetu i Ribnicu kad opisuje očevo rođenje. Nijedan brat u tim odlomcima ne imenuje majku svoga dede. Kad Prvovenčani u VII glavi govori o dedovini, opisuje na šta je njegov otac polagao pravo.
+
+    [Stefan Prvovenčani, Život Svetog Simeona, II i VII](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [Sveti Sava, Žitije Svetog Simeona, završni deo](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [Kako se zvao deda Svetog Save?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#deda)
+
+[^uj7]: **Dvojica Vladimira u Letopisu**
+
+    U XLIV glavi Vladimir je kralj i sin još jednog Vladimira. Ženi se Vukanovom kćeri. U XLV glavi javlja se Vladimir među Gradihninim sinovima. U istoj glavi u latinskom tekstu stoji da su zarobili Mihalju, sina kralja Vladimira. Ne znamo da li je taj Mihalja kasniji knez Mihailo. Samostalna istorijska vrednost ovih poglavlja je sporna. Komatina osporava i srednjovekovno poreklo teksta.
+
+    [Gesta I, XLIV, str. 170–171](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=186) · [Gesta I, XLV, latinski tekst na str. 176](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=192) · [P. Komatina, čitanje Letopisa, str. 36–39](https://www.iib.ac.rs/istorijskicasopis/assets/files/IC2675035K.pdf#page=2)
+
+## Ko je Petrislavu ostavio Zetu?
 
 Tražeći odakle je došao otac Jovana Vladimira, stigao sam do jedne porodice koja je prešla Jadran.
 

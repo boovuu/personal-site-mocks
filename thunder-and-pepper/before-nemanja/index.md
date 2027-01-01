@@ -1,13 +1,133 @@
 ---
-title: "Who gave Petrislav control of Zeta? · Thunder & Pepper"
-description: "Four men in the Chronicle share the name Petrislav. One lived in Rome. Another was given Zeta. How do we get from one to the other?"
+title: "Whose uncle was Stefan Nemanja? · Thunder & Pepper"
+description: "The ruler of Raška is demanding eight hundred perpers from the people of Bar. Their prince can’t help. Has his own mother’s brother tied his hands?"
 canonical: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 source: "https://bogdanvuckovic.com/thunder-and-pepper/before-nemanja/"
 ---
 
-# Who gave Petrislav control of Zeta?
+# Whose uncle was Stefan Nemanja?
 
 Bogdan Vučković · Thunder & Pepper · Series four
+
+The people of Bar owe money to the ruler of Raška. What do their prince’s uncles have to do with it?
+
+[Extended family tree from Petrislav to Prince Mihailo](https://bogdanvuckovic.com/assets/balkan/ujak-tree-en.svg)
+
+Under pressure, the people of Bar promised eight hundred perpers to the grand župan, the ruler of Raška. A year later, he wants his money. They’ve lost the income from their fields. Why doesn’t their prince, Mihailo, come to their aid?
+
+Sometime in the early 1180s, Grgur, the bishop of Bar, writes to Gvalterije, a canon in Split. The prince cares deeply about the Church of Duklja, he says, but right now he can’t help them. His *ujaci*, his uncles on his mother’s side, are putting pressure on him. Grgur doesn’t name them.[^uj1]
+
+## Princess Desislava’s two ships
+
+A few years later, on August 20, 1189, Princess Desislava hands over two of her ships to the people of Dubrovnik. If the ships rot while lying in port there, the loss is hers. If the people of Dubrovnik lose the ships in their service, they owe her a hundred perpers. Desislava identifies herself as the wife of Grand Prince Mihailo.
+
+Who heads the list of witnesses? Grgur, the very same bishop of Bar.[^uj2]
+
+Dubrovnik · August 20, 1189
+
+> d Michaheli Bodini
+
+Note on the back of Desislava’s agreement with Dubrovnik, transcribed by Nebojša Porčić. [See both sides on plate 85](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=450)
+
+A brief note survives on the back of the parchment. After Mihailo’s name comes the word *Bodini*. The historian Predrag Komatina looked at how the same Dubrovnik notary recorded other people’s names. Where we would expect a surname today, he often wrote the father’s name.
+
+If he did the same for the prince, then the prince’s father was called Bodin. Could this be King Bodin from the earlier family tree? The king was already dead by the time the continuation of Skylitzes’ history was completed around 1105. By Komatina’s reckoning, if Stefan Nemanja’s sister had married the king, she would have had to be at least 25 years older than her brother. Komatina therefore thinks the prince’s father was more likely a younger Bodin, perhaps a grandson of the king. We have no independent evidence for this grandson.[^uj3]
+
+## Where do we put the sister on the tree?
+
+Back in Bar, who is the grand župan demanding payment? At the time, Stefan Nemanja rules Raška. Ivana Ravić and Predrag Komatina identify him and his brothers as Mihailo’s maternal uncles. If they’re right, the prince’s mother was their sister.
+
+Tibor Živković looked for Stefan Nemanja’s sister a generation earlier, in the story of how Gradihna, ruler of Duklja, found a wife. The *Chronicle of the Priest of Duklja* says he married while staying in Raška. The chronicler names the couple’s three sons, Radoslav, Lobaš and Vladimir, but leaves the mother unnamed. Živković suggests that she was Stefan Nemanja’s sister and that Radoslav was Mihailo’s father. That would make Stefan Nemanja Radoslav’s maternal uncle.[^uj4]
+
+### Two readings of Grgur’s letter
+
+**The prince’s mother**
+
+![The first hypothesis. If Prince Mihailo’s mother was Stefan Nemanja’s sister, Stefan Nemanja was the prince’s own maternal uncle. Komatina suggests that the prince’s father was called Bodin.](https://bogdanvuckovic.com/assets/balkan/ujak-mother-en.svg)
+
+If Stefan Nemanja’s sister was Mihailo’s mother, the grand župan was putting pressure on his own nephew.
+
+**The prince’s grandmother**
+
+![Živković’s hypothesis. If Gradihna’s wife was Stefan Nemanja’s sister and Radoslav was the prince’s father, Stefan Nemanja was the maternal uncle of Mihailo’s father.](https://bogdanvuckovic.com/assets/balkan/ujak-grandmother-en.svg)
+
+If Stefan Nemanja’s sister married Gradihna and Radoslav was Mihailo’s father, Stefan Nemanja would have been the brother of Mihailo’s paternal grandmother. Why would Grgur call him a maternal uncle?
+
+A solid line marks a relationship recorded in a document. A dashed line marks a conjecture, and a dotted line shows what the Chronicle tells us.
+
+## Who was Zavida’s mother?
+
+Can we trace Stefan Nemanja’s family back another generation in Duklja? First we need his father’s name. The clue comes from Stefan Nemanja’s brother Miroslav. An inscription on the church in Bijelo Polje says that Miroslav was the son of Zavida. So does a note by the scribe who illuminated a Gospel book for him. Since the 1186 treaty with Dubrovnik calls Miroslav and Stefan Nemanja brothers, most historians conclude that Zavida was the father of both.[^uj5]
+
+And where was Zavida born? Stefan the First-Crowned had heard how his grandfather’s brothers took his land from him. His grandfather sought refuge in Duklja, “in the place of his birth.” It was there that his son Stefan Nemanja was born.[^uj6]
+
+So we know where family tradition places Zavida’s birth. We still don’t even know his mother’s name. Did she come from Duklja too? Her great-grandson says nothing about that.
+
+### Zavida and his parents
+
+![Zavida’s parents remain unnamed. Miroslav is explicitly identified as Zavida’s son. Since Stefan Nemanja was Miroslav’s brother, he too is thought to have been Zavida’s son.](https://bogdanvuckovic.com/assets/balkan/ujak-zavida-en.svg)
+
+The treaty calls Miroslav and Stefan Nemanja brothers. On the church in Bijelo Polje, Miroslav’s name appears alongside his father’s.
+
+## Whom did Vukan’s daughter marry?
+
+We’ve just met a Vladimir among Gradihna’s sons. On the earlier family tree, a different Vladimir appears beside Vukan’s daughter. He was the son of Bodin’s brother.
+
+The Latin text of the *Chronicle* also mentions Mihalja, son of King Vladimir. Was Vukan’s daughter his mother? And was he the very man whose wife, decades later, had two ships at her disposal? Until we can answer both questions, we’ll keep those branches separate.[^uj7]
+
+### The two Vladimirs in the Chronicle
+
+![In the Chronicle, King Vladimir marries Vukan’s daughter. We can’t be sure that his son Mihalja was Mihailo of Bar. Gradihna’s son was a different Vladimir.](https://bogdanvuckovic.com/assets/balkan/ujak-vladimir-en.svg)
+
+Follow King Vladimir’s branch. Gradihna’s son of the same name is shown separately.
+
+Whenever I go back to Grgur’s letter, I wonder how much Gvalterije already knew. Grgur told him exactly how much money they owed. To tell him who stood in the way of the prince coming to their aid, Grgur needed just one word. *Ujaci*.
+
+## Sources and notes
+
+[^uj1]: **What links the grand župan to the maternal uncles?**
+
+    Grgur first describes Bar’s troubles with the grand župan. He then explains why even Prince Mihailo can’t help them. Of the prince he writes *ab avunculis molestatus*. He gives no names for the maternal uncles. Ivana Ravić connects the two passages and identifies the uncles as Stefan Nemanja and his brothers. She dates the letter to 1183 or 1184. An earlier edition puts it at around 1180. In note 11, Ravić points out that the crucial line was missing from Smičiklas’s edition. The reading here is based on a scan of the earlier printed text.
+
+    [Grgur’s letter, Latin text, p. 67](https://www.ucg.ac.me/skladiste/blog_23602/objava_112029/fajlovi/monumenta_montenegrina_knj_4_compressed_1.pdf#page=71) · [I. Ravić, Stari srpski arhiv 10, pp. 183–190, n. 11](https://www.academia.edu/5916469/I_Ravi%C4%87_Pismo_barskog_episkopa_Grgura_splitskom_kanoniku_Gvalteriju_The_letter_of_the_bishop_Gregory_of_Antivari_to_Gualterius_the_canon_of_Spalato_SSA_10_2011_)
+
+[^uj2]: **What was written on the parchment?**
+
+    State Archives in Dubrovnik, Diplomata et acta, 12th century, no. 33. The parchment measures about 15 × 17 cm. Nebojša Porčić publishes the text and photographs. He leaves open whether the surviving document is the original or a contemporary copy. The same notary probably added the note later. It’s hard to make out every letter in the photograph. We follow Porčić’s transcription here. The opening abbreviation can be read in more than one way.
+
+    [N. Porčić, Dokumenti, no. 201, pp. 282–284](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=283) · [Plate 85, both sides of the document](https://www.serbianmedievalcoins.com/resources/NEBOJ%C5%A0A%20POR%C4%8CI%C4%86%20DOCUMENTS%20OF%20SERBIAN%20MEDIEVAL%20RULERS%20IN%20DUBROVNIK%20COLLECTIONS.pdf#page=450) · [Diplomatički zbornik, Dodaci I, no. 13, pp. 53–54](https://dizbi.hazu.hr/d17b118n/main/v/g4/ko6/vg4ko6c753nr.pdf#page=79)
+
+[^uj3]: **Which Bodin?**
+
+    Predrag Komatina compares the ways Marin, a Dubrovnik notary, records people’s names in other documents. In Komatina’s reading, Bodini here refers to the father. Given when King Bodin lived, he is an unlikely candidate. The existence of a younger Bodin of the same house remains a conjecture. The identification of Mihailo’s mother in the same study rests on an interpretation of Grgur’s letter.
+
+    [P. Komatina, Istorijski časopis 75 (2026), pp. 39–42](https://www.iib.ac.rs/istorijskicasopis/assets/files/IC2675035K.pdf#page=5) · [Article details and DOI](https://www.iib.ac.rs/istorijskicasopis/IC2675035K.html)
+
+[^uj4]: **How did the sister become a grandmother?**
+
+    Chapter XLV of the Chronicle tells us where Gradihna married and names his three sons. It doesn’t say whose daughter his wife was. Živković suggests that she may have been Zavida’s daughter and that Prince Mihailo was Radoslav’s son. That would make Stefan Nemanja’s sister the prince’s paternal grandmother. The word “ujaci” would then have to extend to the brothers of his father’s mother.
+
+    [Gesta I, XLV, pp. 174–175](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=190) · [T. Živković, Portreti srpskih vladara, pp. 144–145](https://books.google.com/books/about/Portreti_srpskih_vladara.html?id=d-KTAAAACAAJ) · [T. Živković, Sinovi Zavidini, pp. 9–10, transcription](https://pdfcoffee.com/sinovi-zavidini-tibor-zivkovic-pdf-free.html) · [B. Szefliński, pp. 10–11, nn. 33–36](https://pressto.amu.edu.pl/index.php/bp/article/download/6315/6332#page=7)
+
+[^uj5]: **Who was Zavida’s son?**
+
+    Both the inscription on the Church of St. Peter in Bijelo Polje and a note in the Miroslav Gospel identify Miroslav as Zavida’s son. The treaty of 1186 names Miroslav and Stracimir as Stefan Nemanja’s brothers. The usual conclusion drawn from these sources is that all three had the same father. Some historians take a different view of just how closely the men were related. Both Vukan and Uroš I have been proposed as Zavida’s father.
+
+    [M. Marković, fig. 3, inscription in Bijelo Polje](https://doiserbia.nb.rs/img/doi/0350-1361/2012/0350-13611236021M.pdf#page=3) · [I. Komatina, translation of the treaty with Dubrovnik, pp. 25–26](https://www.iib.ac.rs/assets/files/MGIC2473009K.pdf#page=17) · [What was the name of Stefan Nemanja’s grandfather?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#nemanjin-deda)
+
+[^uj6]: **Whose birthplace was Duklja?**
+
+    Stefan the First-Crowned speaks of Stefan Nemanja’s father before turning to the birth of the child. He also says he heard the story told. Sava mentions Zeta and Ribnica when describing his father’s birth. Neither brother names his grandfather’s mother in these passages. When Stefan the First-Crowned speaks of ancestral lands in chapter VII, he is describing what his father laid claim to.
+
+    [Stefan the First-Crowned, Life of St. Simeon, II and VII](https://rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03.html) · [St. Sava, Life of St. Simeon, closing section](https://rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06_c.html) · [What was the name of St. Sava’s grandfather?](https://bogdanvuckovic.com/grom-i-biber/pre-nemanje/#deda)
+
+[^uj7]: **The two Vladimirs in the Chronicle**
+
+    In chapter XLIV, Vladimir is a king and the son of another Vladimir. He marries Vukan’s daughter. In chapter XLV, a Vladimir appears among Gradihna’s sons. The Latin text of the same chapter says that Mihalja, son of King Vladimir, was taken prisoner. We don’t know whether this Mihalja was the man later known as Prince Mihailo. The value of these chapters as independent historical evidence is disputed. Komatina also challenges the view that the text dates from the Middle Ages.
+
+    [Gesta I, XLIV, pp. 170–171](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=186) · [Gesta I, XLV, Latin text on p. 176](https://gorasavina.com/wp-content/uploads/wpforo/attachments/443/102-Gesta-Regum-Sclavorum-1.pdf#page=192) · [P. Komatina, reading of the Chronicle, pp. 36–39](https://www.iib.ac.rs/istorijskicasopis/assets/files/IC2675035K.pdf#page=2)
+
+## Who gave Petrislav control of Zeta?
 
 Looking for the origins of Jovan Vladimir’s father, I came across a family who crossed the Adriatic.
 
