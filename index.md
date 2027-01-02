@@ -123,6 +123,8 @@ I maintain templates and integrations, document the work and implement experimen
 
 What did the Slavs bring to the Balkans, and what did they find here? I look for clues in everyday life in Serbia, from a tale about a saint whose chariot makes thunder to the two words we use for pepper.
 
+[Thunder & Pepper · 84 stories · 16 paths](https://bogdanvuckovic.com/thunder-and-pepper/) · [Grom i biber · 84 priče · 16 putanja](https://bogdanvuckovic.com/grom-i-biber/)
+
 [Who inherits the slava? (16 stories)](https://bogdanvuckovic.com/thunder-and-pepper/slava/)
 
 [Ko nasleđuje slavu? (16 priča na srpskom)](https://bogdanvuckovic.com/grom-i-biber/slava/)
