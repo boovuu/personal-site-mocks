@@ -9,6 +9,8 @@ source: "https://bogdanvuckovic.com/thunder-and-pepper/"
 
 Bogdan Vučković
 
+[Christmas at Home · 2–9 January 2027](https://bogdanvuckovic.com/thunder-and-pepper/christmas-at-home/)
+
 Slavko Ristić had a slava, an annual celebration of his family’s patron saint. After buying land in Bosnia, he began celebrating a second slava. Whose was it?
 
 [Srpski](https://bogdanvuckovic.com/grom-i-biber/) · [Balkan atlas](https://bogdanvuckovic.com/thunder-and-pepper/#en/map)

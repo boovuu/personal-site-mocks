@@ -9,6 +9,8 @@ source: "https://bogdanvuckovic.com/grom-i-biber/"
 
 Bogdan Vučković
 
+[Božić u kući · 2–9. januar 2027.](https://bogdanvuckovic.com/grom-i-biber/bozic-u-kuci/)
+
 Kad je Slavko Ristić kupio zemlju u Bosni, počeo je da slavi još jednog sveca. Od koga je dobio drugu slavu?
 
 [English](https://bogdanvuckovic.com/thunder-and-pepper/) · [Atlas Balkana](https://bogdanvuckovic.com/grom-i-biber/#sr/map)
