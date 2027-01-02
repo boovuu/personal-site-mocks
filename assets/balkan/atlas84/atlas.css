@@ -1,6 +1,6 @@
-@font-face{font-family:Body;font-style:normal;font-weight:100 900;src:url(/assets/balkan/atlas84/InstrumentSans.woff2?v=9869d946d5) format('woff2');font-display:swap}
-@font-face{font-family:Serif;font-style:normal;font-weight:100 900;src:url(/assets/balkan/atlas84/Newsreader.woff2?v=4fa91ad6e5) format('woff2');font-display:swap}
-@font-face{font-family:Serif;font-style:italic;font-weight:100 900;src:url(/assets/balkan/atlas84/ital.woff2?v=bae50437df) format('woff2');font-display:swap}
+@font-face{font-family:Body;font-style:normal;font-weight:100 900;src:url(/assets/balkan/atlas84/InstrumentSans.woff2?v=9869d946d5116055) format('woff2');font-display:swap}
+@font-face{font-family:Serif;font-style:normal;font-weight:100 900;src:url(/assets/balkan/atlas84/Newsreader.woff2?v=4fa91ad6e5dc5af5) format('woff2');font-display:swap}
+@font-face{font-family:Serif;font-style:italic;font-weight:100 900;src:url(/assets/balkan/atlas84/ital.woff2?v=bae50437dfa9fa3f) format('woff2');font-display:swap}
 
 :root{--bg:#faf7ee;--ink:#152f2c;--tone:#37524b;--quiet:#53625a;--line:#cfcebf;--soft:#efecdf;--red:#973b24;--btn:#fcf9f0;--s:Serif,Georgia,serif;--b:Body,Arial,sans-serif;--gap:clamp(20px,5.75vw,106px)}
 *{box-sizing:border-box}
